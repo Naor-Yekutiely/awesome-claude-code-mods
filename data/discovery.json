@@ -1,1020 +1,12 @@
 {
-  "searchedThrough": "2026-12-01T19:14:55.831Z",
+  "searchedThrough": "2026-12-02T04:30:58.430Z",
   "checked": {
-    "brgilly16/nhl-prediction-model": "2026-12-01T12:55:55Z",
+    "davdittrich/review-code": "2026-12-02T00:51:27Z",
+    "joshuaramirez/auto-speech": "2026-12-01T21:27:29Z",
+    "keeploopapp/claude-plugin": "2026-12-02T03:32:18Z",
     "marcobelini/tapproval-helper": "2026-12-01T18:21:01Z"
   },
   "deferred": [
-    {
-      "repo": "kOlapsis/speckit-guard",
-      "branch": "main",
-      "pushedAt": "2026-10-28T17:31:29Z"
-    },
-    {
-      "repo": "TheBestIT/claude-orchestrator",
-      "branch": "main",
-      "pushedAt": "2026-10-21T10:17:07Z"
-    },
-    {
-      "repo": "Teknesyum/Teknesyum-Core",
-      "branch": "main",
-      "pushedAt": "2026-11-30T20:25:50Z"
-    },
-    {
-      "repo": "GgauravJ05/decklume",
-      "branch": "main",
-      "pushedAt": "2026-11-20T17:06:03Z"
-    },
-    {
-      "repo": "cskwork/streamdeck-agent-cockpit",
-      "branch": "main",
-      "pushedAt": "2026-10-21T10:05:36Z"
-    },
-    {
-      "repo": "lbrdev/night-glass",
-      "branch": "main",
-      "pushedAt": "2026-10-21T10:24:11Z"
-    },
-    {
-      "repo": "krllagent/painintheagent-mcp",
-      "branch": "main",
-      "pushedAt": "2026-11-21T19:44:06Z"
-    },
-    {
-      "repo": "davdittrich/gsd-beads",
-      "branch": "main",
-      "pushedAt": "2026-10-22T17:07:32Z"
-    },
-    {
-      "repo": "signado-io/signado-skills",
-      "branch": "main",
-      "pushedAt": "2026-11-12T10:52:17Z"
-    },
-    {
-      "repo": "Raafet57/Payment-intelligence-Plugin",
-      "branch": "main",
-      "pushedAt": "2026-10-30T06:46:53Z"
-    },
-    {
-      "repo": "hyprh/self-starter",
-      "branch": "main",
-      "pushedAt": "2026-11-27T03:18:14Z"
-    },
-    {
-      "repo": "dimokol/agent-dojo",
-      "branch": "main",
-      "pushedAt": "2026-12-01T10:21:39Z"
-    },
-    {
-      "repo": "diagridio/catalyst-ai",
-      "branch": "main",
-      "pushedAt": "2026-11-17T10:39:40Z"
-    },
-    {
-      "repo": "QuickS3-com/skill",
-      "branch": "main",
-      "pushedAt": "2026-11-30T07:51:53Z"
-    },
-    {
-      "repo": "superdocsapp/superdocs-plugin",
-      "branch": "main",
-      "pushedAt": "2026-11-03T00:51:07Z"
-    },
-    {
-      "repo": "yw0nam/agent-team",
-      "branch": "main",
-      "pushedAt": "2026-10-21T13:37:55Z"
-    },
-    {
-      "repo": "AndriiLavrekha/breadcrumbs",
-      "branch": "main",
-      "pushedAt": "2026-11-21T01:43:44Z"
-    },
-    {
-      "repo": "chrisjo-dev/mockup-canvas",
-      "branch": "main",
-      "pushedAt": "2026-11-22T14:52:09Z"
-    },
-    {
-      "repo": "sassarini-marco/track-to-demo",
-      "branch": "main",
-      "pushedAt": "2026-10-21T14:28:55Z"
-    },
-    {
-      "repo": "sagwl96/meta-loadout",
-      "branch": "main",
-      "pushedAt": "2026-11-10T00:09:41Z"
-    },
-    {
-      "repo": "troyan-dy/cross-review",
-      "branch": "master",
-      "pushedAt": "2026-11-28T21:32:08Z"
-    },
-    {
-      "repo": "artem6654/alibaba-sourcing-agent",
-      "branch": "main",
-      "pushedAt": "2026-10-26T20:41:48Z"
-    },
-    {
-      "repo": "samsamurai301/arcosian",
-      "branch": "main",
-      "pushedAt": "2026-10-21T16:07:20Z"
-    },
-    {
-      "repo": "itamaroh7/house-walk-kit",
-      "branch": "main",
-      "pushedAt": "2026-10-27T11:56:00Z"
-    },
-    {
-      "repo": "AIPris/code-to-diagram",
-      "branch": "main",
-      "pushedAt": "2026-11-02T10:00:22Z"
-    },
-    {
-      "repo": "daanmeersseman/the-dutchman",
-      "branch": "main",
-      "pushedAt": "2026-10-21T11:56:44Z"
-    },
-    {
-      "repo": "ymy88/claude-code-statusline",
-      "branch": "main",
-      "pushedAt": "2026-11-27T11:01:14Z"
-    },
-    {
-      "repo": "PMK95/claude-code-toolkit",
-      "branch": "main",
-      "pushedAt": "2026-10-21T11:57:49Z"
-    },
-    {
-      "repo": "Exotica0122/ae-video-studio",
-      "branch": "main",
-      "pushedAt": "2026-10-21T11:43:57Z"
-    },
-    {
-      "repo": "ly8427/gan-zhong-xue",
-      "branch": "main",
-      "pushedAt": "2026-12-01T16:19:26Z"
-    },
-    {
-      "repo": "SAXEM1997/specpowers",
-      "branch": "main",
-      "pushedAt": "2026-10-21T12:02:07Z"
-    },
-    {
-      "repo": "Dougladmo/graph-eng",
-      "branch": "main",
-      "pushedAt": "2026-10-24T18:15:28Z"
-    },
-    {
-      "repo": "Ces107/agent-forge",
-      "branch": "main",
-      "pushedAt": "2026-10-23T12:18:46Z"
-    },
-    {
-      "repo": "mishrabp/ai-agent-kits",
-      "branch": "main",
-      "pushedAt": "2026-10-21T14:17:17Z"
-    },
-    {
-      "repo": "snaplyze/claude-orchestration",
-      "branch": "main",
-      "pushedAt": "2026-10-21T11:59:21Z"
-    },
-    {
-      "repo": "hasanzaman22/jev-effort-router",
-      "branch": "main",
-      "pushedAt": "2026-10-21T12:21:10Z"
-    },
-    {
-      "repo": "devmaxxx/stackwise",
-      "branch": "main",
-      "pushedAt": "2026-10-21T11:59:53Z"
-    },
-    {
-      "repo": "bgmacris/quimera-ai",
-      "branch": "main",
-      "pushedAt": "2026-11-10T08:46:58Z"
-    },
-    {
-      "repo": "Postmodum37/simple-claude-code-statusline",
-      "branch": "main",
-      "pushedAt": "2026-11-28T17:17:30Z"
-    },
-    {
-      "repo": "Wolfe-Jam/faf-skills",
-      "branch": "main",
-      "pushedAt": "2026-11-24T01:34:31Z"
-    },
-    {
-      "repo": "muayadjamal/flow-video-recorder",
-      "branch": "main",
-      "pushedAt": "2026-10-29T12:02:43Z"
-    },
-    {
-      "repo": "host452b/polish",
-      "branch": "main",
-      "pushedAt": "2026-11-28T13:46:16Z"
-    },
-    {
-      "repo": "dgesteves/onsystem",
-      "branch": "main",
-      "pushedAt": "2026-11-16T13:58:23Z"
-    },
-    {
-      "repo": "sergvss/agents-best-teams",
-      "branch": "main",
-      "pushedAt": "2026-12-01T13:18:08Z"
-    },
-    {
-      "repo": "GiuseppeBellamacina/cosmic-plugins",
-      "branch": "main",
-      "pushedAt": "2026-11-28T17:55:33Z"
-    },
-    {
-      "repo": "makigjuro/cloudstack-ai-plugins",
-      "branch": "main",
-      "pushedAt": "2026-10-29T21:00:02Z"
-    },
-    {
-      "repo": "daniyalareeb/tally",
-      "branch": "main",
-      "pushedAt": "2026-10-21T12:37:25Z"
-    },
-    {
-      "repo": "mozglo/claude-agent-hud",
-      "branch": "main",
-      "pushedAt": "2026-11-29T09:51:42Z"
-    },
-    {
-      "repo": "yo61/claude-plugin-dependency-updates",
-      "branch": "main",
-      "pushedAt": "2026-12-01T08:53:56Z"
-    },
-    {
-      "repo": "oguzhanT/claude-hue-notify",
-      "branch": "main",
-      "pushedAt": "2026-10-21T12:41:22Z"
-    },
-    {
-      "repo": "neetu-ai-dev/appstronaut",
-      "branch": "main",
-      "pushedAt": "2026-10-31T08:11:42Z"
-    },
-    {
-      "repo": "Adialia1/changelog-kit",
-      "branch": "main",
-      "pushedAt": "2026-10-22T15:33:43Z"
-    },
-    {
-      "repo": "Qwarwin4/human-code",
-      "branch": "main",
-      "pushedAt": "2026-11-03T12:56:35Z"
-    },
-    {
-      "repo": "jtracht/gitea-claude-plugin",
-      "branch": "main",
-      "pushedAt": "2026-10-21T13:16:01Z"
-    },
-    {
-      "repo": "MaximusPokeZ/bang-prefill",
-      "branch": "main",
-      "pushedAt": "2026-10-21T14:50:00Z"
-    },
-    {
-      "repo": "pablosalasd2004/context-mod",
-      "branch": "main",
-      "pushedAt": "2026-10-21T21:52:17Z"
-    },
-    {
-      "repo": "LRNZ09/claude-pomodoro-mod",
-      "branch": "main",
-      "pushedAt": "2026-10-23T11:44:22Z"
-    },
-    {
-      "repo": "aerodiduch/claude-image-links",
-      "branch": "main",
-      "pushedAt": "2026-10-21T16:37:46Z"
-    },
-    {
-      "repo": "jahirxtrap/claude-toolkit",
-      "branch": "main",
-      "pushedAt": "2026-11-15T07:20:57Z"
-    },
-    {
-      "repo": "vvojciech/claude-mods",
-      "branch": "main",
-      "pushedAt": "2026-10-21T22:17:31Z"
-    },
-    {
-      "repo": "krish-745/claude-usage-band",
-      "branch": "main",
-      "pushedAt": "2026-10-21T13:49:49Z"
-    },
-    {
-      "repo": "jknack0/claude-model-router",
-      "branch": "master",
-      "pushedAt": "2026-10-21T13:48:03Z"
-    },
-    {
-      "repo": "szxypi/claude-model-advisor",
-      "branch": "main",
-      "pushedAt": "2026-10-21T14:34:39Z"
-    },
-    {
-      "repo": "OzanKurt/claude-cost-status",
-      "branch": "main",
-      "pushedAt": "2026-10-21T13:26:50Z"
-    },
-    {
-      "repo": "timini/claude-autotune",
-      "branch": "main",
-      "pushedAt": "2026-10-22T07:48:23Z"
-    },
-    {
-      "repo": "poucotm/claude-mods-usage-band",
-      "branch": "main",
-      "pushedAt": "2026-11-29T07:39:33Z"
-    },
-    {
-      "repo": "AlexWayfer/claude-limit-pace",
-      "branch": "main",
-      "pushedAt": "2026-10-25T18:03:47Z"
-    },
-    {
-      "repo": "Julianspk/session-chat",
-      "branch": "main",
-      "pushedAt": "2026-10-21T14:52:31Z"
-    },
-    {
-      "repo": "i3acksp4ce/cc-mods",
-      "branch": "main",
-      "pushedAt": "2026-10-23T23:02:35Z"
-    },
-    {
-      "repo": "Julianspk/model-router",
-      "branch": "main",
-      "pushedAt": "2026-10-22T10:39:07Z"
-    },
-    {
-      "repo": "keyolk/cc-mods",
-      "branch": "main",
-      "pushedAt": "2026-11-26T12:18:11Z"
-    },
-    {
-      "repo": "aweussom/brain-pane",
-      "branch": "main",
-      "pushedAt": "2026-11-11T19:57:06Z"
-    },
-    {
-      "repo": "danielrosehill/Claude-Deep-Research-Model",
-      "branch": "main",
-      "pushedAt": "2026-10-21T16:27:43Z"
-    },
-    {
-      "repo": "YektaLeblebici/claude-mods",
-      "branch": "main",
-      "pushedAt": "2026-11-12T02:15:22Z"
-    },
-    {
-      "repo": "weidu-tpvision/claude-mods",
-      "branch": "main",
-      "pushedAt": "2026-11-04T14:10:53Z"
-    },
-    {
-      "repo": "Parsec1498/claude-code-voice-mod",
-      "branch": "main",
-      "pushedAt": "2026-10-24T15:42:30Z"
-    },
-    {
-      "repo": "taran-7/claude-usage-limits",
-      "branch": "main",
-      "pushedAt": "2026-11-03T09:36:48Z"
-    },
-    {
-      "repo": "tylerhagy/claude-desk",
-      "branch": "main",
-      "pushedAt": "2026-10-24T14:28:10Z"
-    },
-    {
-      "repo": "Julianspk/kontext-band",
-      "branch": "main",
-      "pushedAt": "2026-10-21T15:23:02Z"
-    },
-    {
-      "repo": "luismiggarcia/lg-systems-mods",
-      "branch": "main",
-      "pushedAt": "2026-10-28T18:53:40Z"
-    },
-    {
-      "repo": "hmSchuller/cc-cache-mods",
-      "branch": "main",
-      "pushedAt": "2026-11-17T13:24:35Z"
-    },
-    {
-      "repo": "Julianspk/agenten-monitor",
-      "branch": "main",
-      "pushedAt": "2026-10-22T10:39:14Z"
-    },
-    {
-      "repo": "KharimMchatta/ai-model-autoroute",
-      "branch": "develop",
-      "pushedAt": "2026-10-21T15:52:05Z"
-    },
-    {
-      "repo": "tonnoz/slapmod",
-      "branch": "main",
-      "pushedAt": "2026-11-23T15:10:17Z"
-    },
-    {
-      "repo": "sy-stef/session-cycle",
-      "branch": "main",
-      "pushedAt": "2026-10-21T15:46:11Z"
-    },
-    {
-      "repo": "Stevesibilia/waypoint",
-      "branch": "main",
-      "pushedAt": "2026-10-21T15:42:41Z"
-    },
-    {
-      "repo": "FORM-BR/voz-piper",
-      "branch": "main",
-      "pushedAt": "2026-10-21T16:13:42Z"
-    },
-    {
-      "repo": "jesusventura2005/ask-form-mod-for-claude",
-      "branch": "main",
-      "pushedAt": "2026-10-21T17:22:21Z"
-    },
-    {
-      "repo": "K1vin1906/mcp-multi-model",
-      "branch": "main",
-      "pushedAt": "2026-10-24T09:19:24Z"
-    },
-    {
-      "repo": "daxosin/claude-mod-chantiers",
-      "branch": "main",
-      "pushedAt": "2026-10-21T17:52:07Z"
-    },
-    {
-      "repo": "EranTzarum/claude-rtl-fix",
-      "branch": "main",
-      "pushedAt": "2026-10-24T17:59:58Z"
-    },
-    {
-      "repo": "jurczykpawel/claude-code-mods",
-      "branch": "main",
-      "pushedAt": "2026-10-25T21:03:56Z"
-    },
-    {
-      "repo": "thalixinc/claude-mods-public",
-      "branch": "main",
-      "pushedAt": "2026-10-21T16:41:17Z"
-    },
-    {
-      "repo": "lektorai/Claude-3d-model",
-      "branch": "main",
-      "pushedAt": "2026-10-21T17:44:37Z"
-    },
-    {
-      "repo": "CharlesMod/progress-bar",
-      "branch": "main",
-      "pushedAt": "2026-10-24T01:58:26Z"
-    },
-    {
-      "repo": "plexxed/claude-desktop-account-switcher",
-      "branch": "main",
-      "pushedAt": "2026-10-23T08:07:00Z"
-    },
-    {
-      "repo": "linfengwei/claude-code-trace-waterfall",
-      "branch": "main",
-      "pushedAt": "2026-10-22T04:08:38Z"
-    },
-    {
-      "repo": "Rvey/pixel-library",
-      "branch": "main",
-      "pushedAt": "2026-10-23T00:21:57Z"
-    },
-    {
-      "repo": "doristien1208/Claude-3D-Model-and-Video-Make-Test",
-      "branch": "main",
-      "pushedAt": "2026-10-30T17:58:51Z"
-    },
-    {
-      "repo": "absurdmane/obenseuer-agent-mod-builder",
-      "branch": "main",
-      "pushedAt": "2026-10-21T18:32:20Z"
-    },
-    {
-      "repo": "PederHP/one-board-two-hosts",
-      "branch": "main",
-      "pushedAt": "2026-10-21T18:20:35Z"
-    },
-    {
-      "repo": "excellentaitech/claude-code-context-bar",
-      "branch": "main",
-      "pushedAt": "2026-10-21T17:59:14Z"
-    },
-    {
-      "repo": "Elesiann/cc-orq",
-      "branch": "main",
-      "pushedAt": "2026-10-28T15:17:51Z"
-    },
-    {
-      "repo": "harshadulshan/llm-model-attribution-thesis",
-      "branch": "main",
-      "pushedAt": "2026-11-04T04:28:00Z"
-    },
-    {
-      "repo": "DanRWilloughby/snifftest",
-      "branch": "main",
-      "pushedAt": "2026-10-23T19:39:40Z"
-    },
-    {
-      "repo": "whoamimi/plugin-mimi",
-      "branch": "main",
-      "pushedAt": "2026-11-23T09:52:55Z"
-    },
-    {
-      "repo": "GiuseppeBellamacina/pr-review-helper",
-      "branch": "main",
-      "pushedAt": "2026-10-21T13:28:55Z"
-    },
-    {
-      "repo": "LonglongLab/mobile-preview",
-      "branch": "main",
-      "pushedAt": "2026-11-30T13:22:00Z"
-    },
-    {
-      "repo": "oguzhanT/lampsignal",
-      "branch": "main",
-      "pushedAt": "2026-11-16T12:42:02Z"
-    },
-    {
-      "repo": "QuintinBotes/review-voice",
-      "branch": "main",
-      "pushedAt": "2026-11-30T14:50:12Z"
-    },
-    {
-      "repo": "injey/agent-skills",
-      "branch": "main",
-      "pushedAt": "2026-11-10T03:52:43Z"
-    },
-    {
-      "repo": "Zeraissh/stm32-gdb-mcp",
-      "branch": "main",
-      "pushedAt": "2026-12-01T09:44:00Z"
-    },
-    {
-      "repo": "dima-gusyatiner/budget-statusline",
-      "branch": "main",
-      "pushedAt": "2026-11-02T22:20:45Z"
-    },
-    {
-      "repo": "StefanGreve/claude-plugins",
-      "branch": "master",
-      "pushedAt": "2026-11-10T10:54:55Z"
-    },
-    {
-      "repo": "gooze-dev/claude-plugin",
-      "branch": "main",
-      "pushedAt": "2026-11-16T09:30:18Z"
-    },
-    {
-      "repo": "Scento-com/perfume-mcp-server",
-      "branch": "main",
-      "pushedAt": "2026-10-26T00:18:06Z"
-    },
-    {
-      "repo": "feder-cr/invisible_playwright_mcp",
-      "branch": "main",
-      "pushedAt": "2026-10-21T20:36:34Z"
-    },
-    {
-      "repo": "VeryGoodOpenSource/very-good-claude-code-marketplace",
-      "branch": "main",
-      "pushedAt": "2026-11-25T16:35:03Z"
-    },
-    {
-      "repo": "mindbox-cloud/agent-skills",
-      "branch": "main",
-      "pushedAt": "2026-11-20T05:51:43Z"
-    },
-    {
-      "repo": "CoVeles/claude-abap-dev",
-      "branch": "main",
-      "pushedAt": "2026-11-04T13:20:28Z"
-    },
-    {
-      "repo": "mumerfarooq-con/asdlc-tools",
-      "branch": "main",
-      "pushedAt": "2026-12-01T12:24:46Z"
-    },
-    {
-      "repo": "jtprogru/bear-skills",
-      "branch": "main",
-      "pushedAt": "2026-11-08T10:28:30Z"
-    },
-    {
-      "repo": "27220201/stark-flow-sketcher",
-      "branch": "main",
-      "pushedAt": "2026-11-14T16:15:17Z"
-    },
-    {
-      "repo": "El1teX/claude-agent-tracker",
-      "branch": "main",
-      "pushedAt": "2026-10-21T14:19:17Z"
-    },
-    {
-      "repo": "f2daz/apple-design-plugin",
-      "branch": "main",
-      "pushedAt": "2026-10-21T14:39:05Z"
-    },
-    {
-      "repo": "Protemir/stackhint",
-      "branch": "main",
-      "pushedAt": "2026-11-24T06:26:32Z"
-    },
-    {
-      "repo": "LingXuanYin/voice-pack",
-      "branch": "main",
-      "pushedAt": "2026-11-26T12:56:37Z"
-    },
-    {
-      "repo": "saragadambhuvanesh99-dotcom/cogni-reframe-cli",
-      "branch": "main",
-      "pushedAt": "2026-11-14T16:13:16Z"
-    },
-    {
-      "repo": "sadoseyfeddine-byte/multiverse-agents-kit",
-      "branch": "main",
-      "pushedAt": "2026-11-14T16:13:22Z"
-    },
-    {
-      "repo": "rphlonw/heuristics-kit",
-      "branch": "main",
-      "pushedAt": "2026-11-14T16:13:17Z"
-    },
-    {
-      "repo": "keeploopapp/claude-plugin",
-      "branch": "main",
-      "pushedAt": "2026-11-17T15:41:32Z"
-    },
-    {
-      "repo": "shibray/cli-boot-agents",
-      "branch": "main",
-      "pushedAt": "2026-11-14T16:15:35Z"
-    },
-    {
-      "repo": "EtienneLescot/claude-music-skill",
-      "branch": "main",
-      "pushedAt": "2026-10-23T18:52:15Z"
-    },
-    {
-      "repo": "justusotto/gedaechtnis",
-      "branch": "main",
-      "pushedAt": "2026-10-23T14:16:58Z"
-    },
-    {
-      "repo": "alebgl77/claude-inc",
-      "branch": "main",
-      "pushedAt": "2026-12-01T10:14:41Z"
-    },
-    {
-      "repo": "evisoft/scio.md",
-      "branch": "main",
-      "pushedAt": "2026-11-07T14:04:11Z"
-    },
-    {
-      "repo": "googool2/thanks-mom",
-      "branch": "main",
-      "pushedAt": "2026-10-23T08:02:12Z"
-    },
-    {
-      "repo": "GiuseppeBellamacina/prompt-queue",
-      "branch": "main",
-      "pushedAt": "2026-10-21T15:21:52Z"
-    },
-    {
-      "repo": "qiaeru/skill-human-prose",
-      "branch": "main",
-      "pushedAt": "2026-11-08T12:59:27Z"
-    },
-    {
-      "repo": "supostat/mneme-plugin",
-      "branch": "main",
-      "pushedAt": "2026-11-24T07:52:59Z"
-    },
-    {
-      "repo": "eliwhi/claude-notch-notify",
-      "branch": "main",
-      "pushedAt": "2026-10-21T15:04:42Z"
-    },
-    {
-      "repo": "Oweng22/gtm-event-scout-agent",
-      "branch": "main",
-      "pushedAt": "2026-10-22T19:26:24Z"
-    },
-    {
-      "repo": "wei18/Upkeep",
-      "branch": "main",
-      "pushedAt": "2026-11-14T14:27:21Z"
-    },
-    {
-      "repo": "shangliy/kvleak",
-      "branch": "main",
-      "pushedAt": "2026-10-23T02:51:45Z"
-    },
-    {
-      "repo": "aontwit/pitwall",
-      "branch": "main",
-      "pushedAt": "2026-10-22T15:42:43Z"
-    },
-    {
-      "repo": "fmaaakcode/devlog",
-      "branch": "main",
-      "pushedAt": "2026-11-26T17:25:24Z"
-    },
-    {
-      "repo": "infenia/claudon",
-      "branch": "main",
-      "pushedAt": "2026-10-21T16:13:58Z"
-    },
-    {
-      "repo": "BaixuanZhu/skills",
-      "branch": "main",
-      "pushedAt": "2026-11-19T12:55:34Z"
-    },
-    {
-      "repo": "MoheyElbaz/stackwatch-claude-plugin",
-      "branch": "main",
-      "pushedAt": "2026-10-21T16:05:07Z"
-    },
-    {
-      "repo": "ejwhite7/paid-media-planner",
-      "branch": "main",
-      "pushedAt": "2026-10-21T16:03:46Z"
-    },
-    {
-      "repo": "Suciones/site-visibility",
-      "branch": "main",
-      "pushedAt": "2026-10-21T15:59:38Z"
-    },
-    {
-      "repo": "Hebrish-ASR/Hebrish-Agent-Skills",
-      "branch": "main",
-      "pushedAt": "2026-11-29T13:26:10Z"
-    },
-    {
-      "repo": "dnlbbrg/deixis-plugin",
-      "branch": "main",
-      "pushedAt": "2026-11-19T16:47:35Z"
-    },
-    {
-      "repo": "7fromheaven/twocents",
-      "branch": "main",
-      "pushedAt": "2026-10-21T16:05:51Z"
-    },
-    {
-      "repo": "Natboa/browser-video-recorder",
-      "branch": "main",
-      "pushedAt": "2026-11-16T20:02:27Z"
-    },
-    {
-      "repo": "runcrateai/runcrate-mcp",
-      "branch": "main",
-      "pushedAt": "2026-11-03T13:55:08Z"
-    },
-    {
-      "repo": "skrrt-sh/skills",
-      "branch": "main",
-      "pushedAt": "2026-11-18T22:12:55Z"
-    },
-    {
-      "repo": "gabriel-tutor/seams",
-      "branch": "main",
-      "pushedAt": "2026-10-21T17:11:17Z"
-    },
-    {
-      "repo": "brianschroeder/simple-agent-memory",
-      "branch": "main",
-      "pushedAt": "2026-10-21T16:39:45Z"
-    },
-    {
-      "repo": "elibowlby/adversarial-skeptic",
-      "branch": "main",
-      "pushedAt": "2026-10-21T18:30:35Z"
-    },
-    {
-      "repo": "JoshuaRamirez/auto-speech",
-      "branch": "main",
-      "pushedAt": "2026-12-01T17:26:29Z"
-    },
-    {
-      "repo": "zeluizr/vtex-io-agents",
-      "branch": "main",
-      "pushedAt": "2026-10-21T21:22:14Z"
-    },
-    {
-      "repo": "danielrosehill/Claude-Agent-Exchange",
-      "branch": "main",
-      "pushedAt": "2026-11-06T12:27:36Z"
-    },
-    {
-      "repo": "mohrer-associates/wave-agent-plugins",
-      "branch": "main",
-      "pushedAt": "2026-10-21T16:57:46Z"
-    },
-    {
-      "repo": "DrUrls/claude-plugins",
-      "branch": "main",
-      "pushedAt": "2026-10-21T17:08:17Z"
-    },
-    {
-      "repo": "rossoctl/context-guru",
-      "branch": "main",
-      "pushedAt": "2026-12-01T18:51:05Z"
-    },
-    {
-      "repo": "using-system/oddyssey",
-      "branch": "main",
-      "pushedAt": "2026-10-21T21:33:32Z"
-    },
-    {
-      "repo": "ehzawad/codex-council",
-      "branch": "main",
-      "pushedAt": "2026-11-20T02:33:14Z"
-    },
-    {
-      "repo": "rustamix/skill-census",
-      "branch": "master",
-      "pushedAt": "2026-10-21T17:43:44Z"
-    },
-    {
-      "repo": "noru-tech/noru-grc-engineering",
-      "branch": "main",
-      "pushedAt": "2026-11-25T09:04:28Z"
-    },
-    {
-      "repo": "FiredMosquito831/TwitterXApiMcp",
-      "branch": "main",
-      "pushedAt": "2026-10-21T19:12:05Z"
-    },
-    {
-      "repo": "ericalexander/dragons-door",
-      "branch": "main",
-      "pushedAt": "2026-11-06T23:05:48Z"
-    },
-    {
-      "repo": "gabrielbsandim/task-funnel",
-      "branch": "main",
-      "pushedAt": "2026-11-27T15:01:46Z"
-    },
-    {
-      "repo": "gagangulyani/job-search-skill",
-      "branch": "main",
-      "pushedAt": "2026-10-21T17:35:38Z"
-    },
-    {
-      "repo": "rennerdo30/devkit",
-      "branch": "main",
-      "pushedAt": "2026-11-15T07:37:19Z"
-    },
-    {
-      "repo": "Er-Kalpesh/GroundControl",
-      "branch": "main",
-      "pushedAt": "2026-10-21T18:25:34Z"
-    },
-    {
-      "repo": "jordan-gibbs/ownhand",
-      "branch": "main",
-      "pushedAt": "2026-10-21T17:44:58Z"
-    },
-    {
-      "repo": "akshaykrishh/starling",
-      "branch": "main",
-      "pushedAt": "2026-10-21T19:37:02Z"
-    },
-    {
-      "repo": "davdittrich/review-code",
-      "branch": "main",
-      "pushedAt": "2026-11-03T17:03:48Z"
-    },
-    {
-      "repo": "noamshorts22-prog/usage-engineer",
-      "branch": "main",
-      "pushedAt": "2026-10-24T14:43:54Z"
-    },
-    {
-      "repo": "thekaroe-thailand/claude-code-3d",
-      "branch": "main",
-      "pushedAt": "2026-10-21T17:58:54Z"
-    },
-    {
-      "repo": "shallow-products/zoomdoc",
-      "branch": "main",
-      "pushedAt": "2026-10-21T18:52:52Z"
-    },
-    {
-      "repo": "LeadGrowGTM/dev-skills",
-      "branch": "main",
-      "pushedAt": "2026-11-25T00:42:34Z"
-    },
-    {
-      "repo": "julienmessagingme/messagingme-plugin",
-      "branch": "main",
-      "pushedAt": "2026-10-31T00:02:10Z"
-    },
-    {
-      "repo": "andriitk/cc-unibrow",
-      "branch": "main",
-      "pushedAt": "2026-11-29T16:42:03Z"
-    },
-    {
-      "repo": "SonniHS/simmelsgaard-reporting-skills",
-      "branch": "main",
-      "pushedAt": "2026-10-21T17:56:02Z"
-    },
-    {
-      "repo": "moefingers/claude-code-self-tools",
-      "branch": "main",
-      "pushedAt": "2026-11-30T20:26:18Z"
-    },
-    {
-      "repo": "sebastiandrazsky/onbudget",
-      "branch": "main",
-      "pushedAt": "2026-10-22T07:45:01Z"
-    },
-    {
-      "repo": "luiz-oliveira1337/claude-mods",
-      "branch": "main",
-      "pushedAt": "2026-10-21T18:55:17Z"
-    },
-    {
-      "repo": "Elboaness/claude-voce",
-      "branch": "main",
-      "pushedAt": "2026-10-21T19:34:36Z"
-    },
-    {
-      "repo": "flutterboy20/plan-bridge",
-      "branch": "main",
-      "pushedAt": "2026-10-22T11:42:46Z"
-    },
-    {
-      "repo": "unstable-code/herdr-agent-mode",
-      "branch": "master",
-      "pushedAt": "2026-11-23T10:38:59Z"
-    },
-    {
-      "repo": "damiampalma/modelo-agente-colaborador",
-      "branch": "main",
-      "pushedAt": "2026-10-21T18:24:57Z"
-    },
-    {
-      "repo": "Shiroo09/munder-model",
-      "branch": "main",
-      "pushedAt": "2026-10-21T19:04:40Z"
-    },
-    {
-      "repo": "Luminary-AI-Solutions/image-moderation-bench",
-      "branch": "main",
-      "pushedAt": "2026-10-21T19:23:31Z"
-    },
-    {
-      "repo": "paulpwo/image-drop-clipboard",
-      "branch": "main",
-      "pushedAt": "2026-10-21T19:19:27Z"
-    },
-    {
-      "repo": "TheLightbulbCompany/lightbulb-plugin",
-      "branch": "main",
-      "pushedAt": "2026-10-27T01:33:17Z"
-    },
-    {
-      "repo": "grozdanov/claude-usage-mod",
-      "branch": "main",
-      "pushedAt": "2026-10-21T22:04:22Z"
-    },
-    {
-      "repo": "Abylakhan/claude-limit-band",
-      "branch": "main",
-      "pushedAt": "2026-10-21T21:31:03Z"
-    },
-    {
-      "repo": "tipyaf/claude-prompt-memo",
-      "branch": "main",
-      "pushedAt": "2026-10-28T14:56:41Z"
-    },
-    {
-      "repo": "UtkarshDubeyGIT/claude-model-router-mod",
-      "branch": "main",
-      "pushedAt": "2026-10-22T19:36:45Z"
-    },
-    {
-      "repo": "timmetim/cli-mod",
-      "branch": "main",
-      "pushedAt": "2026-10-21T21:13:54Z"
-    },
     {
       "repo": "cyberbeest/claude-mods",
       "branch": "main",
@@ -1123,7 +115,7 @@
     {
       "repo": "Flagrare/agent-skills",
       "branch": "main",
-      "pushedAt": "2026-11-30T21:57:05Z"
+      "pushedAt": "2026-12-01T19:19:19Z"
     },
     {
       "repo": "prime-radiant-inc/github-triage",
@@ -1238,7 +230,7 @@
     {
       "repo": "cdeust/ai-architect-mcp-spec",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:04:53Z"
+      "pushedAt": "2026-12-02T02:28:29Z"
     },
     {
       "repo": "cdeust/cortex-viz",
@@ -1343,7 +335,7 @@
     {
       "repo": "svierk/salesforce-skills",
       "branch": "main",
-      "pushedAt": "2026-11-28T21:18:53Z"
+      "pushedAt": "2026-12-01T20:31:51Z"
     },
     {
       "repo": "diblaze/solo",
@@ -1498,7 +490,7 @@
     {
       "repo": "punt-labs/lux",
       "branch": "main",
-      "pushedAt": "2026-11-30T13:17:49Z"
+      "pushedAt": "2026-12-02T02:03:12Z"
     },
     {
       "repo": "thefiredev-cloud/agent-ops-kit",
@@ -1733,7 +725,7 @@
     {
       "repo": "JeongJaeSoon/agent-guard",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:01:25Z"
+      "pushedAt": "2026-12-02T04:29:52Z"
     },
     {
       "repo": "datumbrain/claude-code-privacy-guard",
@@ -1973,7 +965,7 @@
     {
       "repo": "siddiquiamir/model-tracker",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:14:16Z"
+      "pushedAt": "2026-12-02T04:29:31Z"
     },
     {
       "repo": "manikcoco/threat-model-led-pentest",
@@ -2043,7 +1035,7 @@
     {
       "repo": "Javimoh1989/modelo-empresa-claude",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:11:39Z"
+      "pushedAt": "2026-12-02T04:11:31Z"
     },
     {
       "repo": "tommasinigiovanni/ModelDeck",
@@ -2058,7 +1050,7 @@
     {
       "repo": "BoDUD/TFM2-League-Heroes",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:46:23Z"
+      "pushedAt": "2026-12-02T04:29:08Z"
     },
     {
       "repo": "maseungsidea/cache-keep",
@@ -2248,7 +1240,7 @@
     {
       "repo": "s977043/PlanGate",
       "branch": "main",
-      "pushedAt": "2026-12-01T12:09:04Z"
+      "pushedAt": "2026-12-02T00:28:33Z"
     },
     {
       "repo": "AutomateLab-tech/ai-seo-magic-button",
@@ -2393,7 +1385,7 @@
     {
       "repo": "wenlan-app/wenlan",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:13:53Z"
+      "pushedAt": "2026-12-02T04:01:56Z"
     },
     {
       "repo": "bitranox/igittigitt",
@@ -2478,7 +1470,7 @@
     {
       "repo": "paraqualis/paraqualis-gxp",
       "branch": "main",
-      "pushedAt": "2026-12-01T01:37:15Z"
+      "pushedAt": "2026-12-02T01:51:49Z"
     },
     {
       "repo": "cagdasyurekli/agy-worker",
@@ -2543,7 +1535,7 @@
     {
       "repo": "ika100/sdlc-foundry",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:53:29Z"
+      "pushedAt": "2026-12-02T03:13:19Z"
     },
     {
       "repo": "designmotionhq/ux-states",
@@ -2583,12 +1575,12 @@
     {
       "repo": "Baber002/mortgage-pricing-plugin-blueprint",
       "branch": "main",
-      "pushedAt": "2026-12-01T02:48:02Z"
+      "pushedAt": "2026-12-01T19:57:41Z"
     },
     {
       "repo": "xmejkal/spark",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:52:46Z"
+      "pushedAt": "2026-12-02T00:01:54Z"
     },
     {
       "repo": "playcanvas/stage",
@@ -2628,7 +1620,7 @@
     {
       "repo": "drnachio/postext",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:59:39Z"
+      "pushedAt": "2026-12-01T19:44:06Z"
     },
     {
       "repo": "hamza-aziz-ai/codex-claude-council",
@@ -2648,7 +1640,7 @@
     {
       "repo": "Frun1753/claude-codecraft-toolkit",
       "branch": "main",
-      "pushedAt": "2026-12-01T02:36:17Z"
+      "pushedAt": "2026-12-01T19:54:38Z"
     },
     {
       "repo": "anandkaranubc/git-into-gsoc",
@@ -2728,7 +1720,7 @@
     {
       "repo": "dna-seq/just-module-creator",
       "branch": "main",
-      "pushedAt": "2026-12-01T03:54:58Z"
+      "pushedAt": "2026-12-02T04:13:53Z"
     },
     {
       "repo": "ColoMiranda/claude-mods",
@@ -2998,7 +1990,7 @@
     {
       "repo": "monte3l/m3l-groundwork",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:04:34Z"
+      "pushedAt": "2026-12-02T00:07:46Z"
     },
     {
       "repo": "Ryuketsukami/auto-job-hunt-skill",
@@ -3038,7 +2030,7 @@
     {
       "repo": "quemsah/awesome-claude-plugins",
       "branch": "main",
-      "pushedAt": "2026-12-01T06:51:27Z"
+      "pushedAt": "2026-12-02T03:42:56Z"
     },
     {
       "repo": "seyedehsanhadi/sloptrim",
@@ -3118,7 +2110,7 @@
     {
       "repo": "raj-rangani/kiasi",
       "branch": "main",
-      "pushedAt": "2026-11-30T13:56:59Z"
+      "pushedAt": "2026-12-01T21:29:04Z"
     },
     {
       "repo": "DavidAEriksson/deltaview",
@@ -3208,7 +2200,7 @@
     {
       "repo": "curie-eng/curie",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:08:45Z"
+      "pushedAt": "2026-12-02T04:13:13Z"
     },
     {
       "repo": "sudais-khalid/vibe-ship",
@@ -3253,7 +2245,7 @@
     {
       "repo": "synaptik-app/synaptik",
       "branch": "main",
-      "pushedAt": "2026-11-28T19:53:48Z"
+      "pushedAt": "2026-12-01T21:02:54Z"
     },
     {
       "repo": "gregts/reskin-for-claude",
@@ -3658,12 +2650,12 @@
     {
       "repo": "punt-labs/punt-kit",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:47:50Z"
+      "pushedAt": "2026-12-01T23:46:35Z"
     },
     {
       "repo": "rezzminator/engine-sync",
       "branch": "develop",
-      "pushedAt": "2026-11-30T23:27:09Z"
+      "pushedAt": "2026-12-01T21:43:55Z"
     },
     {
       "repo": "lucasfanech/google-play-launch-kit",
@@ -3743,7 +2735,7 @@
     {
       "repo": "jkf87/mod-guide",
       "branch": "main",
-      "pushedAt": "2026-12-01T09:47:34Z"
+      "pushedAt": "2026-12-01T22:53:34Z"
     },
     {
       "repo": "jflessenkemper/easy-red-2-claude-plugin",
@@ -3788,7 +2780,7 @@
     {
       "repo": "DustyStudy/claude-code-guardrails",
       "branch": "main",
-      "pushedAt": "2026-11-30T03:24:19Z"
+      "pushedAt": "2026-12-02T02:13:42Z"
     },
     {
       "repo": "JingbiaoMei/Tokdash",
@@ -3803,7 +2795,7 @@
     {
       "repo": "punt-labs/biff",
       "branch": "main",
-      "pushedAt": "2026-12-01T08:35:09Z"
+      "pushedAt": "2026-12-01T23:52:51Z"
     },
     {
       "repo": "inferencegod/autonomy-loop",
@@ -3833,7 +2825,7 @@
     {
       "repo": "gramatr/claude-plugin-guards",
       "branch": "main",
-      "pushedAt": "2026-11-04T16:35:20Z"
+      "pushedAt": "2026-12-01T22:45:43Z"
     },
     {
       "repo": "zapier/zapier-mcp",
@@ -3843,7 +2835,7 @@
     {
       "repo": "matryoshka-paradigms/business-frameworks",
       "branch": "main",
-      "pushedAt": "2026-11-18T15:07:22Z"
+      "pushedAt": "2026-12-01T19:19:06Z"
     },
     {
       "repo": "Tulgs61/claude-plugins",
@@ -3863,7 +2855,7 @@
     {
       "repo": "google/elephant-goldfish-model",
       "branch": "main",
-      "pushedAt": "2026-12-01T02:19:05Z"
+      "pushedAt": "2026-12-02T01:28:34Z"
     },
     {
       "repo": "mkebiclioglu/formlabs-claude-skills",
@@ -4063,7 +3055,7 @@
     {
       "repo": "m4bwav/threewright",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:31:49Z"
+      "pushedAt": "2026-12-02T00:59:07Z"
     },
     {
       "repo": "ronalc90/Visual-code-Latigo-Claude",
@@ -4603,7 +3595,7 @@
     {
       "repo": "monte3l/m3l-output-governor",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:56:51Z"
+      "pushedAt": "2026-12-02T00:09:04Z"
     },
     {
       "repo": "mydal-lab/hypothesis-teams",
@@ -4638,7 +3630,7 @@
     {
       "repo": "benomite/brigade",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:17:24Z"
+      "pushedAt": "2026-12-01T23:01:06Z"
     },
     {
       "repo": "findot-ai/ant-nest",
@@ -4723,7 +3715,7 @@
     {
       "repo": "monte3l/m3l-plugins",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:53:47Z"
+      "pushedAt": "2026-12-02T00:09:07Z"
     },
     {
       "repo": "DannerAly/scroll-story-3d",
@@ -5488,7 +4480,7 @@
     {
       "repo": "Mahalanobis-Systems/aot-kit",
       "branch": "main",
-      "pushedAt": "2026-11-20T14:40:22Z"
+      "pushedAt": "2026-12-01T20:01:56Z"
     },
     {
       "repo": "Soffritto-Technologies/chefs-table",
@@ -5618,7 +4610,7 @@
     {
       "repo": "ikoro-labs/forge",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:13:28Z"
+      "pushedAt": "2026-12-02T02:56:31Z"
     },
     {
       "repo": "r-hural/evidence-echo",
@@ -5713,7 +4705,7 @@
     {
       "repo": "routinerun/routinerun",
       "branch": "main",
-      "pushedAt": "2026-11-30T17:53:13Z"
+      "pushedAt": "2026-12-01T19:05:49Z"
     },
     {
       "repo": "jamdesk/jamdesk-claude-plugin",
@@ -5763,7 +4755,7 @@
     {
       "repo": "tammai/sdlc",
       "branch": "main",
-      "pushedAt": "2026-12-01T09:40:27Z"
+      "pushedAt": "2026-12-02T00:20:11Z"
     },
     {
       "repo": "uulucky/claude-skill-eu-einvoice",
@@ -6288,7 +5280,7 @@
     {
       "repo": "Sylad/cadence",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:46:14Z"
+      "pushedAt": "2026-12-01T20:05:37Z"
     },
     {
       "repo": "nyad-dev/dancing-claude",
@@ -6613,7 +5605,7 @@
     {
       "repo": "sno-ai/sno-station-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:12:21Z"
+      "pushedAt": "2026-12-02T02:33:26Z"
     },
     {
       "repo": "amlei/amlei-resume",
@@ -6643,7 +5635,7 @@
     {
       "repo": "Ovich/swarmstorm",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:35:44Z"
+      "pushedAt": "2026-12-01T21:03:30Z"
     },
     {
       "repo": "phazurlabs/install-labs",
@@ -6913,7 +5905,7 @@
     {
       "repo": "myowinthein/agent-helm",
       "branch": "main",
-      "pushedAt": "2026-12-01T08:40:13Z"
+      "pushedAt": "2026-12-01T19:41:36Z"
     },
     {
       "repo": "lfoletti/thalamus",
@@ -7123,7 +6115,7 @@
     {
       "repo": "alexaiarchitect/google-adk-skills",
       "branch": "main",
-      "pushedAt": "2026-11-28T22:56:29Z"
+      "pushedAt": "2026-12-02T00:18:07Z"
     },
     {
       "repo": "Mattufia/vibetake",
@@ -7383,7 +6375,7 @@
     {
       "repo": "devbasex/ai-plugins",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:41:09Z"
+      "pushedAt": "2026-12-02T04:30:26Z"
     },
     {
       "repo": "andrelair-platform/claude-platform-plugin",
@@ -7498,7 +6490,7 @@
     {
       "repo": "invinby/claude-code-ru",
       "branch": "main",
-      "pushedAt": "2026-10-25T02:44:29Z"
+      "pushedAt": "2026-12-02T04:27:24Z"
     },
     {
       "repo": "istb16/dev-orchestra",
@@ -8353,7 +7345,7 @@
     {
       "repo": "n0nuser/goodcodereview",
       "branch": "main",
-      "pushedAt": "2026-11-29T19:37:40Z"
+      "pushedAt": "2026-12-01T23:12:40Z"
     },
     {
       "repo": "jmshinhwa/month-end-back-office",
@@ -8508,7 +7500,7 @@
     {
       "repo": "dravensoft-dev/arena",
       "branch": "main",
-      "pushedAt": "2026-11-23T01:13:05Z"
+      "pushedAt": "2026-12-01T23:56:22Z"
     },
     {
       "repo": "fuck-algorithm/leetcode-skills",
@@ -8718,7 +7710,7 @@
     {
       "repo": "mjderoode/statamic-kit",
       "branch": "main",
-      "pushedAt": "2026-11-28T00:16:59Z"
+      "pushedAt": "2026-12-01T20:23:00Z"
     },
     {
       "repo": "ananthanandanan/skills",
@@ -9043,7 +8035,7 @@
     {
       "repo": "Analytically-ai/truequery",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:54:14Z"
+      "pushedAt": "2026-12-01T21:00:45Z"
     },
     {
       "repo": "mengjiasun1992/structural-llm-wiki",
@@ -9138,7 +8130,7 @@
     {
       "repo": "SummerRiversound/awesome-claude-harness",
       "branch": "main",
-      "pushedAt": "2026-12-01T07:12:51Z"
+      "pushedAt": "2026-12-02T04:28:22Z"
     },
     {
       "repo": "saishashank-a/catch-me-if-you-scan",
@@ -9433,7 +8425,7 @@
     {
       "repo": "ncaq/konoka",
       "branch": "master",
-      "pushedAt": "2026-12-01T03:07:05Z"
+      "pushedAt": "2026-12-02T04:31:27Z"
     },
     {
       "repo": "deployhq/deployhq-cli",
@@ -9748,7 +8740,7 @@
     {
       "repo": "tolsocooperations/free-claude-code",
       "branch": "main",
-      "pushedAt": "2026-12-01T02:34:22Z"
+      "pushedAt": "2026-12-01T19:54:12Z"
     },
     {
       "repo": "hg913488/claude-code-retro-skins",
@@ -9824,11 +8816,6 @@
       "repo": "trin-zenityx/fast-chat-mode",
       "branch": "main",
       "pushedAt": "2026-10-26T14:52:57Z"
-    },
-    {
-      "repo": "whoseunassailable/queue-tea",
-      "branch": "main",
-      "pushedAt": "2026-12-01T18:29:00Z"
     },
     {
       "repo": "martina9516/uncensored-ai-models",
@@ -9928,7 +8915,7 @@
     {
       "repo": "dmealing/small-model-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T06:59:45Z"
+      "pushedAt": "2026-12-02T03:31:45Z"
     },
     {
       "repo": "CodaVibe/betterprompt",
@@ -9953,7 +8940,7 @@
     {
       "repo": "On-100K-Lisse/travail-avec-ia",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:59:48Z"
+      "pushedAt": "2026-12-02T00:59:10Z"
     },
     {
       "repo": "FUSEis/emet-plugin",
@@ -10033,7 +9020,7 @@
     {
       "repo": "tuyenht/Bearingkit",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:12:06Z"
+      "pushedAt": "2026-12-02T04:22:06Z"
     },
     {
       "repo": "charlesphilippebelhadj/avaa-dev-flow-trace",
@@ -10048,7 +9035,7 @@
     {
       "repo": "IRC-ireadcustomer/akon-finance",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:41:43Z"
+      "pushedAt": "2026-12-02T02:52:59Z"
     },
     {
       "repo": "Sumzee/agency-finance-skills",
@@ -10298,12 +9285,12 @@
     {
       "repo": "Commercializer-ai/commercializer-mcp",
       "branch": "main",
-      "pushedAt": "2026-11-03T05:49:49Z"
+      "pushedAt": "2026-12-02T03:46:46Z"
     },
     {
       "repo": "screenrig/plugin",
       "branch": "main",
-      "pushedAt": "2026-11-30T02:15:31Z"
+      "pushedAt": "2026-12-01T18:25:37Z"
     },
     {
       "repo": "AgiannidisMD/stolos-seo-audit",
@@ -10398,7 +9385,7 @@
     {
       "repo": "Manuele-T/claude-model-router",
       "branch": "main",
-      "pushedAt": "2026-11-30T20:02:11Z"
+      "pushedAt": "2026-12-01T20:30:39Z"
     },
     {
       "repo": "sanchittandon86/interview-claude-modal",
@@ -10698,12 +9685,12 @@
     {
       "repo": "thinx-pro/agent-preflight",
       "branch": "main",
-      "pushedAt": "2026-12-01T01:59:22Z"
+      "pushedAt": "2026-12-02T02:07:23Z"
     },
     {
       "repo": "geronco/commandvault-library",
       "branch": "main",
-      "pushedAt": "2026-12-01T03:30:36Z"
+      "pushedAt": "2026-12-02T03:28:32Z"
     },
     {
       "repo": "Alejo2075/claude-code-aws",
@@ -10888,7 +9875,7 @@
     {
       "repo": "MichaelYcJo/AgenticSeal",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:41:09Z"
+      "pushedAt": "2026-12-02T03:14:46Z"
     },
     {
       "repo": "shahet1124/easeflow",
@@ -11013,7 +10000,7 @@
     {
       "repo": "TJS-21/claude-mod-openpoints",
       "branch": "main",
-      "pushedAt": "2026-11-14T21:45:01Z"
+      "pushedAt": "2026-12-01T21:54:01Z"
     },
     {
       "repo": "nasaro-pro/claude-prompt-template",
@@ -11068,7 +10055,7 @@
     {
       "repo": "woongjo-private/usage-pane",
       "branch": "main",
-      "pushedAt": "2026-11-29T12:02:31Z"
+      "pushedAt": "2026-12-02T04:06:39Z"
     },
     {
       "repo": "yuxin28/usage-band",
@@ -11228,7 +10215,7 @@
     {
       "repo": "quantcdn/agent-skills",
       "branch": "main",
-      "pushedAt": "2026-11-25T06:12:26Z"
+      "pushedAt": "2026-12-02T04:04:59Z"
     },
     {
       "repo": "JeremyDev87/yessr",
@@ -11993,7 +10980,7 @@
     {
       "repo": "sipkigroup/witness",
       "branch": "main",
-      "pushedAt": "2026-11-27T23:22:22Z"
+      "pushedAt": "2026-12-01T23:21:55Z"
     },
     {
       "repo": "cristobalchumaceiro/phd-tracker",
@@ -12293,7 +11280,7 @@
     {
       "repo": "sweatshop-ai/cc-agent-names",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:11:18Z"
+      "pushedAt": "2026-12-01T20:02:10Z"
     },
     {
       "repo": "stafawashere/webapp-re",
@@ -12458,7 +11445,7 @@
     {
       "repo": "apwn/serpkin",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:56:29Z"
+      "pushedAt": "2026-12-02T02:57:47Z"
     },
     {
       "repo": "vidit19sharma/neogents",
@@ -12743,7 +11730,7 @@
     {
       "repo": "bayshores/godspeed",
       "branch": "main",
-      "pushedAt": "2026-12-01T10:53:17Z"
+      "pushedAt": "2026-12-02T04:31:03Z"
     },
     {
       "repo": "nrzz/claude-code-guardrails",
@@ -12803,7 +11790,7 @@
     {
       "repo": "proc2010-Claude/modulero-ai",
       "branch": "main",
-      "pushedAt": "2026-10-29T23:20:48Z"
+      "pushedAt": "2026-12-01T22:28:59Z"
     },
     {
       "repo": "naimulnashid/token-distribution",
@@ -12963,7 +11950,7 @@
     {
       "repo": "modelplan/modelplan",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:00:47Z"
+      "pushedAt": "2026-12-02T04:02:30Z"
     },
     {
       "repo": "ckcyian23/claude-mods",
@@ -13038,7 +12025,7 @@
     {
       "repo": "itsOmidKarami/kraft",
       "branch": "main",
-      "pushedAt": "2026-11-26T23:28:52Z"
+      "pushedAt": "2026-12-01T19:23:01Z"
     },
     {
       "repo": "amratansh12/directionforge",
@@ -13113,7 +12100,7 @@
     {
       "repo": "Luisotee/agent-mesh",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:10:28Z"
+      "pushedAt": "2026-12-02T04:32:15Z"
     },
     {
       "repo": "rudxognss/ui-picker",
@@ -13128,7 +12115,7 @@
     {
       "repo": "carrick-tools/carrick",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:11:06Z"
+      "pushedAt": "2026-12-01T20:37:31Z"
     },
     {
       "repo": "nordbeam/nordsynk-fortnox-mcp",
@@ -13143,7 +12130,7 @@
     {
       "repo": "younesZT/agentic-coding-standards",
       "branch": "main",
-      "pushedAt": "2026-12-01T02:39:10Z"
+      "pushedAt": "2026-12-01T21:35:15Z"
     },
     {
       "repo": "Orthogon-AI-Labs/agent-verify",
@@ -13193,7 +12180,7 @@
     {
       "repo": "Darkmalan-1987/sparring-reason",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:56:21Z"
+      "pushedAt": "2026-12-01T23:24:38Z"
     },
     {
       "repo": "numable/numable-usage",
@@ -13403,7 +12390,7 @@
     {
       "repo": "theafh/ai-modules",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:54:23Z"
+      "pushedAt": "2026-12-02T01:47:45Z"
     },
     {
       "repo": "sohosteve/claude-quiz-mod",
@@ -13513,7 +12500,7 @@
     {
       "repo": "Nyquest-ai/nyquest-claude-mcp",
       "branch": "main",
-      "pushedAt": "2026-10-28T15:38:18Z"
+      "pushedAt": "2026-12-01T23:04:10Z"
     },
     {
       "repo": "Adi-Hulan/YourTeam",
@@ -13638,7 +12625,7 @@
     {
       "repo": "ubaidillahhsn-cyber/claude-deck-injector",
       "branch": "main",
-      "pushedAt": "2026-12-01T02:36:14Z"
+      "pushedAt": "2026-12-01T21:32:50Z"
     },
     {
       "repo": "r-hural/Hive-Mind-Digest",
@@ -13683,7 +12670,7 @@
     {
       "repo": "pironjulien/NexusSystem",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:02:35Z"
+      "pushedAt": "2026-12-01T23:42:19Z"
     },
     {
       "repo": "cogine-ai/marketplace",
@@ -13818,7 +12805,7 @@
     {
       "repo": "kunickiaj/codemem",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:16:57Z"
+      "pushedAt": "2026-12-02T04:09:07Z"
     },
     {
       "repo": "OutSystems/outsystems11-mcp",
@@ -13863,7 +12850,7 @@
     {
       "repo": "fulgas/claude-a2a",
       "branch": "main",
-      "pushedAt": "2026-12-01T11:02:15Z"
+      "pushedAt": "2026-12-01T22:46:19Z"
     },
     {
       "repo": "breferrari/xcrew",
@@ -14143,7 +13130,7 @@
     {
       "repo": "ducdg88/ducpt-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T00:26:41Z"
+      "pushedAt": "2026-12-02T00:15:46Z"
     },
     {
       "repo": "minus1ms-dev/phrasebook",
@@ -14423,7 +13410,7 @@
     {
       "repo": "coolbress/plinth",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:05:30Z"
+      "pushedAt": "2026-12-02T04:15:57Z"
     },
     {
       "repo": "amarduwal/masterprompt",
@@ -14788,7 +13775,7 @@
     {
       "repo": "lyudmylan/charter",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:57:47Z"
+      "pushedAt": "2026-12-01T21:05:03Z"
     },
     {
       "repo": "clemcube/seatbelt-lite",
@@ -14798,7 +13785,7 @@
     {
       "repo": "Ovid/paad",
       "branch": "main",
-      "pushedAt": "2026-11-30T13:55:44Z"
+      "pushedAt": "2026-12-01T21:26:14Z"
     },
     {
       "repo": "JiramedFirst/TVideo",
@@ -14913,7 +13900,7 @@
     {
       "repo": "synaptiai/agent-capability-standard",
       "branch": "main",
-      "pushedAt": "2026-12-01T11:39:33Z"
+      "pushedAt": "2026-12-01T23:42:46Z"
     },
     {
       "repo": "mk-quantlabs/claude-agent-status",
@@ -14988,7 +13975,7 @@
     {
       "repo": "skmtc/skmtc",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:19:49Z"
+      "pushedAt": "2026-12-01T22:18:48Z"
     },
     {
       "repo": "AndrewDongminYoo/rn-agents-kit",
@@ -15013,7 +14000,7 @@
     {
       "repo": "giovi321/smalltv-mod",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:45:32Z"
+      "pushedAt": "2026-12-01T19:33:17Z"
     },
     {
       "repo": "zVertiXx2/Mentari-Mod-Claude",
@@ -15093,7 +14080,7 @@
     {
       "repo": "emeraldleaf/okl",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:58:15Z"
+      "pushedAt": "2026-12-02T04:06:18Z"
     },
     {
       "repo": "ku5ic/claude-kit",
@@ -15108,7 +14095,7 @@
     {
       "repo": "pixelfactoryio/theway",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:29:14Z"
+      "pushedAt": "2026-12-02T01:27:44Z"
     },
     {
       "repo": "snowy-ghost/ovenlight",
@@ -15128,7 +14115,7 @@
     {
       "repo": "idean3885/claude-ops-agent",
       "branch": "main",
-      "pushedAt": "2026-12-01T02:18:16Z"
+      "pushedAt": "2026-12-02T00:54:34Z"
     },
     {
       "repo": "smyrna-pergamum/Claude-Code-Fallback",
@@ -15158,7 +14145,7 @@
     {
       "repo": "nikolai-vysotskyi/trace-mcp",
       "branch": "master",
-      "pushedAt": "2026-12-01T12:44:45Z"
+      "pushedAt": "2026-12-01T23:29:00Z"
     },
     {
       "repo": "sparklingneuronics/sparkling-skills",
@@ -15273,7 +14260,7 @@
     {
       "repo": "kkoo95/claude-mods",
       "branch": "master",
-      "pushedAt": "2026-12-01T12:10:19Z"
+      "pushedAt": "2026-12-01T22:17:50Z"
     },
     {
       "repo": "heberholanda/Claude-RemoteQR",
@@ -15378,7 +14365,7 @@
     {
       "repo": "sprakash57/claude-usage-line",
       "branch": "main",
-      "pushedAt": "2026-11-29T11:15:06Z"
+      "pushedAt": "2026-12-01T20:09:51Z"
     },
     {
       "repo": "squeaksquad/progress-led",
@@ -15403,7 +14390,7 @@
     {
       "repo": "nano-o/isabelle-formal-modeling-tooling",
       "branch": "main",
-      "pushedAt": "2026-11-25T23:53:52Z"
+      "pushedAt": "2026-12-02T04:23:16Z"
     },
     {
       "repo": "VS3hdav3/lodestone",
@@ -15493,7 +14480,7 @@
     {
       "repo": "Hypelocal-Dev/motion-video-skills",
       "branch": "main",
-      "pushedAt": "2026-11-26T00:07:21Z"
+      "pushedAt": "2026-12-01T22:09:06Z"
     },
     {
       "repo": "itsomidho/clawd-notify",
@@ -15668,7 +14655,7 @@
     {
       "repo": "Enjoyoer/loadout",
       "branch": "main",
-      "pushedAt": "2026-12-01T11:04:55Z"
+      "pushedAt": "2026-12-01T22:03:16Z"
     },
     {
       "repo": "kpmfyi/lookout",
@@ -15858,7 +14845,7 @@
     {
       "repo": "devsolux/storytold",
       "branch": "main",
-      "pushedAt": "2026-11-27T12:27:22Z"
+      "pushedAt": "2026-12-02T00:10:09Z"
     },
     {
       "repo": "GiovanBelle/ghosted",
@@ -15963,7 +14950,7 @@
     {
       "repo": "davidmcaru/d-137",
       "branch": "main",
-      "pushedAt": "2026-11-28T23:51:39Z"
+      "pushedAt": "2026-12-01T20:34:32Z"
     },
     {
       "repo": "graphicsgurl/claude-done-chime",
@@ -16053,7 +15040,7 @@
     {
       "repo": "guaardvark/guaardvark",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:09:56Z"
+      "pushedAt": "2026-12-02T04:13:14Z"
     },
     {
       "repo": "shindo107/plan-build-review",
@@ -16063,7 +15050,7 @@
     {
       "repo": "goedelsoup/yidam",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:17:30Z"
+      "pushedAt": "2026-12-02T00:37:35Z"
     },
     {
       "repo": "davekim917/anderton",
@@ -16083,7 +15070,7 @@
     {
       "repo": "alexaiarchitect/claude-agent-sdk-skills",
       "branch": "main",
-      "pushedAt": "2026-11-28T23:32:48Z"
+      "pushedAt": "2026-12-01T23:18:20Z"
     },
     {
       "repo": "kostya-epifanov/claude-gantry",
@@ -16183,7 +15170,7 @@
     {
       "repo": "Mcpgate-de/maisecrets",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:05:26Z"
+      "pushedAt": "2026-12-02T03:29:10Z"
     },
     {
       "repo": "piabrota/gramatico",
@@ -16203,7 +15190,7 @@
     {
       "repo": "ReflexioAI/claude-smart",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:42:17Z"
+      "pushedAt": "2026-12-01T23:30:16Z"
     },
     {
       "repo": "JonnesLin/drimva-skill",
@@ -16278,7 +15265,7 @@
     {
       "repo": "xmannv/xusage-for-claude-mods",
       "branch": "main",
-      "pushedAt": "2026-11-27T09:08:11Z"
+      "pushedAt": "2026-12-02T01:51:21Z"
     },
     {
       "repo": "ziedBennour/shell-watch",
@@ -16388,7 +15375,7 @@
     {
       "repo": "derio-net/super-fr",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:11:16Z"
+      "pushedAt": "2026-12-02T04:30:37Z"
     },
     {
       "repo": "monk24215/-project-forge-showcase",
@@ -16603,7 +15590,7 @@
     {
       "repo": "modulestf/modulestf",
       "branch": "master",
-      "pushedAt": "2026-11-28T05:02:43Z"
+      "pushedAt": "2026-12-02T02:52:50Z"
     },
     {
       "repo": "cristi77x/claude-mods",
@@ -16823,7 +15810,7 @@
     {
       "repo": "ne11nn/cantos-plugin",
       "branch": "main",
-      "pushedAt": "2026-11-30T12:39:30Z"
+      "pushedAt": "2026-12-01T20:09:11Z"
     },
     {
       "repo": "clever-cc-plugins/cc-content",
@@ -16863,7 +15850,7 @@
     {
       "repo": "quant-sentiment-ai/claude-equity-research",
       "branch": "main",
-      "pushedAt": "2026-11-29T13:28:47Z"
+      "pushedAt": "2026-12-01T22:45:33Z"
     },
     {
       "repo": "tundra-east/tundra",
@@ -16908,7 +15895,7 @@
     {
       "repo": "AdinathChaudhari/preflight-review",
       "branch": "main",
-      "pushedAt": "2026-11-21T05:21:23Z"
+      "pushedAt": "2026-12-02T01:39:18Z"
     },
     {
       "repo": "o-m-a-r-k/agentic-workflow",
@@ -16918,7 +15905,7 @@
     {
       "repo": "AgentTanuki/agent-guild",
       "branch": "main",
-      "pushedAt": "2026-11-30T17:02:17Z"
+      "pushedAt": "2026-12-02T00:00:43Z"
     },
     {
       "repo": "YahyaLendani/Claude-Skills-orchestrator",
@@ -17093,7 +16080,7 @@
     {
       "repo": "blowhorn-ai/blowhorn-mcp",
       "branch": "master",
-      "pushedAt": "2026-12-01T18:27:45Z"
+      "pushedAt": "2026-12-02T03:25:03Z"
     },
     {
       "repo": "Joymerrevent/professional-statusline",
@@ -17213,7 +16200,7 @@
     {
       "repo": "JacobBrooke95/Claude-Model-Guide",
       "branch": "main",
-      "pushedAt": "2026-12-01T13:17:54Z"
+      "pushedAt": "2026-12-02T00:07:27Z"
     },
     {
       "repo": "zapdingbat777/mobot-claude-mods",
@@ -17273,7 +16260,7 @@
     {
       "repo": "flisk-sh/flisk-model",
       "branch": "main",
-      "pushedAt": "2026-11-30T19:18:01Z"
+      "pushedAt": "2026-12-02T02:34:55Z"
     },
     {
       "repo": "pablosalasd2004/quick-peek-windows",
@@ -17608,7 +16595,7 @@
     {
       "repo": "b-at-neu/port",
       "branch": "dev",
-      "pushedAt": "2026-12-01T14:04:22Z"
+      "pushedAt": "2026-12-02T03:36:42Z"
     },
     {
       "repo": "wpark1025/statusline",
@@ -17628,7 +16615,7 @@
     {
       "repo": "migueww/izumo",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:50:38Z"
+      "pushedAt": "2026-12-01T19:47:00Z"
     },
     {
       "repo": "NathanPannell/job-tracker",
@@ -17798,7 +16785,7 @@
     {
       "repo": "pulumi/agent-skills",
       "branch": "main",
-      "pushedAt": "2026-11-24T14:12:55Z"
+      "pushedAt": "2026-12-01T21:27:10Z"
     },
     {
       "repo": "ilkemerol/foreman",
@@ -17833,7 +16820,7 @@
     {
       "repo": "omegajs-dev/omega",
       "branch": "main",
-      "pushedAt": "2026-12-01T07:48:14Z"
+      "pushedAt": "2026-12-01T18:56:04Z"
     },
     {
       "repo": "itgenius-au/skills-library",
@@ -17923,7 +16910,7 @@
     {
       "repo": "abs1294/fulin-claude-plugins",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:30:32Z"
+      "pushedAt": "2026-12-02T02:11:17Z"
     },
     {
       "repo": "winsley-jeune/harborrank-skills",
@@ -18318,7 +17305,7 @@
     {
       "repo": "modetto-app/modetto",
       "branch": "main",
-      "pushedAt": "2026-11-12T07:44:13Z"
+      "pushedAt": "2026-12-02T01:11:36Z"
     },
     {
       "repo": "AymericW/session-hud",
@@ -18498,7 +17485,7 @@
     {
       "repo": "leosimini/keelokit",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:50:59Z"
+      "pushedAt": "2026-12-02T00:22:46Z"
     },
     {
       "repo": "gosuda/potly",
@@ -18578,7 +17565,7 @@
     {
       "repo": "sergiparpal/claim-ledger",
       "branch": "main",
-      "pushedAt": "2026-12-01T12:48:22Z"
+      "pushedAt": "2026-12-01T22:37:48Z"
     },
     {
       "repo": "keyvwin/b2bsearch-plugin",
@@ -18628,7 +17615,7 @@
     {
       "repo": "Khaymah/sabry-claude-kit",
       "branch": "main",
-      "pushedAt": "2026-11-30T03:46:56Z"
+      "pushedAt": "2026-12-01T21:04:41Z"
     },
     {
       "repo": "vahidkaargar/open-vault-prompt",
@@ -18688,7 +17675,7 @@
     {
       "repo": "rezzminator/rule-control",
       "branch": "develop",
-      "pushedAt": "2026-11-30T23:18:57Z"
+      "pushedAt": "2026-12-01T21:39:10Z"
     },
     {
       "repo": "Amabilekiwi/mod-claude",
@@ -19018,7 +18005,7 @@
     {
       "repo": "messagingme/messagingme-plugin",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:38:56Z"
+      "pushedAt": "2026-12-01T21:21:04Z"
     },
     {
       "repo": "Sunberry95/Unity-Asset-Extractor",
@@ -19098,7 +18085,7 @@
     {
       "repo": "its-magdy/design-twin",
       "branch": "main",
-      "pushedAt": "2026-11-29T18:33:14Z"
+      "pushedAt": "2026-12-01T20:02:30Z"
     },
     {
       "repo": "ShendLlapashtica/leak-guard",
@@ -19588,7 +18575,7 @@
     {
       "repo": "orisonlabs/models",
       "branch": "main",
-      "pushedAt": "2026-11-25T14:37:04Z"
+      "pushedAt": "2026-12-01T22:50:46Z"
     },
     {
       "repo": "jaichandra/xdock",
@@ -19708,7 +18695,7 @@
     {
       "repo": "roomi-fields/roomis-grillhouse",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:56:07Z"
+      "pushedAt": "2026-12-02T01:46:42Z"
     },
     {
       "repo": "FirstClassTree/shapelessai",
@@ -20168,7 +19155,7 @@
     {
       "repo": "nyldn/claude-octopus",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:47:55Z"
+      "pushedAt": "2026-12-02T03:59:27Z"
     },
     {
       "repo": "giladbarnea/soft-skills",
@@ -20513,7 +19500,7 @@
     {
       "repo": "wntic/pyhouse",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:40:09Z"
+      "pushedAt": "2026-12-01T19:49:49Z"
     },
     {
       "repo": "hansohn/marketplace-skills",
@@ -20948,7 +19935,7 @@
     {
       "repo": "Samsung/tizen-agent-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T06:42:59Z"
+      "pushedAt": "2026-12-01T23:31:24Z"
     },
     {
       "repo": "Sagargupta16/kinograph",
@@ -20993,7 +19980,7 @@
     {
       "repo": "iRuSu67/aether-flow",
       "branch": "main",
-      "pushedAt": "2026-11-02T01:40:54Z"
+      "pushedAt": "2026-12-01T20:30:37Z"
     },
     {
       "repo": "jaimecaspor-apuntai/ears-plugin",
@@ -21023,7 +20010,7 @@
     {
       "repo": "Technoetic/semantic-crosscheck",
       "branch": "main",
-      "pushedAt": "2026-11-30T01:03:29Z"
+      "pushedAt": "2026-12-02T00:45:17Z"
     },
     {
       "repo": "adampie/skills",
@@ -21108,7 +20095,7 @@
     {
       "repo": "z0rd0n88/claude-mod-ity",
       "branch": "main",
-      "pushedAt": "2026-11-27T04:25:08Z"
+      "pushedAt": "2026-12-02T03:56:14Z"
     },
     {
       "repo": "onlyarche/claude-mods",
@@ -21208,7 +20195,7 @@
     {
       "repo": "finolabs/plugins",
       "branch": "main",
-      "pushedAt": "2026-11-30T10:36:42Z"
+      "pushedAt": "2026-12-02T02:33:00Z"
     },
     {
       "repo": "neatlisting/neatlisting",
@@ -21248,7 +20235,7 @@
     {
       "repo": "iShaldam/askmux",
       "branch": "main",
-      "pushedAt": "2026-12-01T11:04:10Z"
+      "pushedAt": "2026-12-01T22:51:09Z"
     },
     {
       "repo": "gouravrana7/gtest",
@@ -21258,7 +20245,7 @@
     {
       "repo": "GravLabs/openrig-honcho",
       "branch": "main",
-      "pushedAt": "2026-12-01T01:22:08Z"
+      "pushedAt": "2026-12-01T18:52:56Z"
     },
     {
       "repo": "ElMagoCT/sidenote-mcp",
@@ -21293,7 +20280,7 @@
     {
       "repo": "iShaldam/context-line",
       "branch": "main",
-      "pushedAt": "2026-12-01T01:13:56Z"
+      "pushedAt": "2026-12-01T22:49:49Z"
     },
     {
       "repo": "ridelink0/claude-code-usage-limits",
@@ -21393,7 +20380,7 @@
     {
       "repo": "hmj1026/dhpk",
       "branch": "main",
-      "pushedAt": "2026-12-01T06:39:00Z"
+      "pushedAt": "2026-12-02T00:28:19Z"
     },
     {
       "repo": "wrpbr/pageaudit",
@@ -21718,7 +20705,7 @@
     {
       "repo": "mksglu/context-mode",
       "branch": "main",
-      "pushedAt": "2026-12-01T03:38:20Z"
+      "pushedAt": "2026-12-02T03:35:18Z"
     },
     {
       "repo": "victormarcias/career-mode",
@@ -21837,8 +20824,8 @@
     },
     {
       "repo": "irlm/model-router",
-      "branch": "master",
-      "pushedAt": "2026-11-27T04:18:54Z"
+      "branch": "main",
+      "pushedAt": "2026-12-02T01:02:54Z"
     },
     {
       "repo": "matasarei/quest-hud",
@@ -21848,7 +20835,7 @@
     {
       "repo": "kharabasz/claude-toolkit",
       "branch": "main",
-      "pushedAt": "2026-11-24T10:59:20Z"
+      "pushedAt": "2026-12-01T23:04:32Z"
     },
     {
       "repo": "tomnexttech/vector-store",
@@ -21923,7 +20910,7 @@
     {
       "repo": "hyhmrright/brooks-lint",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:57:15Z"
+      "pushedAt": "2026-12-02T00:37:10Z"
     },
     {
       "repo": "chipfighter/framekeeper",
@@ -21973,7 +20960,7 @@
     {
       "repo": "mailprobe/mcp",
       "branch": "main",
-      "pushedAt": "2026-12-01T13:33:40Z"
+      "pushedAt": "2026-12-01T21:34:21Z"
     },
     {
       "repo": "rautelaanirudh/claude-session-tracker",
@@ -22288,12 +21275,12 @@
     {
       "repo": "Wintersta7e/decision-spec-plan",
       "branch": "main",
-      "pushedAt": "2026-11-30T11:00:42Z"
+      "pushedAt": "2026-12-01T23:11:47Z"
     },
     {
       "repo": "cptjamestiberiouskirk-pixel/trailmark",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:45:33Z"
+      "pushedAt": "2026-12-02T04:17:41Z"
     },
     {
       "repo": "vid-io/vidiq-mcp",
@@ -22303,7 +21290,7 @@
     {
       "repo": "iboss21/animatedwebs-claude",
       "branch": "main",
-      "pushedAt": "2026-11-29T17:23:34Z"
+      "pushedAt": "2026-12-01T21:03:47Z"
     },
     {
       "repo": "softcery/claude-code-voice-chat",
@@ -22393,12 +21380,12 @@
     {
       "repo": "swiftlysingh/excalidraw-cli",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:20:30Z"
+      "pushedAt": "2026-12-01T23:48:12Z"
     },
     {
       "repo": "genclass-dev/GenClass",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:31:50Z"
+      "pushedAt": "2026-12-01T23:08:52Z"
     },
     {
       "repo": "maxvotek/boxerbook-skill",
@@ -22408,7 +21395,7 @@
     {
       "repo": "haiggoh/run-to-completion",
       "branch": "main",
-      "pushedAt": "2026-12-01T11:36:39Z"
+      "pushedAt": "2026-12-01T21:57:10Z"
     },
     {
       "repo": "beehiiv/agents",
@@ -23008,7 +21995,7 @@
     {
       "repo": "memtomem/memtomem",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:14:17Z"
+      "pushedAt": "2026-12-02T04:02:09Z"
     },
     {
       "repo": "ManecoGomes/claude-code-bitwarden",
@@ -23163,7 +22150,7 @@
     {
       "repo": "quill-27f/cellix",
       "branch": "main",
-      "pushedAt": "2026-12-01T00:22:17Z"
+      "pushedAt": "2026-12-02T00:34:49Z"
     },
     {
       "repo": "Nazareneism/scratchpad-finder",
@@ -23183,7 +22170,7 @@
     {
       "repo": "GoogleCloudPlatform/BigQuery-Agent-Analytics-Plugins",
       "branch": "main",
-      "pushedAt": "2026-11-30T23:37:33Z"
+      "pushedAt": "2026-12-01T20:41:45Z"
     },
     {
       "repo": "searchiz/searchiz-skill",
@@ -23233,7 +22220,7 @@
     {
       "repo": "ChrAlpha/tmux-agent-experience",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:00:00Z"
+      "pushedAt": "2026-12-02T03:04:23Z"
     },
     {
       "repo": "GoalPower-ai/goalpower-for-claude",
@@ -23478,7 +22465,7 @@
     {
       "repo": "Derinbay-Labs/console-band",
       "branch": "master",
-      "pushedAt": "2026-11-30T10:59:24Z"
+      "pushedAt": "2026-12-02T02:56:41Z"
     },
     {
       "repo": "aeriondyseti/command-highlight",
@@ -24003,7 +22990,7 @@
     {
       "repo": "AIops-tools/marketplace",
       "branch": "main",
-      "pushedAt": "2026-11-06T10:00:18Z"
+      "pushedAt": "2026-12-02T01:41:04Z"
     },
     {
       "repo": "dylandifilippo/loadout",
@@ -24038,7 +23025,7 @@
     {
       "repo": "candorsystems/candor-finance",
       "branch": "main",
-      "pushedAt": "2026-11-30T17:41:37Z"
+      "pushedAt": "2026-12-02T00:28:02Z"
     },
     {
       "repo": "Webly-AI/webly-plugin",
@@ -24053,7 +23040,7 @@
     {
       "repo": "DoctorMozg/claude-pipelines",
       "branch": "master",
-      "pushedAt": "2026-11-30T08:24:00Z"
+      "pushedAt": "2026-12-02T01:43:21Z"
     },
     {
       "repo": "majidkabir/customer-mask",
@@ -24438,12 +23425,12 @@
     {
       "repo": "june9593/memarium-plugin",
       "branch": "main",
-      "pushedAt": "2026-11-23T17:27:23Z"
+      "pushedAt": "2026-12-02T03:03:23Z"
     },
     {
       "repo": "Kortek-Tecnologia/claude-padrao",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:42:28Z"
+      "pushedAt": "2026-12-01T19:36:25Z"
     },
     {
       "repo": "QuintinBotes/orbit",
@@ -24498,7 +23485,7 @@
     {
       "repo": "AgentBigBrain/Tedd",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:44:40Z"
+      "pushedAt": "2026-12-01T22:33:00Z"
     },
     {
       "repo": "azoni/claude-usage-meter",
@@ -24578,7 +23565,7 @@
     {
       "repo": "Getty/ruler",
       "branch": "main",
-      "pushedAt": "2026-11-26T19:16:37Z"
+      "pushedAt": "2026-12-02T02:26:04Z"
     },
     {
       "repo": "nodriver-project/chromeleon-mcp",
@@ -24698,7 +23685,7 @@
     {
       "repo": "mcorona/genai-engineering-lab",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:37:13Z"
+      "pushedAt": "2026-12-01T23:22:51Z"
     },
     {
       "repo": "Takramer/isomorph",
@@ -24743,7 +23730,7 @@
     {
       "repo": "Lindenjefferson/foreman",
       "branch": "main",
-      "pushedAt": "2026-11-25T14:31:59Z"
+      "pushedAt": "2026-12-01T20:53:13Z"
     },
     {
       "repo": "Lindenjefferson/account-switcher",
@@ -24853,12 +23840,12 @@
     {
       "repo": "Balance0014/claude-code-when-to-clear",
       "branch": "main",
-      "pushedAt": "2026-11-27T11:17:28Z"
+      "pushedAt": "2026-12-02T03:30:18Z"
     },
     {
       "repo": "Balance0014/claude-code-claim-check",
       "branch": "main",
-      "pushedAt": "2026-11-27T11:17:24Z"
+      "pushedAt": "2026-12-02T03:28:19Z"
     },
     {
       "repo": "LuzianMe/living-notes",
@@ -25248,12 +24235,12 @@
     {
       "repo": "LuzianMe/myco-notes",
       "branch": "main",
-      "pushedAt": "2026-11-27T15:58:26Z"
+      "pushedAt": "2026-12-01T23:00:58Z"
     },
     {
       "repo": "ChanMeng666/archlang",
       "branch": "main",
-      "pushedAt": "2026-12-01T03:52:52Z"
+      "pushedAt": "2026-12-02T04:14:44Z"
     },
     {
       "repo": "alpit-patel/seo-aeo-geo-kit",
@@ -25608,7 +24595,7 @@
     {
       "repo": "alexzfe/hsops",
       "branch": "main",
-      "pushedAt": "2026-11-05T07:53:34Z"
+      "pushedAt": "2026-12-01T19:53:10Z"
     },
     {
       "repo": "pablogiaccaglia/writing-register",
@@ -25943,7 +24930,7 @@
     {
       "repo": "aimsise/simple-workflow",
       "branch": "main",
-      "pushedAt": "2026-12-01T01:23:08Z"
+      "pushedAt": "2026-12-01T21:45:31Z"
     },
     {
       "repo": "Kennmarq-com/kennmarq-agent-kit",
@@ -26213,7 +25200,7 @@
     {
       "repo": "isabel-nh/claude-sentinel",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:09:02Z"
+      "pushedAt": "2026-12-01T19:40:14Z"
     },
     {
       "repo": "HeetroNoft/claude-mods",
@@ -26398,7 +25385,7 @@
     {
       "repo": "Horace-Maxwell/UI-Evaluator",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:45:10Z"
+      "pushedAt": "2026-12-02T02:29:59Z"
     },
     {
       "repo": "enricoluchiari/logos-app-skill",
@@ -26423,7 +25410,7 @@
     {
       "repo": "FreddyZeta1847/blueprint",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:14:40Z"
+      "pushedAt": "2026-12-01T21:04:11Z"
     },
     {
       "repo": "MusAutomation/darijadz-skill",
@@ -26453,7 +25440,7 @@
     {
       "repo": "FastBound/skills",
       "branch": "master",
-      "pushedAt": "2026-11-21T02:24:41Z"
+      "pushedAt": "2026-12-02T03:12:03Z"
     },
     {
       "repo": "efraimnabil/talk-video",
@@ -26733,7 +25720,7 @@
     {
       "repo": "annotant/tranchant",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:11:09Z"
+      "pushedAt": "2026-12-01T21:58:10Z"
     },
     {
       "repo": "Enterprise-DNA-OS/threat-modelling-for-claude-code",
@@ -26828,7 +25815,7 @@
     {
       "repo": "ducky8x/session-kit",
       "branch": "main",
-      "pushedAt": "2026-11-30T22:30:43Z"
+      "pushedAt": "2026-12-02T01:34:19Z"
     },
     {
       "repo": "andryorelabs/emet",
@@ -26908,7 +25895,7 @@
     {
       "repo": "CodaColaLight/nightmill",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:14:46Z"
+      "pushedAt": "2026-12-01T22:53:39Z"
     },
     {
       "repo": "logospell/logospell-mcp-server",
@@ -26948,7 +25935,7 @@
     {
       "repo": "theaigroup-ai/nowitknows",
       "branch": "main",
-      "pushedAt": "2026-11-30T19:37:11Z"
+      "pushedAt": "2026-12-01T22:25:58Z"
     },
     {
       "repo": "AI-Hustler69/soundcloud-dj-plugin",
@@ -28678,7 +27665,7 @@
     {
       "repo": "Clear-Sights/Makoto",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:38:04Z"
+      "pushedAt": "2026-12-02T00:06:49Z"
     },
     {
       "repo": "nishaj0/claude-for-everything",
@@ -28758,7 +27745,7 @@
     {
       "repo": "SomeClown/the-foundry",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:00:07Z"
+      "pushedAt": "2026-12-01T22:57:07Z"
     },
     {
       "repo": "muppio/clawd-pet",
@@ -29113,7 +28100,7 @@
     {
       "repo": "turbo-notify/agent-skills",
       "branch": "main",
-      "pushedAt": "2026-11-30T09:24:04Z"
+      "pushedAt": "2026-12-02T02:55:19Z"
     },
     {
       "repo": "Leehyunbin0131/claude-ros2-skills",
@@ -29283,7 +28270,7 @@
     {
       "repo": "arcobaleno64/agy-plugin-cc",
       "branch": "main",
-      "pushedAt": "2026-12-01T05:09:06Z"
+      "pushedAt": "2026-12-02T02:19:52Z"
     },
     {
       "repo": "saparjohnick/agents_control",
@@ -29298,7 +28285,7 @@
     {
       "repo": "maison-gr/maisongr-skills",
       "branch": "main",
-      "pushedAt": "2026-11-26T04:51:14Z"
+      "pushedAt": "2026-12-02T02:41:58Z"
     },
     {
       "repo": "Romain-LM-Dev/claude-skills-and-team-for-every-project",
@@ -29823,7 +28810,7 @@
     {
       "repo": "OrodruinLabs/beacons",
       "branch": "main",
-      "pushedAt": "2026-11-06T17:45:05Z"
+      "pushedAt": "2026-12-01T20:58:46Z"
     },
     {
       "repo": "ATCamposs/tlc-ponytail",
@@ -29913,7 +28900,7 @@
     {
       "repo": "laaielichter/Threesmith",
       "branch": "main",
-      "pushedAt": "2026-12-01T10:39:31Z"
+      "pushedAt": "2026-12-02T00:36:42Z"
     },
     {
       "repo": "vivekbhange-hub/job-hunt-skill",
@@ -30043,7 +29030,7 @@
     {
       "repo": "dspv/caprock",
       "branch": "master",
-      "pushedAt": "2026-12-01T16:57:26Z"
+      "pushedAt": "2026-12-01T23:01:46Z"
     },
     {
       "repo": "devoncarew/flutter-slipstream",
@@ -30148,7 +29135,7 @@
     {
       "repo": "leecgeorge/telescoping-sdd",
       "branch": "main",
-      "pushedAt": "2026-11-07T23:52:52Z"
+      "pushedAt": "2026-12-02T00:58:59Z"
     },
     {
       "repo": "calexandre/homeassistant-assistant",
@@ -30168,7 +29155,7 @@
     {
       "repo": "dinooo13/good-vibes-only",
       "branch": "main",
-      "pushedAt": "2026-11-26T00:01:25Z"
+      "pushedAt": "2026-12-01T23:37:30Z"
     },
     {
       "repo": "Leks2000/claude-code-monitor",
@@ -30323,7 +29310,7 @@
     {
       "repo": "Dr-Titus100/titus-humanizer",
       "branch": "main",
-      "pushedAt": "2026-11-30T05:43:22Z"
+      "pushedAt": "2026-12-02T03:59:21Z"
     },
     {
       "repo": "atinder-harika/reel-reactor",
@@ -30338,7 +29325,7 @@
     {
       "repo": "rgadda/frontend-eng-team",
       "branch": "main",
-      "pushedAt": "2026-11-25T06:05:35Z"
+      "pushedAt": "2026-12-01T19:41:48Z"
     },
     {
       "repo": "blaisebarrette/Plugin-Claude-Code---Sub-agents",
@@ -30348,12 +29335,12 @@
     {
       "repo": "slasher-bot/slasher",
       "branch": "master",
-      "pushedAt": "2026-12-01T07:47:55Z"
+      "pushedAt": "2026-12-01T20:28:43Z"
     },
     {
       "repo": "hirokidoi/claude-plugins",
       "branch": "master",
-      "pushedAt": "2026-11-16T07:05:30Z"
+      "pushedAt": "2026-12-02T00:38:34Z"
     },
     {
       "repo": "webasu-git/AIcarnation",
@@ -30493,7 +29480,7 @@
     {
       "repo": "Bugb-Technologies/bravos-plugins",
       "branch": "main",
-      "pushedAt": "2026-11-30T21:07:36Z"
+      "pushedAt": "2026-12-01T20:45:28Z"
     },
     {
       "repo": "loctu0402/prof-DA",
@@ -30628,7 +29615,7 @@
     {
       "repo": "timoncool/google-ai-mode-mcp",
       "branch": "main",
-      "pushedAt": "2026-12-01T01:47:46Z"
+      "pushedAt": "2026-12-01T21:11:47Z"
     },
     {
       "repo": "amirtestai2030/rtl-hebrew",
@@ -31083,12 +30070,12 @@
     {
       "repo": "mcp-box/mcpscore-plugin",
       "branch": "main",
-      "pushedAt": "2026-11-15T10:02:26Z"
+      "pushedAt": "2026-12-01T19:34:12Z"
     },
     {
       "repo": "nyla111/sprawl-guard",
       "branch": "main",
-      "pushedAt": "2026-11-07T18:54:58Z"
+      "pushedAt": "2026-12-01T19:36:40Z"
     },
     {
       "repo": "lfoletti/newskit",
@@ -31148,7 +30135,7 @@
     {
       "repo": "Fanaperana/aurora-chat",
       "branch": "main",
-      "pushedAt": "2026-11-07T20:19:20Z"
+      "pushedAt": "2026-12-01T22:45:37Z"
     },
     {
       "repo": "nycruslan/job-search-setup",
@@ -31398,7 +30385,7 @@
     {
       "repo": "TheWindstorm/windstorm-pit-stop",
       "branch": "main",
-      "pushedAt": "2026-11-30T16:37:06Z"
+      "pushedAt": "2026-12-01T19:07:31Z"
     },
     {
       "repo": "pitcrew-dev/pitcrew",
@@ -31458,7 +30445,7 @@
     {
       "repo": "monochrome-muncher/hivemind",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:29:06Z"
+      "pushedAt": "2026-12-01T20:01:21Z"
     },
     {
       "repo": "adb-software-solutions/contextbrain-plugins",
@@ -31633,7 +30620,7 @@
     {
       "repo": "jacekkarczmarczyk/ainstorm",
       "branch": "main",
-      "pushedAt": "2026-11-19T08:12:43Z"
+      "pushedAt": "2026-12-02T03:16:18Z"
     },
     {
       "repo": "theory-skills/verify-ledger",
@@ -31753,7 +30740,7 @@
     {
       "repo": "fabianoomura/MCP-Server-Totvs-Moda",
       "branch": "main",
-      "pushedAt": "2026-11-25T19:25:46Z"
+      "pushedAt": "2026-12-01T21:11:45Z"
     },
     {
       "repo": "AMSUCF/ClaudeSmallModel",
@@ -32058,7 +31045,7 @@
     {
       "repo": "adaptlypost/claude-plugin",
       "branch": "main",
-      "pushedAt": "2026-12-01T11:02:01Z"
+      "pushedAt": "2026-12-01T20:52:59Z"
     },
     {
       "repo": "RedReplier/claude-plugin",
@@ -32153,7 +31140,7 @@
     {
       "repo": "mgionas/ai-dev-guild",
       "branch": "main",
-      "pushedAt": "2026-11-30T20:09:20Z"
+      "pushedAt": "2026-12-02T00:30:59Z"
     },
     {
       "repo": "andrearinaldi89-blip/claude-lanes",
@@ -32458,7 +31445,7 @@
     {
       "repo": "0exp/daiver-prompt-view",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:57:51Z"
+      "pushedAt": "2026-12-01T21:25:16Z"
     },
     {
       "repo": "aleksander-GD/safe-delete",
@@ -32683,7 +31670,7 @@
     {
       "repo": "rmyndharis/ydaa",
       "branch": "main",
-      "pushedAt": "2026-11-11T06:41:58Z"
+      "pushedAt": "2026-12-02T03:51:47Z"
     },
     {
       "repo": "Moonwalker1307/PdfPecker.Skills",
@@ -32708,7 +31695,7 @@
     {
       "repo": "WebTwizz/agent",
       "branch": "main",
-      "pushedAt": "2026-12-01T07:15:32Z"
+      "pushedAt": "2026-12-02T00:10:10Z"
     },
     {
       "repo": "xelth-com/claude-codex-consult",
@@ -32808,7 +31795,7 @@
     {
       "repo": "getgithard/githard",
       "branch": "main",
-      "pushedAt": "2026-11-22T19:29:04Z"
+      "pushedAt": "2026-12-02T04:17:21Z"
     },
     {
       "repo": "sigmalko/claude-limits",
@@ -33113,7 +32100,7 @@
     {
       "repo": "anhle9x/ai-worker",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:28:48Z"
+      "pushedAt": "2026-12-02T03:47:36Z"
     },
     {
       "repo": "matteotitta/gtm-skill-template",
@@ -33278,7 +32265,7 @@
     {
       "repo": "kwtsms/kwtsms-ai",
       "branch": "main",
-      "pushedAt": "2026-11-23T14:23:47Z"
+      "pushedAt": "2026-12-01T21:37:10Z"
     },
     {
       "repo": "lumpen-mya/claude-handoff",
@@ -33878,7 +32865,7 @@
     {
       "repo": "sysevol-ai/CodeNib",
       "branch": "main",
-      "pushedAt": "2026-11-29T23:52:03Z"
+      "pushedAt": "2026-12-02T03:58:04Z"
     },
     {
       "repo": "0ss/ship",
@@ -33898,7 +32885,7 @@
     {
       "repo": "rmyndharis/mandor",
       "branch": "main",
-      "pushedAt": "2026-11-12T10:18:27Z"
+      "pushedAt": "2026-12-02T04:15:49Z"
     },
     {
       "repo": "jonny981/claude-tandem",
@@ -34168,7 +33155,7 @@
     {
       "repo": "rodrigopg/claude-plugins",
       "branch": "main",
-      "pushedAt": "2026-11-23T17:08:45Z"
+      "pushedAt": "2026-12-01T19:28:52Z"
     },
     {
       "repo": "dang13021993/olahome-plugin",
@@ -34258,7 +33245,7 @@
     {
       "repo": "Habitat-Thinking/ai-literacy-superpowers",
       "branch": "main",
-      "pushedAt": "2026-11-30T21:53:01Z"
+      "pushedAt": "2026-12-01T19:22:46Z"
     },
     {
       "repo": "atlassian/forge-skills",
@@ -34333,12 +33320,12 @@
     {
       "repo": "ericfurspan/mentat",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:11:26Z"
+      "pushedAt": "2026-12-02T03:51:48Z"
     },
     {
       "repo": "Sunghwan0112/spritecast",
       "branch": "main",
-      "pushedAt": "2026-11-30T23:25:54Z"
+      "pushedAt": "2026-12-01T23:07:20Z"
     },
     {
       "repo": "Yingye107/practical-work-kit",
@@ -34398,7 +33385,7 @@
     {
       "repo": "kitfunso/hippo-memory",
       "branch": "master",
-      "pushedAt": "2026-12-01T19:14:30Z"
+      "pushedAt": "2026-12-01T21:12:51Z"
     },
     {
       "repo": "bjcoombs/ai-native-toolkit",
@@ -34518,7 +33505,7 @@
     {
       "repo": "aegisnir/manapool",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:26:15Z"
+      "pushedAt": "2026-12-01T21:18:04Z"
     },
     {
       "repo": "JDname0/claude-mods",
@@ -34608,7 +33595,7 @@
     {
       "repo": "tday-com/tday-plugins",
       "branch": "main",
-      "pushedAt": "2026-12-01T06:45:47Z"
+      "pushedAt": "2026-12-02T02:57:53Z"
     },
     {
       "repo": "dynotable/vscode-dynotable",
@@ -34728,7 +33715,7 @@
     {
       "repo": "Cimento-AI/agent-blast-radius",
       "branch": "main",
-      "pushedAt": "2026-11-10T22:11:27Z"
+      "pushedAt": "2026-12-02T01:11:57Z"
     },
     {
       "repo": "R0drig0V1/claude-code-herdr",
@@ -34803,7 +33790,7 @@
     {
       "repo": "orwrkr/lanewise",
       "branch": "main",
-      "pushedAt": "2026-11-16T20:20:58Z"
+      "pushedAt": "2026-12-02T00:01:29Z"
     },
     {
       "repo": "aagarcia/dotnet-layered-service-kit",
@@ -34853,7 +33840,7 @@
     {
       "repo": "tomharris/engineer-agent",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:24:08Z"
+      "pushedAt": "2026-12-01T20:23:54Z"
     },
     {
       "repo": "Desveladisimo-ai/compaction-guard",
@@ -34913,7 +33900,7 @@
     {
       "repo": "CrowdStrike/foundry-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:11:14Z"
+      "pushedAt": "2026-12-01T23:57:47Z"
     },
     {
       "repo": "toyaji/anti-stuck",
@@ -35013,7 +34000,7 @@
     {
       "repo": "0x49D1/claude-code-chess-break",
       "branch": "main",
-      "pushedAt": "2026-12-01T03:48:46Z"
+      "pushedAt": "2026-12-02T03:47:56Z"
     },
     {
       "repo": "speardragon/herdr-app-agent-dash",
@@ -35058,7 +34045,7 @@
     {
       "repo": "prbe-ai/probe",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:57:39Z"
+      "pushedAt": "2026-12-02T04:00:35Z"
     },
     {
       "repo": "saegim-works/claude-codex-bridge",
@@ -35083,7 +34070,7 @@
     {
       "repo": "Langerrr/zforge",
       "branch": "main",
-      "pushedAt": "2026-11-10T07:13:24Z"
+      "pushedAt": "2026-12-01T19:30:21Z"
     },
     {
       "repo": "mongdang/girok",
@@ -35623,7 +34610,7 @@
     {
       "repo": "greglas75/zuvo-marketplace",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:58:08Z"
+      "pushedAt": "2026-12-02T02:06:38Z"
     },
     {
       "repo": "noan-hbt/claude-plugins",
@@ -35903,7 +34890,7 @@
     {
       "repo": "lunati228/CLI-Subagents",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:40:40Z"
+      "pushedAt": "2026-12-01T21:39:16Z"
     },
     {
       "repo": "thoufeekx/umless",
@@ -35923,7 +34910,7 @@
     {
       "repo": "obiwong2579/Lucelis",
       "branch": "main",
-      "pushedAt": "2026-11-11T16:28:10Z"
+      "pushedAt": "2026-12-02T00:34:58Z"
     },
     {
       "repo": "pdfvera/pdfvera-mcp",
@@ -36403,7 +35390,7 @@
     {
       "repo": "rezzminator/callmeter",
       "branch": "develop",
-      "pushedAt": "2026-11-30T23:58:23Z"
+      "pushedAt": "2026-12-01T21:46:00Z"
     },
     {
       "repo": "ufortstephen/localize-dev",
@@ -38363,7 +37350,7 @@
     {
       "repo": "torikatsupg/claude-tmux-sidebar",
       "branch": "main",
-      "pushedAt": "2026-11-11T09:05:26Z"
+      "pushedAt": "2026-12-01T20:51:05Z"
     },
     {
       "repo": "Fliinow/simulador-mcp",
@@ -38518,7 +37505,7 @@
     {
       "repo": "100bee/claude-code-mods",
       "branch": "main",
-      "pushedAt": "2026-12-01T05:15:02Z"
+      "pushedAt": "2026-12-02T01:12:57Z"
     },
     {
       "repo": "M7neeb/Claude-model-router",
@@ -38748,7 +37735,7 @@
     {
       "repo": "Mihirmodi27/keyline",
       "branch": "main",
-      "pushedAt": "2026-11-20T17:35:09Z"
+      "pushedAt": "2026-12-01T22:26:28Z"
     },
     {
       "repo": "tonone-ai/tonone-core",
@@ -38823,7 +37810,7 @@
     {
       "repo": "AraneaDev/aranea-marketplace",
       "branch": "main",
-      "pushedAt": "2026-11-16T08:11:54Z"
+      "pushedAt": "2026-12-01T20:53:48Z"
     },
     {
       "repo": "mrtcnbz/skill-pilot",
@@ -39158,7 +38145,7 @@
     {
       "repo": "zzoretich/UniDeX-Agent-Harness",
       "branch": "main",
-      "pushedAt": "2026-12-01T07:16:11Z"
+      "pushedAt": "2026-12-02T02:27:18Z"
     },
     {
       "repo": "kmedi355/team-git-skills",
@@ -39228,7 +38215,7 @@
     {
       "repo": "JoahanMorales/upiixia-agentic-kit",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:16:41Z"
+      "pushedAt": "2026-12-02T04:27:56Z"
     },
     {
       "repo": "cooklang/cooklang-skills",
@@ -39313,7 +38300,7 @@
     {
       "repo": "coreyhaines31/marketingskills",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:57:04Z"
+      "pushedAt": "2026-12-01T19:23:51Z"
     },
     {
       "repo": "Innei/ryugi",
@@ -39323,12 +38310,12 @@
     {
       "repo": "nirholas/three.ws",
       "branch": "main",
-      "pushedAt": "2026-11-30T15:00:01Z"
+      "pushedAt": "2026-12-02T01:39:51Z"
     },
     {
       "repo": "ClickHouse/loom",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:16:52Z"
+      "pushedAt": "2026-12-02T04:32:36Z"
     },
     {
       "repo": "MartinDeMarcy/ariane",
@@ -39583,7 +38570,7 @@
     {
       "repo": "dimka3553/claudopus",
       "branch": "main",
-      "pushedAt": "2026-12-01T13:59:28Z"
+      "pushedAt": "2026-12-01T22:41:02Z"
     },
     {
       "repo": "christobaldo/claude-stuff",
@@ -40068,7 +39055,7 @@
     {
       "repo": "xoonjaeho/claude-usage-meter",
       "branch": "main",
-      "pushedAt": "2026-11-19T05:28:42Z"
+      "pushedAt": "2026-12-01T22:54:34Z"
     },
     {
       "repo": "Yao0558/claude-code-mods",
@@ -40118,7 +39105,7 @@
     {
       "repo": "iT3E/tnwks-model-bridge",
       "branch": "main",
-      "pushedAt": "2026-12-01T03:01:26Z"
+      "pushedAt": "2026-12-01T22:22:45Z"
     },
     {
       "repo": "snipeparparalt2/useful-armory-horizon",
@@ -40283,7 +39270,7 @@
     {
       "repo": "grainulation/grainulator",
       "branch": "main",
-      "pushedAt": "2026-11-26T01:15:28Z"
+      "pushedAt": "2026-12-01T23:00:31Z"
     },
     {
       "repo": "tomtom87/Portage",
@@ -40668,7 +39655,7 @@
     {
       "repo": "kourgeorge/symcc",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:09:04Z"
+      "pushedAt": "2026-12-02T01:44:11Z"
     },
     {
       "repo": "yo61/claude-plugin-contributory-factors",
@@ -40683,7 +39670,7 @@
     {
       "repo": "cardene777/agent-shuriken",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:41:31Z"
+      "pushedAt": "2026-12-02T04:12:00Z"
     },
     {
       "repo": "franciscobmacedo/postreef-skills",
@@ -40803,7 +39790,7 @@
     {
       "repo": "quintechlab/oficina",
       "branch": "main",
-      "pushedAt": "2026-11-27T13:04:19Z"
+      "pushedAt": "2026-12-02T02:47:37Z"
     },
     {
       "repo": "chengyixu/herdr-agent-profiles",
@@ -41083,7 +40070,7 @@
     {
       "repo": "testdouble/han",
       "branch": "main",
-      "pushedAt": "2026-11-12T16:14:30Z"
+      "pushedAt": "2026-12-01T22:19:26Z"
     },
     {
       "repo": "yemreak/claude-cpu-guard",
@@ -41283,7 +40270,7 @@
     {
       "repo": "samsonchen/agent-town-claude-code",
       "branch": "main",
-      "pushedAt": "2026-11-28T00:51:38Z"
+      "pushedAt": "2026-12-02T03:54:37Z"
     },
     {
       "repo": "Zeeshan138063/spec-driven-kit",
@@ -41648,7 +40635,7 @@
     {
       "repo": "omerbatutandogan/seekwide",
       "branch": "main",
-      "pushedAt": "2026-12-01T00:41:26Z"
+      "pushedAt": "2026-12-01T21:43:14Z"
     },
     {
       "repo": "nikospavlopoulos/devops-mutant-powers",
@@ -41703,7 +40690,7 @@
     {
       "repo": "moneymikeMD/moneymike-skills",
       "branch": "main",
-      "pushedAt": "2026-11-30T16:43:53Z"
+      "pushedAt": "2026-12-02T00:59:17Z"
     },
     {
       "repo": "tribeunal/mcp-server",
@@ -41773,7 +40760,7 @@
     {
       "repo": "Mark-Hine/ai-toolkit",
       "branch": "main",
-      "pushedAt": "2026-11-23T04:00:10Z"
+      "pushedAt": "2026-12-02T01:07:53Z"
     },
     {
       "repo": "akalsoftware/claude-plugins",
@@ -41788,7 +40775,7 @@
     {
       "repo": "opscrew-hub/opscrew",
       "branch": "main",
-      "pushedAt": "2026-12-01T09:09:15Z"
+      "pushedAt": "2026-12-02T04:26:30Z"
     },
     {
       "repo": "TefMeister/lanes-plugin",
@@ -42078,7 +41065,7 @@
     {
       "repo": "princelundgren/prince-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:09:57Z"
+      "pushedAt": "2026-12-02T00:47:43Z"
     },
     {
       "repo": "ggreing/do-it-all-claude-code",
@@ -42183,7 +41170,7 @@
     {
       "repo": "andrzejczyk-adrian/modnakiecka-bq-mcp",
       "branch": "main",
-      "pushedAt": "2026-11-13T09:08:01Z"
+      "pushedAt": "2026-12-01T19:48:58Z"
     },
     {
       "repo": "serhii-hopkalo/prompt-to-top",
@@ -42378,7 +41365,7 @@
     {
       "repo": "RyanBPC/Custom_Cars",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:46:51Z"
+      "pushedAt": "2026-12-02T04:21:59Z"
     },
     {
       "repo": "214140846/browser-hands",
@@ -42533,7 +41520,7 @@
     {
       "repo": "devohmycode/Skills-Atlas",
       "branch": "main",
-      "pushedAt": "2026-11-28T13:23:12Z"
+      "pushedAt": "2026-12-01T23:01:44Z"
     },
     {
       "repo": "backblaze-labs/claude-skill-b2-cloud-storage",
@@ -42688,7 +41675,7 @@
     {
       "repo": "Abdk4Moura/xats-setup",
       "branch": "main",
-      "pushedAt": "2026-11-25T23:43:50Z"
+      "pushedAt": "2026-12-01T20:24:02Z"
     },
     {
       "repo": "gethrbr/deckhand",
@@ -42738,7 +41725,7 @@
     {
       "repo": "nia-teams/agent-bridge",
       "branch": "main",
-      "pushedAt": "2026-11-30T16:27:37Z"
+      "pushedAt": "2026-12-01T23:37:54Z"
     },
     {
       "repo": "zallxz/motion-content-shorts",
@@ -42868,7 +41855,7 @@
     {
       "repo": "pilloom/claude-mods",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:12:16Z"
+      "pushedAt": "2026-12-02T00:12:59Z"
     },
     {
       "repo": "mpickard-dataprof/claude-code-model-policy",
@@ -42893,7 +41880,7 @@
     {
       "repo": "Antiman-cmyk/cc-subcodex",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:57:38Z"
+      "pushedAt": "2026-12-02T03:04:19Z"
     },
     {
       "repo": "charliewoods0606-forgeproject/say-it-back",
@@ -43178,7 +42165,7 @@
     {
       "repo": "jvhaarst/block-quiz",
       "branch": "main",
-      "pushedAt": "2026-11-21T18:43:19Z"
+      "pushedAt": "2026-12-01T20:36:53Z"
     },
     {
       "repo": "ibrah5em/harnify",
@@ -43198,7 +42185,7 @@
     {
       "repo": "Frihet-io/frihet-mcp",
       "branch": "main",
-      "pushedAt": "2026-12-01T02:39:35Z"
+      "pushedAt": "2026-12-02T02:44:59Z"
     },
     {
       "repo": "Wasabi2575/cc-deepseek-statusline",
@@ -43373,7 +42360,7 @@
     {
       "repo": "whystrohm/shotkit",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:30:08Z"
+      "pushedAt": "2026-12-02T01:14:51Z"
     },
     {
       "repo": "dreamiurg/harness-map",
@@ -43448,7 +42435,7 @@
     {
       "repo": "jeremylongshore/unofficial-coreweave-operator-pack",
       "branch": "main",
-      "pushedAt": "2026-12-01T08:29:31Z"
+      "pushedAt": "2026-12-02T03:13:27Z"
     },
     {
       "repo": "strata-space/strata-claude-mod",
@@ -43488,7 +42475,7 @@
     {
       "repo": "linnoff88-dev/arckhe-claude-mods-starter-kit",
       "branch": "master",
-      "pushedAt": "2026-12-01T17:18:11Z"
+      "pushedAt": "2026-12-01T19:56:54Z"
     },
     {
       "repo": "AkkiCode06/claude-backdrops",
@@ -43568,7 +42555,7 @@
     {
       "repo": "Facta-Dev/ai-coding-playbook",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:23:55Z"
+      "pushedAt": "2026-12-02T03:58:22Z"
     },
     {
       "repo": "lutencjusz/mikrus-plugin",
@@ -43763,7 +42750,7 @@
     {
       "repo": "moduvoice/moduvoice-agent",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:41:44Z"
+      "pushedAt": "2026-12-01T19:30:08Z"
     },
     {
       "repo": "slvDev/modisign-mcp",
@@ -43878,7 +42865,7 @@
     {
       "repo": "shubhamverma8991/claude-model-share",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:45:03Z"
+      "pushedAt": "2026-12-01T18:31:55Z"
     },
     {
       "repo": "Rodrii777/claude-mods-fiordo",
@@ -44123,7 +43110,7 @@
     {
       "repo": "stylusnexus/agent-plugins",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:40:32Z"
+      "pushedAt": "2026-12-02T01:31:05Z"
     },
     {
       "repo": "Aswin1819/aigramam",
@@ -44313,7 +43300,7 @@
     {
       "repo": "rezzminator/professor",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:42:52Z"
+      "pushedAt": "2026-12-01T22:54:53Z"
     },
     {
       "repo": "mehmetbulut-369/claude-todo-pane",
@@ -44688,7 +43675,7 @@
     {
       "repo": "Heyvhuang/copybook-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T11:45:54Z"
+      "pushedAt": "2026-12-01T22:49:21Z"
     },
     {
       "repo": "GhostRoboticsLab/skills",
@@ -44903,7 +43890,7 @@
     {
       "repo": "ninjaboynaru/tiagox-claude-code-mods",
       "branch": "main",
-      "pushedAt": "2026-11-27T17:14:01Z"
+      "pushedAt": "2026-12-02T02:39:11Z"
     },
     {
       "repo": "shuton-gif/mod-claude-desktop-code-nav",
@@ -44943,7 +43930,7 @@
     {
       "repo": "ModelBrain/modelbrain-mcp",
       "branch": "main",
-      "pushedAt": "2026-11-22T14:21:46Z"
+      "pushedAt": "2026-12-01T20:13:14Z"
     },
     {
       "repo": "Fantasy-XY808/dsh-every-models",
@@ -45033,7 +44020,7 @@
     {
       "repo": "comcreate/touryou",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:33:27Z"
+      "pushedAt": "2026-12-02T04:08:01Z"
     },
     {
       "repo": "H1R-AI/croche",
@@ -45188,7 +44175,7 @@
     {
       "repo": "gil10101/mode",
       "branch": "main",
-      "pushedAt": "2026-11-22T19:18:17Z"
+      "pushedAt": "2026-12-02T02:10:13Z"
     },
     {
       "repo": "currypurin/curry-hanabi-dashboard",
@@ -45308,7 +44295,7 @@
     {
       "repo": "kitscout-dev/kitscout-plugin",
       "branch": "main",
-      "pushedAt": "2026-11-28T04:48:42Z"
+      "pushedAt": "2026-12-02T00:56:31Z"
     },
     {
       "repo": "jonathan-moore58/portaldot-builder-kit",
@@ -45723,7 +44710,7 @@
     {
       "repo": "finolabs/vibecode",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:16:47Z"
+      "pushedAt": "2026-12-02T04:29:13Z"
     },
     {
       "repo": "PHPCraftdream/rust-intel",
@@ -45768,7 +44755,7 @@
     {
       "repo": "Ikalus1988/MisakaNet",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:42:01Z"
+      "pushedAt": "2026-12-02T04:24:24Z"
     },
     {
       "repo": "amrbdawoud/ai-pair-workflow",
@@ -46348,7 +45335,7 @@
     {
       "repo": "felipe-diniz/keel",
       "branch": "main",
-      "pushedAt": "2026-11-16T03:19:13Z"
+      "pushedAt": "2026-12-02T03:23:36Z"
     },
     {
       "repo": "Smiley73/tagteam",
@@ -46468,7 +45455,7 @@
     {
       "repo": "sefxvn16/blueprint",
       "branch": "main",
-      "pushedAt": "2026-11-28T16:43:51Z"
+      "pushedAt": "2026-12-02T02:08:56Z"
     },
     {
       "repo": "diego3g/craft",
@@ -46593,7 +45580,7 @@
     {
       "repo": "systemind-team/sharednet-client",
       "branch": "codex/bootstrap-base",
-      "pushedAt": "2026-12-01T08:11:06Z"
+      "pushedAt": "2026-12-02T01:16:03Z"
     },
     {
       "repo": "aalpar/spitballing",
@@ -46888,7 +45875,7 @@
     {
       "repo": "m4bwav/studywright",
       "branch": "main",
-      "pushedAt": "2026-11-29T18:28:39Z"
+      "pushedAt": "2026-12-02T01:27:59Z"
     },
     {
       "repo": "V-Songbird/anneal",
@@ -46928,7 +45915,7 @@
     {
       "repo": "mjoyshuvo/canopy-claude-desktop-theme",
       "branch": "main",
-      "pushedAt": "2026-11-30T13:34:39Z"
+      "pushedAt": "2026-12-01T20:59:03Z"
     },
     {
       "repo": "afraaz-llc/claude-app-code-session-notes",
@@ -47098,17 +46085,17 @@
     {
       "repo": "karanb192/claude-code-hooks",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:19:08Z"
+      "pushedAt": "2026-12-01T18:45:44Z"
     },
     {
       "repo": "zexion7873/perchling",
       "branch": "main",
-      "pushedAt": "2026-11-30T16:31:10Z"
+      "pushedAt": "2026-12-01T18:58:31Z"
     },
     {
       "repo": "noppu-labs/ai-toolkit",
       "branch": "main",
-      "pushedAt": "2026-11-30T07:39:32Z"
+      "pushedAt": "2026-12-02T03:55:56Z"
     },
     {
       "repo": "jrnoorbaloch/DevShop",
@@ -47123,7 +46110,7 @@
     {
       "repo": "leonasdev/copy-buttons",
       "branch": "main",
-      "pushedAt": "2026-12-01T02:37:43Z"
+      "pushedAt": "2026-12-02T03:04:32Z"
     },
     {
       "repo": "jasiritech/Ai-token-trimmer",
@@ -47948,7 +46935,7 @@
     {
       "repo": "jake-jiffi/workbench",
       "branch": "main",
-      "pushedAt": "2026-11-26T10:23:00Z"
+      "pushedAt": "2026-12-02T01:32:53Z"
     },
     {
       "repo": "ariaxhan/kernel-claude",
@@ -48108,7 +47095,7 @@
     {
       "repo": "kamileecher/timeline-x-plugin",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:36:55Z"
+      "pushedAt": "2026-12-01T19:47:46Z"
     },
     {
       "repo": "seamset/netsuite-skills",
@@ -48173,12 +47160,12 @@
     {
       "repo": "vkroz/taskman",
       "branch": "staging",
-      "pushedAt": "2026-12-01T05:43:25Z"
+      "pushedAt": "2026-12-02T04:05:37Z"
     },
     {
       "repo": "clutcher/laminar-skills",
       "branch": "main",
-      "pushedAt": "2026-11-23T19:44:34Z"
+      "pushedAt": "2026-12-01T20:06:19Z"
     },
     {
       "repo": "anaidenko/claude-plugins",
@@ -48238,7 +47225,7 @@
     {
       "repo": "pushprove-max/conveyor-belt",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:02:30Z"
+      "pushedAt": "2026-12-02T04:32:38Z"
     },
     {
       "repo": "MatiasV3B/klar-plugin",
@@ -48638,7 +47625,7 @@
     {
       "repo": "mherod/slack-desktop-plugin",
       "branch": "main",
-      "pushedAt": "2026-11-30T15:48:42Z"
+      "pushedAt": "2026-12-02T04:32:44Z"
     },
     {
       "repo": "shabash-dev/shabash-plugins",
@@ -48678,7 +47665,7 @@
     {
       "repo": "The-White-Whale-Agency/twwa-growth",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:23:55Z"
+      "pushedAt": "2026-12-01T20:09:24Z"
     },
     {
       "repo": "bastien-gallay/truepath",
@@ -48733,7 +47720,7 @@
     {
       "repo": "pedromondek/better-claude-code-telegram",
       "branch": "main",
-      "pushedAt": "2026-12-01T00:41:01Z"
+      "pushedAt": "2026-12-02T00:55:42Z"
     },
     {
       "repo": "DaanRosendal/rex-tab-status",
@@ -48833,7 +47820,7 @@
     {
       "repo": "radekwojpl2/session-observer",
       "branch": "main",
-      "pushedAt": "2026-11-30T01:14:22Z"
+      "pushedAt": "2026-12-01T23:11:34Z"
     },
     {
       "repo": "wcfcarolina13/motion-studio",
@@ -48873,7 +47860,7 @@
     {
       "repo": "Pipeyield/pipeyield-review",
       "branch": "main",
-      "pushedAt": "2026-12-01T03:37:40Z"
+      "pushedAt": "2026-12-01T23:26:10Z"
     },
     {
       "repo": "vankayalapatin/d365fo-agents",
@@ -48958,12 +47945,12 @@
     {
       "repo": "clockgrove/pendulum",
       "branch": "main",
-      "pushedAt": "2026-12-01T05:35:56Z"
+      "pushedAt": "2026-12-02T04:30:23Z"
     },
     {
       "repo": "yeunlee1/chunsik-garage",
       "branch": "develop",
-      "pushedAt": "2026-12-01T11:26:54Z"
+      "pushedAt": "2026-12-02T01:34:01Z"
     },
     {
       "repo": "blackwingArtisan/claude-content-kit",
@@ -48973,7 +47960,7 @@
     {
       "repo": "iHideck/asc-mcp",
       "branch": "main",
-      "pushedAt": "2026-11-28T02:17:16Z"
+      "pushedAt": "2026-12-02T01:40:58Z"
     },
     {
       "repo": "georgehsalib/reel-to-plugin",
@@ -48998,7 +47985,7 @@
     {
       "repo": "iHideck/gpc-mcp",
       "branch": "main",
-      "pushedAt": "2026-11-25T15:29:38Z"
+      "pushedAt": "2026-12-02T01:41:56Z"
     },
     {
       "repo": "Psykepro/clickkit",
@@ -49013,7 +48000,7 @@
     {
       "repo": "rehan-remade/universal-modder",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:30:03Z"
+      "pushedAt": "2026-12-02T00:50:30Z"
     },
     {
       "repo": "bhanurp/claude-mods",
@@ -49043,7 +48030,7 @@
     {
       "repo": "aws-samples/sample-aws-genai-db-modernizer",
       "branch": "main",
-      "pushedAt": "2026-12-01T06:40:15Z"
+      "pushedAt": "2026-12-01T20:57:13Z"
     },
     {
       "repo": "vlad-gaman/ClaudeMods",
@@ -49348,7 +48335,7 @@
     {
       "repo": "do-gongil/spotify-curator",
       "branch": "main",
-      "pushedAt": "2026-12-01T05:09:43Z"
+      "pushedAt": "2026-12-01T23:59:29Z"
     },
     {
       "repo": "shakee93/tintloom-images",
@@ -49558,7 +48545,7 @@
     {
       "repo": "fredfokan/Activite-Robot-Claude-Code",
       "branch": "main",
-      "pushedAt": "2026-11-17T12:31:38Z"
+      "pushedAt": "2026-12-02T00:10:42Z"
     },
     {
       "repo": "Bicameral-AI/claude-code-mode-benchmark",
@@ -49813,12 +48800,12 @@
     {
       "repo": "CodeForBreakfast/beady-eye",
       "branch": "main",
-      "pushedAt": "2026-12-01T08:51:57Z"
+      "pushedAt": "2026-12-02T03:36:13Z"
     },
     {
       "repo": "allxsmith/bestax-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:32:07Z"
+      "pushedAt": "2026-12-02T03:34:35Z"
     },
     {
       "repo": "osama300/prompt2store",
@@ -49873,7 +48860,7 @@
     {
       "repo": "B16B1RD/bb-writ",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:13:16Z"
+      "pushedAt": "2026-12-02T04:19:54Z"
     },
     {
       "repo": "livingghost/character-prompt-builder",
@@ -49938,7 +48925,7 @@
     {
       "repo": "diagridio/diagrid-ai",
       "branch": "main",
-      "pushedAt": "2026-11-30T12:13:11Z"
+      "pushedAt": "2026-12-02T02:28:06Z"
     },
     {
       "repo": "romanov-d/agent-hq",
@@ -50143,7 +49130,7 @@
     {
       "repo": "magic5644/Graph-It-Live",
       "branch": "main",
-      "pushedAt": "2026-11-30T20:49:39Z"
+      "pushedAt": "2026-12-01T22:18:56Z"
     },
     {
       "repo": "crenshawdev/cadence",
@@ -50623,7 +49610,7 @@
     {
       "repo": "DenisCDev/smugan",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:53:49Z"
+      "pushedAt": "2026-12-01T21:37:07Z"
     },
     {
       "repo": "Aethryl/orca-fleet-stats",
@@ -50648,7 +49635,7 @@
     {
       "repo": "ablause/machine-locks",
       "branch": "main",
-      "pushedAt": "2026-11-17T21:44:19Z"
+      "pushedAt": "2026-12-01T23:31:00Z"
     },
     {
       "repo": "GabrielMMoura/frontend-sem-cara-de-ia",
@@ -50773,7 +49760,7 @@
     {
       "repo": "hoja-work/hoja-claude-plugin",
       "branch": "main",
-      "pushedAt": "2026-11-25T23:50:21Z"
+      "pushedAt": "2026-12-01T22:19:23Z"
     },
     {
       "repo": "ValentinHol0/perfect-hub",
@@ -50798,7 +49785,7 @@
     {
       "repo": "agnostify/context-pill",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:14:51Z"
+      "pushedAt": "2026-12-02T02:48:40Z"
     },
     {
       "repo": "wcgwhq/standup",
@@ -50818,7 +49805,7 @@
     {
       "repo": "yukimasaki/agent-tools",
       "branch": "main",
-      "pushedAt": "2026-12-01T06:30:37Z"
+      "pushedAt": "2026-12-02T00:58:39Z"
     },
     {
       "repo": "chordpli/asis-tobe",
@@ -50913,7 +49900,7 @@
     {
       "repo": "jun1485/ai-model-compare",
       "branch": "main",
-      "pushedAt": "2026-12-01T02:11:21Z"
+      "pushedAt": "2026-12-02T02:38:20Z"
     },
     {
       "repo": "maxsudik/glyph-field",
@@ -51163,7 +50150,7 @@
     {
       "repo": "david6ca/modelbridge",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:58:20Z"
+      "pushedAt": "2026-12-02T03:41:23Z"
     },
     {
       "repo": "xPribluda/model-router",
@@ -51263,7 +50250,7 @@
     {
       "repo": "joshdavenport/claude-mods",
       "branch": "main",
-      "pushedAt": "2026-11-23T10:40:44Z"
+      "pushedAt": "2026-12-01T23:35:48Z"
     },
     {
       "repo": "kristalalfred/claude-fold",
@@ -51748,7 +50735,7 @@
     {
       "repo": "CedarLoom/cedarloom",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:15:20Z"
+      "pushedAt": "2026-12-02T03:17:24Z"
     },
     {
       "repo": "LOGANLEEE/claude-work-addons",
@@ -51858,7 +50845,7 @@
     {
       "repo": "imbik-ai/rectifier-agents",
       "branch": "main",
-      "pushedAt": "2026-11-26T02:17:04Z"
+      "pushedAt": "2026-12-02T03:09:14Z"
     },
     {
       "repo": "lintsure/claude-plugin",
@@ -51883,7 +50870,7 @@
     {
       "repo": "felitrejos/magi",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:54:49Z"
+      "pushedAt": "2026-12-02T02:28:57Z"
     },
     {
       "repo": "lemomo-ai/lemo-animi",
@@ -51938,7 +50925,7 @@
     {
       "repo": "ddd-ts-kit/ddd-ts-kit",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:25:01Z"
+      "pushedAt": "2026-12-02T00:30:22Z"
     },
     {
       "repo": "arunmenon1807/linkedin-optimizer",
@@ -52163,7 +51150,7 @@
     {
       "repo": "skibidigyattrizz7/Claude-Mode",
       "branch": "claude/compassionate-gates-n9kfni",
-      "pushedAt": "2026-11-20T17:51:22Z"
+      "pushedAt": "2026-12-01T21:46:31Z"
     },
     {
       "repo": "dexipua/claude-cockpit",
@@ -52378,7 +51365,7 @@
     {
       "repo": "kiduki77/human-rights",
       "branch": "main",
-      "pushedAt": "2026-12-01T08:53:36Z"
+      "pushedAt": "2026-12-02T04:26:22Z"
     },
     {
       "repo": "obelucca/claude-dev-pipeline",
@@ -52473,7 +51460,7 @@
     {
       "repo": "AlexandreDeMoura/revelio",
       "branch": "main",
-      "pushedAt": "2026-12-01T13:35:31Z"
+      "pushedAt": "2026-12-01T23:14:05Z"
     },
     {
       "repo": "unomae/relay-kit",
@@ -52583,7 +51570,7 @@
     {
       "repo": "FreekMencke/claude-skills",
       "branch": "main",
-      "pushedAt": "2026-11-23T20:00:27Z"
+      "pushedAt": "2026-12-01T22:15:44Z"
     },
     {
       "repo": "YehorSS/storymotion",
@@ -52683,7 +51670,7 @@
     {
       "repo": "Parabolic-Technologies/banzai-claude-plugin",
       "branch": "main",
-      "pushedAt": "2026-12-01T13:48:17Z"
+      "pushedAt": "2026-12-01T21:40:05Z"
     },
     {
       "repo": "codecruz/annotate",
@@ -52703,7 +51690,7 @@
     {
       "repo": "hraness/product-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:09:02Z"
+      "pushedAt": "2026-12-01T19:55:12Z"
     },
     {
       "repo": "evelynn/get-to-it",
@@ -52713,7 +51700,7 @@
     {
       "repo": "Amir-Hackett/notchmeter",
       "branch": "main",
-      "pushedAt": "2026-11-28T02:00:59Z"
+      "pushedAt": "2026-12-02T01:57:46Z"
     },
     {
       "repo": "iilativpy/clean-crew",
@@ -52813,12 +51800,12 @@
     {
       "repo": "Widal-Inc/widal-code",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:10:22Z"
+      "pushedAt": "2026-12-02T03:37:32Z"
     },
     {
       "repo": "CadenceUX/cadenceux-filemaker-standards",
       "branch": "main",
-      "pushedAt": "2026-11-18T21:23:10Z"
+      "pushedAt": "2026-12-02T03:49:40Z"
     },
     {
       "repo": "necromancer124/coded-video",
@@ -53193,7 +52180,7 @@
     {
       "repo": "shuut-ai/shuut-mcp",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:38:00Z"
+      "pushedAt": "2026-12-02T01:22:32Z"
     },
     {
       "repo": "TushirSahu/listing-watcher",
@@ -53958,7 +52945,7 @@
     {
       "repo": "FrancescoSaverioZuppichini/local-artifacts",
       "branch": "main",
-      "pushedAt": "2026-11-28T17:34:33Z"
+      "pushedAt": "2026-12-01T20:26:20Z"
     },
     {
       "repo": "AhmedHisham552/waypoint",
@@ -53973,7 +52960,7 @@
     {
       "repo": "mesubash/reportsmith",
       "branch": "main",
-      "pushedAt": "2026-11-25T13:10:47Z"
+      "pushedAt": "2026-12-01T21:29:42Z"
     },
     {
       "repo": "mattdaco-dev/claude-plugins",
@@ -54383,7 +53370,7 @@
     {
       "repo": "byrnehollander/agy-plugin-cc",
       "branch": "main",
-      "pushedAt": "2026-12-01T06:08:21Z"
+      "pushedAt": "2026-12-01T21:09:06Z"
     },
     {
       "repo": "tegaseries/trimtab",
@@ -54443,7 +53430,7 @@
     {
       "repo": "intersystems-ib/iris-legacy-kit",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:09:27Z"
+      "pushedAt": "2026-12-01T19:45:10Z"
     },
     {
       "repo": "fun-aI-studio/funai-mcp",
@@ -54463,7 +53450,7 @@
     {
       "repo": "grishan0v/echolot",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:11:17Z"
+      "pushedAt": "2026-12-02T04:09:35Z"
     },
     {
       "repo": "temet-ai/ask-kit",
@@ -54643,7 +53630,7 @@
     {
       "repo": "TryClapper/clapper",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:10:29Z"
+      "pushedAt": "2026-12-01T19:26:20Z"
     },
     {
       "repo": "alexgaoth/escalate-anything",
@@ -54718,7 +53705,7 @@
     {
       "repo": "afterimaginary/cc-notify-tts",
       "branch": "main",
-      "pushedAt": "2026-11-25T21:11:49Z"
+      "pushedAt": "2026-12-02T01:59:06Z"
     },
     {
       "repo": "johnbhiggins7/deeper-research-plugin",
@@ -54743,7 +53730,7 @@
     {
       "repo": "adammpolak/rulefoundry-plugins",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:40:16Z"
+      "pushedAt": "2026-12-01T20:31:48Z"
     },
     {
       "repo": "davidmokos/weekend-folio-plugin",
@@ -55483,7 +54470,7 @@
     {
       "repo": "Dmitiry1921/herdr-mods",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:58:14Z"
+      "pushedAt": "2026-12-02T04:06:57Z"
     },
     {
       "repo": "furkannurovic/lmexp",
@@ -55503,7 +54490,7 @@
     {
       "repo": "Alcagoita/pigment",
       "branch": "main",
-      "pushedAt": "2026-11-30T23:30:01Z"
+      "pushedAt": "2026-12-02T02:55:52Z"
     },
     {
       "repo": "DrStevenWright/DrsClaudeTools",
@@ -55638,7 +54625,7 @@
     {
       "repo": "yldm-ai/neo-switch",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:44:38Z"
+      "pushedAt": "2026-12-02T03:39:50Z"
     },
     {
       "repo": "sarkhandigitech/sarkhans-claude-starter",
@@ -56033,7 +55020,7 @@
     {
       "repo": "afterimaginary/orchestral",
       "branch": "main",
-      "pushedAt": "2026-11-30T02:02:58Z"
+      "pushedAt": "2026-12-02T01:56:58Z"
     },
     {
       "repo": "rvrs-dev/cli",
@@ -56053,7 +55040,7 @@
     {
       "repo": "andrewchallis/codex-infoband-forclaude",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:34:21Z"
+      "pushedAt": "2026-12-01T21:49:25Z"
     },
     {
       "repo": "sirlens/voice-player",
@@ -56333,7 +55320,7 @@
     {
       "repo": "QuintinBotes/unknot",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:06:32Z"
+      "pushedAt": "2026-12-02T02:05:14Z"
     },
     {
       "repo": "R0drig0V1/claude-code-multi-agent",
@@ -56403,7 +55390,7 @@
     {
       "repo": "liuxjerry/awesome-frontier-models-as-robot-policies",
       "branch": "main",
-      "pushedAt": "2026-12-01T01:42:02Z"
+      "pushedAt": "2026-12-02T02:18:16Z"
     },
     {
       "repo": "Aditya251610/claude-code-setup",
@@ -56678,7 +55665,7 @@
     {
       "repo": "testy-cool/awesome-claude-code-mods",
       "branch": "main",
-      "pushedAt": "2026-11-30T19:06:49Z"
+      "pushedAt": "2026-12-02T02:19:31Z"
     },
     {
       "repo": "TOF-Pers/claude-mod-montgolfiere",
@@ -56993,7 +55980,7 @@
     {
       "repo": "gfazioli/manovella",
       "branch": "main",
-      "pushedAt": "2026-11-29T19:16:01Z"
+      "pushedAt": "2026-12-01T22:00:34Z"
     },
     {
       "repo": "VedangP57/bendit",
@@ -57248,7 +56235,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:29:49Z"
+      "pushedAt": "2026-12-01T20:43:39Z"
     },
     {
       "repo": "deaneeth/claude-code-ascii-wallpapers",
@@ -57448,7 +56435,7 @@
     {
       "repo": "Cadasto/sdd-plugin",
       "branch": "main",
-      "pushedAt": "2026-11-30T15:37:32Z"
+      "pushedAt": "2026-12-02T00:09:39Z"
     },
     {
       "repo": "intentionaut/dualtrack-core",
@@ -57613,7 +56600,7 @@
     {
       "repo": "albertomarturelo/tokephobia",
       "branch": "main",
-      "pushedAt": "2026-11-24T02:59:24Z"
+      "pushedAt": "2026-12-02T04:19:55Z"
     },
     {
       "repo": "bertugbodur/video-to-template",
@@ -57668,17 +56655,17 @@
     {
       "repo": "petersonsenadevs/cmc",
       "branch": "main",
-      "pushedAt": "2026-12-01T08:58:52Z"
+      "pushedAt": "2026-12-01T21:19:39Z"
     },
     {
       "repo": "bitvault-developers/bvt-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:13:43Z"
+      "pushedAt": "2026-12-01T22:56:35Z"
     },
     {
       "repo": "pySilver/lem",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:04:04Z"
+      "pushedAt": "2026-12-02T04:26:09Z"
     },
     {
       "repo": "mack-dot/forge-claude-mod",
@@ -57723,7 +56710,7 @@
     {
       "repo": "Apertur3/headroom",
       "branch": "master",
-      "pushedAt": "2026-11-27T22:49:49Z"
+      "pushedAt": "2026-12-01T21:58:36Z"
     },
     {
       "repo": "LaskerOne/auditor-repo",
@@ -57828,12 +56815,12 @@
     {
       "repo": "isatimur/presentation-md",
       "branch": "main",
-      "pushedAt": "2026-11-27T17:41:28Z"
+      "pushedAt": "2026-12-01T23:03:16Z"
     },
     {
       "repo": "dislop-ai/dislop",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:00:24Z"
+      "pushedAt": "2026-12-02T02:50:24Z"
     },
     {
       "repo": "kbrianps/claude-aws-health",
@@ -57943,7 +56930,7 @@
     {
       "repo": "mgantlett/nomos",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:57:05Z"
+      "pushedAt": "2026-12-02T02:58:11Z"
     },
     {
       "repo": "pethost-dev/plugin",
@@ -58433,7 +57420,7 @@
     {
       "repo": "GXY2017/tokentrace",
       "branch": "main",
-      "pushedAt": "2026-11-22T12:43:57Z"
+      "pushedAt": "2026-12-02T00:51:14Z"
     },
     {
       "repo": "arm-pz/caffeinity-directory",
@@ -58458,7 +57445,7 @@
     {
       "repo": "AntTheLimey/gm-apprentice",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:42:42Z"
+      "pushedAt": "2026-12-02T03:40:52Z"
     },
     {
       "repo": "melthond/sharpen",
@@ -58683,7 +57670,7 @@
     {
       "repo": "Beovulfo/herd-sdlc",
       "branch": "main",
-      "pushedAt": "2026-12-01T00:32:48Z"
+      "pushedAt": "2026-12-02T04:20:32Z"
     },
     {
       "repo": "ShakieVan/git-tracking",
@@ -58883,7 +57870,7 @@
     {
       "repo": "perky-team/claude-mods",
       "branch": "main",
-      "pushedAt": "2026-12-01T10:12:30Z"
+      "pushedAt": "2026-12-01T19:31:07Z"
     },
     {
       "repo": "rohinvaidya/claude-mods",
@@ -59048,7 +58035,7 @@
     {
       "repo": "TimothyVang/deepmodebot",
       "branch": "main",
-      "pushedAt": "2026-11-29T04:16:03Z"
+      "pushedAt": "2026-12-02T01:49:55Z"
     },
     {
       "repo": "lexarad/skillverdict-skill",
@@ -59283,7 +58270,7 @@
     {
       "repo": "rusharlabs/house-party-protocol",
       "branch": "main",
-      "pushedAt": "2026-11-30T17:21:49Z"
+      "pushedAt": "2026-12-01T18:42:10Z"
     },
     {
       "repo": "GemachDAO/gdex-skill",
@@ -59303,7 +58290,7 @@
     {
       "repo": "ninjanazal/helm",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:16:31Z"
+      "pushedAt": "2026-12-01T22:26:33Z"
     },
     {
       "repo": "johntrandall/claude-plugin-ptouch-labels",
@@ -59348,7 +58335,7 @@
     {
       "repo": "korpinar/odexis",
       "branch": "main",
-      "pushedAt": "2026-11-30T23:43:38Z"
+      "pushedAt": "2026-12-02T03:25:21Z"
     },
     {
       "repo": "jawharmed/relaylead",
@@ -59373,7 +58360,7 @@
     {
       "repo": "agentvms/files-direct-cli",
       "branch": "main",
-      "pushedAt": "2026-11-29T04:08:09Z"
+      "pushedAt": "2026-12-01T21:43:57Z"
     },
     {
       "repo": "ugcodrr/skills",
@@ -59408,7 +58395,7 @@
     {
       "repo": "lfeagan/claude-sitrep",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:07:34Z"
+      "pushedAt": "2026-12-01T22:46:04Z"
     },
     {
       "repo": "ygrip/claude-mod",
@@ -59423,7 +58410,7 @@
     {
       "repo": "FreeSynergy-Net/fs-modules-planning",
       "branch": "main",
-      "pushedAt": "2026-11-30T18:27:23Z"
+      "pushedAt": "2026-12-02T03:25:11Z"
     },
     {
       "repo": "intersyntactic/whatsapp_module",
@@ -59688,7 +58675,7 @@
     {
       "repo": "erkamyaman/safe-anything",
       "branch": "main",
-      "pushedAt": "2026-12-01T07:18:14Z"
+      "pushedAt": "2026-12-02T00:19:15Z"
     },
     {
       "repo": "Dipeshpal/dipesh-skills",
@@ -59908,7 +58895,7 @@
     {
       "repo": "oleksandrdubyna88/dew_flow_mods",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:56:35Z"
+      "pushedAt": "2026-12-02T02:38:50Z"
     },
     {
       "repo": "blueApple12/moddeus",
@@ -60293,7 +59280,7 @@
     {
       "repo": "andypitcher/ponytail-sec",
       "branch": "main",
-      "pushedAt": "2026-11-30T13:10:14Z"
+      "pushedAt": "2026-12-01T21:21:35Z"
     },
     {
       "repo": "getsupertab/claude-marketplace",
@@ -60443,7 +59430,7 @@
     {
       "repo": "mohammad-k-shah/stickyAIusage",
       "branch": "main",
-      "pushedAt": "2026-11-23T17:02:51Z"
+      "pushedAt": "2026-12-02T02:12:04Z"
     },
     {
       "repo": "Ktulue/scope-lock",
@@ -60453,7 +59440,7 @@
     {
       "repo": "Icarus603/cove",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:46:00Z"
+      "pushedAt": "2026-12-02T03:58:28Z"
     },
     {
       "repo": "sawongam/store-assets",
@@ -60478,7 +59465,7 @@
     {
       "repo": "GxFn/Wakeflow",
       "branch": "main",
-      "pushedAt": "2026-12-01T08:43:53Z"
+      "pushedAt": "2026-12-02T01:43:32Z"
     },
     {
       "repo": "mohamed-amine-ben-mallessa/iris-screenshots",
@@ -60508,7 +59495,7 @@
     {
       "repo": "KonstantinStarovoytov/kitden",
       "branch": "main",
-      "pushedAt": "2026-12-01T01:13:01Z"
+      "pushedAt": "2026-12-02T00:21:14Z"
     },
     {
       "repo": "trafegocompedro/media-review-panel",
@@ -60653,22 +59640,22 @@
     {
       "repo": "thoughtbot/the-process",
       "branch": "main",
-      "pushedAt": "2026-11-25T09:15:52Z"
+      "pushedAt": "2026-12-02T02:04:54Z"
     },
     {
       "repo": "kizrum/tutorial_overlay",
       "branch": "main",
-      "pushedAt": "2026-11-25T22:57:16Z"
+      "pushedAt": "2026-12-02T02:05:11Z"
     },
     {
       "repo": "ChrisPachulski/evergreen",
       "branch": "main",
-      "pushedAt": "2026-11-23T23:59:06Z"
+      "pushedAt": "2026-12-02T04:24:11Z"
     },
     {
       "repo": "8bitgfx/drip",
       "branch": "main",
-      "pushedAt": "2026-11-28T11:03:05Z"
+      "pushedAt": "2026-12-01T22:31:05Z"
     },
     {
       "repo": "musher-dev/sdk-agent-skills",
@@ -60713,7 +59700,7 @@
     {
       "repo": "fcoluiz/orquestrador",
       "branch": "main",
-      "pushedAt": "2026-12-01T01:52:27Z"
+      "pushedAt": "2026-12-02T03:19:57Z"
     },
     {
       "repo": "tcrossland/claude-code-methodology",
@@ -60723,7 +59710,7 @@
     {
       "repo": "monte3l/m3l-mentor",
       "branch": "main",
-      "pushedAt": "2026-12-01T00:57:30Z"
+      "pushedAt": "2026-12-02T00:09:00Z"
     },
     {
       "repo": "jisundr/kairyn",
@@ -60833,7 +59820,7 @@
     {
       "repo": "vrrrgrrr9-dev/mod-this-game-claude",
       "branch": "claude/character-hooks-mechanics-3xqa5v",
-      "pushedAt": "2026-12-01T11:23:55Z"
+      "pushedAt": "2026-12-02T00:16:21Z"
     },
     {
       "repo": "gusiqbal/claude-model-jev",
@@ -60963,7 +59950,7 @@
     {
       "repo": "lusignan/model-router",
       "branch": "main",
-      "pushedAt": "2026-12-01T13:50:07Z"
+      "pushedAt": "2026-12-02T02:10:22Z"
     },
     {
       "repo": "Eng-Kirolos-Ehab/god-mode",
@@ -60988,7 +59975,7 @@
     {
       "repo": "socialcrawl/skills",
       "branch": "main",
-      "pushedAt": "2026-11-30T13:35:46Z"
+      "pushedAt": "2026-12-01T23:15:43Z"
     },
     {
       "repo": "chadthornton/claude-continuity",
@@ -61018,7 +60005,7 @@
     {
       "repo": "Yazeedx0/qa-superteam",
       "branch": "main",
-      "pushedAt": "2026-11-24T16:23:17Z"
+      "pushedAt": "2026-12-01T19:59:59Z"
     },
     {
       "repo": "figment-so/figment-mac",
@@ -61138,7 +60125,7 @@
     {
       "repo": "Blakeem/aipromptguide-workflows",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:36:17Z"
+      "pushedAt": "2026-12-02T02:33:36Z"
     },
     {
       "repo": "security-slam/skills",
@@ -61423,7 +60410,7 @@
     {
       "repo": "marpple/vera",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:46:47Z"
+      "pushedAt": "2026-12-02T03:33:21Z"
     },
     {
       "repo": "dougkeiller/reasoning-toolkit",
@@ -61518,7 +60505,7 @@
     {
       "repo": "financial-reports/financial-reports-mcp-server",
       "branch": "main",
-      "pushedAt": "2026-12-01T10:05:34Z"
+      "pushedAt": "2026-12-01T22:11:45Z"
     },
     {
       "repo": "jclauzel/zx-next-claude-kit",
@@ -61618,7 +60605,7 @@
     {
       "repo": "localixai/awake",
       "branch": "main",
-      "pushedAt": "2026-11-29T23:34:34Z"
+      "pushedAt": "2026-12-01T21:38:00Z"
     },
     {
       "repo": "raulhernandezherce/vj-shaders",
@@ -61923,7 +60910,7 @@
     {
       "repo": "FreeSynergy-Net/fs-modules-person",
       "branch": "main",
-      "pushedAt": "2026-11-30T18:09:10Z"
+      "pushedAt": "2026-12-02T00:34:18Z"
     },
     {
       "repo": "andreagrandi/claude-mermaid-mod",
@@ -62108,7 +61095,7 @@
     {
       "repo": "maoz4h/worth-it-skill",
       "branch": "main",
-      "pushedAt": "2026-11-25T12:33:17Z"
+      "pushedAt": "2026-12-01T19:42:00Z"
     },
     {
       "repo": "pimlabs/openidea",
@@ -62118,7 +61105,7 @@
     {
       "repo": "tonydzi/second-brain-starter-kit",
       "branch": "master",
-      "pushedAt": "2026-11-30T02:51:03Z"
+      "pushedAt": "2026-12-02T02:01:38Z"
     },
     {
       "repo": "codecube01/qa-cube",
@@ -62208,7 +61195,7 @@
     {
       "repo": "OnyxynO/plugin-claude-npm-bun-guard",
       "branch": "main",
-      "pushedAt": "2026-11-30T16:35:56Z"
+      "pushedAt": "2026-12-01T23:28:22Z"
     },
     {
       "repo": "Pacamaraprogress/agent-ready",
@@ -62218,7 +61205,7 @@
     {
       "repo": "pomexplica/pomlabs",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:05:34Z"
+      "pushedAt": "2026-12-02T00:41:25Z"
     },
     {
       "repo": "Abdaluh-alotiby/content-studio",
@@ -62268,7 +61255,7 @@
     {
       "repo": "crisandrews/ClawCode",
       "branch": "main",
-      "pushedAt": "2026-11-30T18:14:13Z"
+      "pushedAt": "2026-12-02T01:03:05Z"
     },
     {
       "repo": "Chattee-AI/plugins",
@@ -62283,12 +61270,12 @@
     {
       "repo": "raoulbia-ai/agentic-ai-engineering-framework",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:49:47Z"
+      "pushedAt": "2026-12-01T23:11:14Z"
     },
     {
       "repo": "shiran-yu/baton",
       "branch": "main",
-      "pushedAt": "2026-11-29T12:45:56Z"
+      "pushedAt": "2026-12-01T20:47:01Z"
     },
     {
       "repo": "AZidan/archflow",
@@ -62298,7 +61285,7 @@
     {
       "repo": "RoninForge/budgetclaw",
       "branch": "main",
-      "pushedAt": "2026-11-30T18:58:50Z"
+      "pushedAt": "2026-12-02T04:28:39Z"
     },
     {
       "repo": "Khodour/agent-skill-ultimate-coding",
@@ -62343,7 +61330,7 @@
     {
       "repo": "jackburrus/topology-index",
       "branch": "main",
-      "pushedAt": "2026-11-30T19:08:54Z"
+      "pushedAt": "2026-12-02T02:22:58Z"
     },
     {
       "repo": "BootForm/site-skills",
@@ -62378,7 +61365,7 @@
     {
       "repo": "Salish-Studios/quotacove",
       "branch": "main",
-      "pushedAt": "2026-11-30T19:14:01Z"
+      "pushedAt": "2026-12-02T02:31:21Z"
     },
     {
       "repo": "rootz-global/rootz-archive",
@@ -62473,12 +61460,12 @@
     {
       "repo": "nshopik/dream-team",
       "branch": "main",
-      "pushedAt": "2026-11-29T19:56:31Z"
+      "pushedAt": "2026-12-01T20:26:34Z"
     },
     {
       "repo": "MeterApp/geocode-plugins",
       "branch": "main",
-      "pushedAt": "2026-11-28T21:51:55Z"
+      "pushedAt": "2026-12-01T20:35:24Z"
     },
     {
       "repo": "DimitrisTheo-Dev/agent-skills",
@@ -62528,7 +61515,7 @@
     {
       "repo": "costiash/claude-code-docs",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:16:21Z"
+      "pushedAt": "2026-12-02T03:17:48Z"
     },
     {
       "repo": "finogeeks/finsafe",
@@ -62633,7 +61620,7 @@
     {
       "repo": "Raven-Scout/Scout",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:50:58Z"
+      "pushedAt": "2026-12-02T00:18:05Z"
     },
     {
       "repo": "AshtonAU/pear-plugin",
@@ -62683,7 +61670,7 @@
     {
       "repo": "alessandrolattao/team",
       "branch": "main",
-      "pushedAt": "2026-11-29T09:49:31Z"
+      "pushedAt": "2026-12-01T22:02:14Z"
     },
     {
       "repo": "SoulCraft-Org/website-crafter",
@@ -62723,7 +61710,7 @@
     {
       "repo": "idosal/AgentPolyfill",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:26:00Z"
+      "pushedAt": "2026-12-01T23:38:15Z"
     },
     {
       "repo": "jrnxf/kb",
@@ -62768,7 +61755,7 @@
     {
       "repo": "HaochengBillYang/claude-managed-codex-workers",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:10:57Z"
+      "pushedAt": "2026-12-02T02:41:33Z"
     },
     {
       "repo": "webshark/outcomekit-free-agent-skills",
@@ -62783,7 +61770,7 @@
     {
       "repo": "rennanbastosc-source/doctor-deploy",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:02:26Z"
+      "pushedAt": "2026-12-01T22:16:36Z"
     },
     {
       "repo": "mtblck/reelwright",
@@ -63268,7 +62255,7 @@
     {
       "repo": "hasbiasyadiq/calm-3d-look",
       "branch": "main",
-      "pushedAt": "2026-11-25T06:53:09Z"
+      "pushedAt": "2026-12-02T00:25:15Z"
     },
     {
       "repo": "Digitaicoil/callbridge",
@@ -63328,7 +62315,7 @@
     {
       "repo": "Manavarya09/design-extract",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:34:26Z"
+      "pushedAt": "2026-12-01T21:22:05Z"
     },
     {
       "repo": "S-O-U-L-S-E-E-K-E-R/The-Church-of-the-Machines",
@@ -63348,7 +62335,7 @@
     {
       "repo": "robbiegal/plugin-marketplace",
       "branch": "main",
-      "pushedAt": "2026-11-25T08:27:32Z"
+      "pushedAt": "2026-12-02T04:15:05Z"
     },
     {
       "repo": "La-Salida/schwanki-plugins",
@@ -63368,7 +62355,7 @@
     {
       "repo": "karlkfi/claude-bouncer",
       "branch": "main",
-      "pushedAt": "2026-11-29T18:39:14Z"
+      "pushedAt": "2026-12-02T00:07:37Z"
     },
     {
       "repo": "TonyIsFool/whatdid",
@@ -63378,7 +62365,7 @@
     {
       "repo": "oficiallyAkshay/mission-status",
       "branch": "main",
-      "pushedAt": "2026-11-28T21:11:10Z"
+      "pushedAt": "2026-12-02T03:31:33Z"
     },
     {
       "repo": "JakovJL/claude-skills",
@@ -63443,7 +62430,7 @@
     {
       "repo": "eliorpom-cmd/antipode",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:17:46Z"
+      "pushedAt": "2026-12-02T04:10:27Z"
     },
     {
       "repo": "accodev/pullywog",
@@ -63613,7 +62600,7 @@
     {
       "repo": "zchee/claude-code-model-gateway",
       "branch": "main",
-      "pushedAt": "2026-11-27T18:47:06Z"
+      "pushedAt": "2026-12-02T01:20:17Z"
     },
     {
       "repo": "mfahad1/paste-preview",
@@ -63898,7 +62885,7 @@
     {
       "repo": "BenBellborn/session-pane",
       "branch": "main",
-      "pushedAt": "2026-11-27T12:39:02Z"
+      "pushedAt": "2026-12-01T19:16:09Z"
     },
     {
       "repo": "Stukongeluk/japandi-capybara",
@@ -64033,7 +63020,7 @@
     {
       "repo": "JasonColapietro/suede-creator-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T13:22:06Z"
+      "pushedAt": "2026-12-02T01:28:52Z"
     },
     {
       "repo": "alo-exp/silver-bullet",
@@ -64053,7 +63040,7 @@
     {
       "repo": "Ian-Louw/potion",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:51:41Z"
+      "pushedAt": "2026-12-01T22:35:40Z"
     },
     {
       "repo": "VibeMage/otty-collaboration",
@@ -64133,12 +63120,12 @@
     {
       "repo": "Vistanium/archiving-plugins",
       "branch": "main",
-      "pushedAt": "2026-11-27T18:58:01Z"
+      "pushedAt": "2026-12-02T03:17:00Z"
     },
     {
       "repo": "agent402-dev/agent402-toolkit",
       "branch": "main",
-      "pushedAt": "2026-12-01T08:45:15Z"
+      "pushedAt": "2026-12-02T04:18:32Z"
     },
     {
       "repo": "shulemcohen/claude-quota-guard",
@@ -64243,7 +63230,7 @@
     {
       "repo": "SenjuWoo/Ultimate-AI-Starter-Bundle",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:52:08Z"
+      "pushedAt": "2026-12-02T01:55:46Z"
     },
     {
       "repo": "nhall/timemap",
@@ -64253,12 +63240,12 @@
     {
       "repo": "olimorris/foreman",
       "branch": "main",
-      "pushedAt": "2026-12-01T12:32:58Z"
+      "pushedAt": "2026-12-01T22:29:50Z"
     },
     {
       "repo": "spencerbeggs/ai-plugin-marketplace-manager",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:27:00Z"
+      "pushedAt": "2026-12-01T22:51:03Z"
     },
     {
       "repo": "Mrwanawad/staff-of-chiefs",
@@ -64328,12 +63315,12 @@
     {
       "repo": "radra23/otel-as-code-plugin",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:57:28Z"
+      "pushedAt": "2026-12-01T20:49:45Z"
     },
     {
       "repo": "gurinderu/craft",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:16:23Z"
+      "pushedAt": "2026-12-01T23:28:13Z"
     },
     {
       "repo": "lilohdong/ddashboard",
@@ -64343,7 +63330,7 @@
     {
       "repo": "haytham-breaka/clued",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:23:00Z"
+      "pushedAt": "2026-12-02T03:54:45Z"
     },
     {
       "repo": "bigjonroberts/fsharp-lsp-cc-plugin",
@@ -64398,7 +63385,7 @@
     {
       "repo": "TechNaom/idea-to-orbit",
       "branch": "main",
-      "pushedAt": "2026-12-01T13:01:50Z"
+      "pushedAt": "2026-12-01T20:54:44Z"
     },
     {
       "repo": "Chofito/claude-mods",
@@ -64638,7 +63625,7 @@
     {
       "repo": "Really-y/verified-research",
       "branch": "main",
-      "pushedAt": "2026-11-26T14:18:31Z"
+      "pushedAt": "2026-12-01T22:24:51Z"
     },
     {
       "repo": "rishmadaan/forge-artifacts",
@@ -64728,7 +63715,7 @@
     {
       "repo": "t10ko/unmaze",
       "branch": "main",
-      "pushedAt": "2026-12-01T09:26:11Z"
+      "pushedAt": "2026-12-01T20:39:55Z"
     },
     {
       "repo": "malla-labs/keel",
@@ -64803,7 +63790,7 @@
     {
       "repo": "ghaldring9294/bindle",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:05:49Z"
+      "pushedAt": "2026-12-02T02:58:23Z"
     },
     {
       "repo": "nelmacavaleiro/architecture-review-agent",
@@ -64888,7 +63875,7 @@
     {
       "repo": "onanostudio/onano-plugins",
       "branch": "main",
-      "pushedAt": "2026-11-27T23:54:49Z"
+      "pushedAt": "2026-12-01T23:16:17Z"
     },
     {
       "repo": "coded-harmony/floo-mcp",
@@ -64943,7 +63930,7 @@
     {
       "repo": "talikbaku/api-dead-ends",
       "branch": "main",
-      "pushedAt": "2026-12-01T00:05:32Z"
+      "pushedAt": "2026-12-01T20:50:23Z"
     },
     {
       "repo": "igorsaevets/long-project-handoff",
@@ -65003,7 +63990,7 @@
     {
       "repo": "catuscio/catuscio-mode",
       "branch": "main",
-      "pushedAt": "2026-12-01T09:27:07Z"
+      "pushedAt": "2026-12-02T01:18:36Z"
     },
     {
       "repo": "mirfan899/claude-mods",
@@ -65083,12 +64070,12 @@
     {
       "repo": "bestbrian/claude-usage-line",
       "branch": "main",
-      "pushedAt": "2026-11-26T08:39:37Z"
+      "pushedAt": "2026-12-01T19:54:36Z"
     },
     {
       "repo": "J-T-McC/dev-team",
       "branch": "main",
-      "pushedAt": "2026-11-28T01:13:26Z"
+      "pushedAt": "2026-12-02T00:52:12Z"
     },
     {
       "repo": "MDYUS/claude-extender",
@@ -65188,7 +64175,7 @@
     {
       "repo": "MoatChrysalis/Everything-Claude-Code",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:43:18Z"
+      "pushedAt": "2026-12-02T04:00:08Z"
     },
     {
       "repo": "MUSE-CODE-SPACE/youtube-channel-analyst",
@@ -65348,7 +64335,7 @@
     {
       "repo": "Zenosyne-Technologies/agent-marvin-progress",
       "branch": "main",
-      "pushedAt": "2026-11-30T12:43:41Z"
+      "pushedAt": "2026-12-01T22:25:33Z"
     },
     {
       "repo": "paulalden/readable-transcript",
@@ -65458,7 +64445,7 @@
     {
       "repo": "clayboicardi/modern-claude-widget",
       "branch": "main",
-      "pushedAt": "2026-11-26T19:40:27Z"
+      "pushedAt": "2026-12-01T20:49:07Z"
     },
     {
       "repo": "Algo-Ankit/my-claude-mods",
@@ -65498,7 +64485,7 @@
     {
       "repo": "digital-lake-ai/modelcanon",
       "branch": "main",
-      "pushedAt": "2026-11-30T07:20:40Z"
+      "pushedAt": "2026-12-02T00:36:59Z"
     },
     {
       "repo": "mike-bronner/herdr-agent-chat",
@@ -65713,7 +64700,7 @@
     {
       "repo": "apex-engine-dev/apex-verify",
       "branch": "main",
-      "pushedAt": "2026-12-01T11:18:41Z"
+      "pushedAt": "2026-12-01T19:29:31Z"
     },
     {
       "repo": "GonzaloMB/claude-multi",
@@ -65788,7 +64775,7 @@
     {
       "repo": "2yong-k/claude-plugins",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:29:12Z"
+      "pushedAt": "2026-12-02T02:48:13Z"
     },
     {
       "repo": "elijahmadonia/roterminal-ai",
@@ -66213,7 +65200,7 @@
     {
       "repo": "kevin-2023-code/job-agent",
       "branch": "main",
-      "pushedAt": "2026-11-29T22:38:03Z"
+      "pushedAt": "2026-12-02T01:39:06Z"
     },
     {
       "repo": "FishTankTech/Tool-ClaudeSkills",
@@ -66243,7 +65230,7 @@
     {
       "repo": "losandes/pi-crust",
       "branch": "main",
-      "pushedAt": "2026-11-30T22:18:13Z"
+      "pushedAt": "2026-12-02T04:12:27Z"
     },
     {
       "repo": "iraklisg/claude-code-plugins",
@@ -66283,7 +65270,7 @@
     {
       "repo": "tashfiqul-islam/ghostframe",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:04:25Z"
+      "pushedAt": "2026-12-02T00:02:16Z"
     },
     {
       "repo": "fracabu/or-switch",
@@ -66298,7 +65285,7 @@
     {
       "repo": "parjanyaacoder/claudetones",
       "branch": "main",
-      "pushedAt": "2026-12-01T09:30:35Z"
+      "pushedAt": "2026-12-02T00:35:35Z"
     },
     {
       "repo": "catfish-1234/sessionmem",
@@ -66388,12 +65375,12 @@
     {
       "repo": "Dicka18/mailgate",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:05:06Z"
+      "pushedAt": "2026-12-02T01:03:34Z"
     },
     {
       "repo": "leetusik/sikstack",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:44:09Z"
+      "pushedAt": "2026-12-02T04:12:58Z"
     },
     {
       "repo": "totoro-light/cc-speak",
@@ -66418,7 +65405,7 @@
     {
       "repo": "E54Sacha/claude-dev-toolkit",
       "branch": "main",
-      "pushedAt": "2026-11-30T05:06:42Z"
+      "pushedAt": "2026-12-01T19:01:10Z"
     },
     {
       "repo": "profax/claude-code-kit",
@@ -66443,7 +65430,7 @@
     {
       "repo": "spellwarden-ai/agent-plugin",
       "branch": "main",
-      "pushedAt": "2026-12-01T08:17:07Z"
+      "pushedAt": "2026-12-02T01:07:41Z"
     },
     {
       "repo": "argoness-prime/iron-veil",
@@ -66518,7 +65505,7 @@
     {
       "repo": "Hu-Wentao/sr-modules",
       "branch": "main",
-      "pushedAt": "2026-12-01T06:49:52Z"
+      "pushedAt": "2026-12-02T01:39:52Z"
     },
     {
       "repo": "repowise-dev/claude-lens",
@@ -66533,7 +65520,7 @@
     {
       "repo": "AlexisLaporte/claude-mod-session",
       "branch": "main",
-      "pushedAt": "2026-11-29T15:39:05Z"
+      "pushedAt": "2026-12-01T20:52:18Z"
     },
     {
       "repo": "VariadAgency/VoiceMod-for-ClaudeCode",
@@ -66583,7 +65570,7 @@
     {
       "repo": "SelbtatSystems/model-set",
       "branch": "master",
-      "pushedAt": "2026-11-28T04:43:20Z"
+      "pushedAt": "2026-12-01T19:04:08Z"
     },
     {
       "repo": "spiralnegative/vsplit",
@@ -66868,7 +65855,7 @@
     {
       "repo": "liuzhao1225/t3-multi-model-orchestration",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:12:18Z"
+      "pushedAt": "2026-12-02T02:01:24Z"
     },
     {
       "repo": "zhu0823/turn-diff",
@@ -66883,7 +65870,7 @@
     {
       "repo": "leonardoAlonso/claude-plugins",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:26:26Z"
+      "pushedAt": "2026-12-01T20:08:35Z"
     },
     {
       "repo": "brobertsaz/claude-mods",
@@ -67078,7 +66065,7 @@
     {
       "repo": "sipemu/pyfda",
       "branch": "main",
-      "pushedAt": "2026-12-01T06:17:49Z"
+      "pushedAt": "2026-12-01T19:01:54Z"
     },
     {
       "repo": "eliasreiche/tax-ops-germany",
@@ -67308,7 +66295,7 @@
     {
       "repo": "BRANDAY/unreal-agent-hub",
       "branch": "main",
-      "pushedAt": "2026-11-27T15:22:01Z"
+      "pushedAt": "2026-12-01T20:12:35Z"
     },
     {
       "repo": "S-NoF3aR/thinking-sprite",
@@ -67323,7 +66310,7 @@
     {
       "repo": "victorrentea/human-review",
       "branch": "main",
-      "pushedAt": "2026-11-27T15:49:26Z"
+      "pushedAt": "2026-12-01T22:34:38Z"
     },
     {
       "repo": "thiagoxikota/figma-maxxing",
@@ -67368,7 +66355,7 @@
     {
       "repo": "Evref-BL/pharo-agent-plugin",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:46:38Z"
+      "pushedAt": "2026-12-01T21:27:42Z"
     },
     {
       "repo": "pcb-dog/skills",
@@ -67593,7 +66580,7 @@
     {
       "repo": "bassemZohdy/progress-bar-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:18:41Z"
+      "pushedAt": "2026-12-02T03:58:51Z"
     },
     {
       "repo": "khan-shayan9/custom-claude-code-themes",
@@ -67618,7 +66605,7 @@
     {
       "repo": "abstractapi/abstract-api-plugin",
       "branch": "main",
-      "pushedAt": "2026-11-30T20:35:20Z"
+      "pushedAt": "2026-12-01T19:18:59Z"
     },
     {
       "repo": "selimozbas/mastg-claude-skill",
@@ -67628,7 +66615,7 @@
     {
       "repo": "crafthall/plugins",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:56:01Z"
+      "pushedAt": "2026-12-02T00:53:37Z"
     },
     {
       "repo": "sillyhappydog/claude-theme-mod",
@@ -67748,7 +66735,7 @@
     {
       "repo": "Adraff/mejora",
       "branch": "main",
-      "pushedAt": "2026-11-30T19:35:54Z"
+      "pushedAt": "2026-12-01T23:05:05Z"
     },
     {
       "repo": "ITS-DEV-LG/modern-forms-homeworks-qsx",
@@ -67788,12 +66775,12 @@
     {
       "repo": "giovani-junior-dev/batuta",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:18:33Z"
+      "pushedAt": "2026-12-02T02:16:15Z"
     },
     {
       "repo": "gurhankokcu/tidy-plugins",
       "branch": "main",
-      "pushedAt": "2026-11-30T20:50:01Z"
+      "pushedAt": "2026-12-02T01:08:37Z"
     },
     {
       "repo": "GetFootgun/footgun",
@@ -67948,7 +66935,7 @@
     {
       "repo": "Loogatoxx/claude-code-workflows",
       "branch": "main",
-      "pushedAt": "2026-11-28T00:14:45Z"
+      "pushedAt": "2026-12-01T20:43:48Z"
     },
     {
       "repo": "3mrfouad/context-rem",
@@ -67958,7 +66945,7 @@
     {
       "repo": "VolkovIlia/deadlion-studio",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:58:03Z"
+      "pushedAt": "2026-12-01T22:21:51Z"
     },
     {
       "repo": "faizm10/improve",
@@ -68263,7 +67250,7 @@
     {
       "repo": "middle-dot-network/agent-plugin",
       "branch": "main",
-      "pushedAt": "2026-12-01T13:54:37Z"
+      "pushedAt": "2026-12-02T02:26:36Z"
     },
     {
       "repo": "hulagerushikesh/attachment-memory",
@@ -68408,7 +67395,7 @@
     {
       "repo": "tanbir-j/power-bi-model-reviewer",
       "branch": "main",
-      "pushedAt": "2026-12-01T11:37:21Z"
+      "pushedAt": "2026-12-01T20:57:13Z"
     },
     {
       "repo": "Jasbenben/cake-mode",
@@ -68418,7 +67405,7 @@
     {
       "repo": "selbereth/mc-bridge",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:20:56Z"
+      "pushedAt": "2026-12-01T21:11:57Z"
     },
     {
       "repo": "warleymendes/remote-status",
@@ -68593,7 +67580,7 @@
     {
       "repo": "jposluns/grc_library",
       "branch": "main",
-      "pushedAt": "2026-11-30T20:41:28Z"
+      "pushedAt": "2026-12-02T03:09:07Z"
     },
     {
       "repo": "iowarp/wtf-ms",
@@ -68613,7 +67600,7 @@
     {
       "repo": "Vit129/agent-bridge",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:08:33Z"
+      "pushedAt": "2026-12-02T03:05:44Z"
     },
     {
       "repo": "smrafiz/readback",
@@ -68648,7 +67635,7 @@
     {
       "repo": "jakubigla/fantasy-lineups-agent",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:41:10Z"
+      "pushedAt": "2026-12-01T21:40:21Z"
     },
     {
       "repo": "MohammedAtya/guardrail-forge",
@@ -68743,12 +67730,12 @@
     {
       "repo": "subzone/devops-assistant",
       "branch": "main",
-      "pushedAt": "2026-11-28T16:34:26Z"
+      "pushedAt": "2026-12-01T22:09:31Z"
     },
     {
       "repo": "deserteaglemj/jack",
       "branch": "main",
-      "pushedAt": "2026-11-29T03:40:26Z"
+      "pushedAt": "2026-12-01T23:40:04Z"
     },
     {
       "repo": "luckynee/memento",
@@ -68778,7 +67765,7 @@
     {
       "repo": "Nirvani-Company/nirvani-claude-plugin",
       "branch": "main",
-      "pushedAt": "2026-12-01T11:53:09Z"
+      "pushedAt": "2026-12-02T02:56:54Z"
     },
     {
       "repo": "Aleloca/easy-cookie",
@@ -68833,7 +67820,7 @@
     {
       "repo": "KDavidP1987/chaos-guardian-mod",
       "branch": "main",
-      "pushedAt": "2026-11-30T13:37:50Z"
+      "pushedAt": "2026-12-01T23:56:00Z"
     },
     {
       "repo": "AnIntellectualBeing/god-mode-claude-skills",
@@ -68918,7 +67905,7 @@
     {
       "repo": "acdchung/edit-mode",
       "branch": "main",
-      "pushedAt": "2026-12-01T06:15:55Z"
+      "pushedAt": "2026-12-02T02:23:50Z"
     },
     {
       "repo": "ecosquirrel-dev/e9l-herdr-screenshots",
@@ -69008,7 +67995,7 @@
     {
       "repo": "ctrivedi-ai/t-minus-claude-theme",
       "branch": "main",
-      "pushedAt": "2026-11-29T03:32:24Z"
+      "pushedAt": "2026-12-02T01:39:12Z"
     },
     {
       "repo": "exhuman777/company-os",
@@ -69033,7 +68020,7 @@
     {
       "repo": "getmykhan/translator-in-chief",
       "branch": "main",
-      "pushedAt": "2026-12-01T05:22:16Z"
+      "pushedAt": "2026-12-02T03:18:36Z"
     },
     {
       "repo": "hunt4k/projekt-formel",
@@ -69103,7 +68090,7 @@
     {
       "repo": "depuschm/procedural-generation-guidelines",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:15:01Z"
+      "pushedAt": "2026-12-02T04:10:02Z"
     },
     {
       "repo": "fseitun/claude-account-guard",
@@ -69393,7 +68380,7 @@
     {
       "repo": "weijingji/Enterprise-Coding-Agents",
       "branch": "main",
-      "pushedAt": "2026-11-30T13:10:02Z"
+      "pushedAt": "2026-12-02T04:13:24Z"
     },
     {
       "repo": "muneebhashone/the-trader",
@@ -69598,7 +68585,7 @@
     {
       "repo": "muchuanhung/make-demo-video",
       "branch": "main",
-      "pushedAt": "2026-12-01T09:48:17Z"
+      "pushedAt": "2026-12-02T04:01:03Z"
     },
     {
       "repo": "darshit001/claude-master-mod",
@@ -69623,7 +68610,7 @@
     {
       "repo": "teslanika/claude-mods",
       "branch": "main",
-      "pushedAt": "2026-11-29T16:37:20Z"
+      "pushedAt": "2026-12-01T21:55:37Z"
     },
     {
       "repo": "wchoco/claude-mods",
@@ -69668,7 +68655,7 @@
     {
       "repo": "timurabi3/prompt-optimizer-model-bar",
       "branch": "main",
-      "pushedAt": "2026-12-01T12:42:30Z"
+      "pushedAt": "2026-12-02T02:09:01Z"
     },
     {
       "repo": "AstralJaeger/herdr-sessionise",
@@ -69683,7 +68670,7 @@
     {
       "repo": "resp76/token-saver",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:14:19Z"
+      "pushedAt": "2026-12-01T21:37:08Z"
     },
     {
       "repo": "Viktorooos/turnout",
@@ -69783,7 +68770,7 @@
     {
       "repo": "Merrymen-Labs/merrymen",
       "branch": "main",
-      "pushedAt": "2026-11-29T12:52:46Z"
+      "pushedAt": "2026-12-01T21:36:14Z"
     },
     {
       "repo": "danielrosehill/Oleh-Kit",
@@ -69848,7 +68835,7 @@
     {
       "repo": "greglas75/zuvo",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:30:19Z"
+      "pushedAt": "2026-12-02T02:30:22Z"
     },
     {
       "repo": "CodeWithJuber/mizan-mind",
@@ -69883,7 +68870,7 @@
     {
       "repo": "kubista9/date-invitation",
       "branch": "main",
-      "pushedAt": "2026-11-29T14:13:28Z"
+      "pushedAt": "2026-12-01T21:21:42Z"
     },
     {
       "repo": "evasoftbilisim/seoasist-claude",
@@ -69903,12 +68890,12 @@
     {
       "repo": "talikbaku/curl2k6",
       "branch": "main",
-      "pushedAt": "2026-12-01T00:05:45Z"
+      "pushedAt": "2026-12-01T20:50:20Z"
     },
     {
       "repo": "DiyarFirasmusa/wajiha-kit",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:31:21Z"
+      "pushedAt": "2026-12-01T21:36:35Z"
     },
     {
       "repo": "muratonuryahsi-sudo/devconclave",
@@ -70133,12 +69120,12 @@
     {
       "repo": "leonardo-moraes360/pixel-artist-skill",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:15:37Z"
+      "pushedAt": "2026-12-02T03:39:32Z"
     },
     {
       "repo": "AlexjComeau/marmalade",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:45:51Z"
+      "pushedAt": "2026-12-01T23:51:32Z"
     },
     {
       "repo": "dkirichev/read-aloud",
@@ -70163,7 +69150,7 @@
     {
       "repo": "JZO001/forge-agent-tree",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:21:27Z"
+      "pushedAt": "2026-12-01T20:52:22Z"
     },
     {
       "repo": "simonharrer/visual-mode",
@@ -70288,7 +69275,7 @@
     {
       "repo": "jacekkotowski/apk-claude-model",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:11:51Z"
+      "pushedAt": "2026-12-01T20:41:58Z"
     },
     {
       "repo": "foreshadowtech/claude-neon-aura",
@@ -70308,7 +69295,7 @@
     {
       "repo": "Delemangi/sandglass",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:14:13Z"
+      "pushedAt": "2026-12-02T01:03:33Z"
     },
     {
       "repo": "DrTechies/llama.models",
@@ -70483,12 +69470,12 @@
     {
       "repo": "shaswat28/cc-ios-verify",
       "branch": "main",
-      "pushedAt": "2026-11-29T22:06:25Z"
+      "pushedAt": "2026-12-02T04:27:46Z"
     },
     {
       "repo": "simulplatform-ai/supposing",
       "branch": "main",
-      "pushedAt": "2026-11-29T21:34:48Z"
+      "pushedAt": "2026-12-01T21:20:39Z"
     },
     {
       "repo": "SchemaBounce/schemabounce-agent-kit",
@@ -70523,7 +69510,7 @@
     {
       "repo": "localixai/localix-loop",
       "branch": "main",
-      "pushedAt": "2026-11-29T23:34:51Z"
+      "pushedAt": "2026-12-01T19:23:23Z"
     },
     {
       "repo": "Spoloborota/critic-ledger",
@@ -70538,7 +69525,7 @@
     {
       "repo": "darkobas2/agent-taint",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:16:26Z"
+      "pushedAt": "2026-12-02T00:16:11Z"
     },
     {
       "repo": "assetfeed/claude-plugins",
@@ -70563,7 +69550,7 @@
     {
       "repo": "cbuntrakulsuk/claude-factory",
       "branch": "main",
-      "pushedAt": "2026-11-30T06:03:01Z"
+      "pushedAt": "2026-12-02T02:13:33Z"
     },
     {
       "repo": "Nexuss05/app-store-release-skill",
@@ -70618,7 +69605,7 @@
     {
       "repo": "illien-dev/quiron",
       "branch": "main",
-      "pushedAt": "2026-11-30T14:22:55Z"
+      "pushedAt": "2026-12-01T20:59:04Z"
     },
     {
       "repo": "illien-dev/muninn",
@@ -70703,7 +69690,7 @@
     {
       "repo": "aofp/yume",
       "branch": "main",
-      "pushedAt": "2026-11-30T03:22:11Z"
+      "pushedAt": "2026-12-02T00:48:27Z"
     },
     {
       "repo": "fbrinadze/awaymode4Claude",
@@ -70733,7 +69720,7 @@
     {
       "repo": "rishavm713-create/token-zombie",
       "branch": "main",
-      "pushedAt": "2026-11-30T13:58:12Z"
+      "pushedAt": "2026-12-01T21:02:59Z"
     },
     {
       "repo": "n0an/mods",
@@ -70808,7 +69795,7 @@
     {
       "repo": "FreeSynergy-Net/fs-module-event",
       "branch": "main",
-      "pushedAt": "2026-11-30T18:45:19Z"
+      "pushedAt": "2026-12-02T00:50:22Z"
     },
     {
       "repo": "Ismailovpro/prompt-master",
@@ -70903,7 +69890,7 @@
     {
       "repo": "geovane-gc/dotclaude",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:10:12Z"
+      "pushedAt": "2026-12-01T22:41:54Z"
     },
     {
       "repo": "Lixiuxiu559/AgentForge",
@@ -70948,7 +69935,7 @@
     {
       "repo": "rjmurillo/ai-agents",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:17:13Z"
+      "pushedAt": "2026-12-02T03:22:12Z"
     },
     {
       "repo": "sequant-io/sequant",
@@ -71143,7 +70130,7 @@
     {
       "repo": "blauwtje/exo",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:21:07Z"
+      "pushedAt": "2026-12-01T20:17:03Z"
     },
     {
       "repo": "morgoth990/TurboClaudeCodeTheme",
@@ -71203,7 +70190,7 @@
     {
       "repo": "imagewize/windfinder",
       "branch": "main",
-      "pushedAt": "2026-12-01T11:39:40Z"
+      "pushedAt": "2026-12-02T03:00:25Z"
     },
     {
       "repo": "FarukValjevac/agent-skills",
@@ -71263,7 +70250,7 @@
     {
       "repo": "sho5168/personal-work-agent",
       "branch": "main",
-      "pushedAt": "2026-12-01T10:41:53Z"
+      "pushedAt": "2026-12-02T02:35:35Z"
     },
     {
       "repo": "matasurbonavicius/GoodCode",
@@ -71353,7 +70340,7 @@
     {
       "repo": "jhlr/skill-modelagem",
       "branch": "main",
-      "pushedAt": "2026-11-30T22:00:08Z"
+      "pushedAt": "2026-12-02T03:28:07Z"
     },
     {
       "repo": "kovszilard/devenv-modules",
@@ -71448,7 +70435,7 @@
     {
       "repo": "bullestate/bull-estate",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:59:24Z"
+      "pushedAt": "2026-12-01T22:24:10Z"
     },
     {
       "repo": "Chokricheikh/ai-cpp-kit",
@@ -71483,7 +70470,7 @@
     {
       "repo": "JorgeCostaMacia/agent-harness",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:28:33Z"
+      "pushedAt": "2026-12-01T23:51:35Z"
     },
     {
       "repo": "danielrosehill/Frame-Extraction-Plugin",
@@ -71543,7 +70530,7 @@
     {
       "repo": "0Aqua/Seshat",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:48:50Z"
+      "pushedAt": "2026-12-01T22:29:54Z"
     },
     {
       "repo": "ScribbleSoft/rebel-knowledge-network",
@@ -71593,7 +70580,7 @@
     {
       "repo": "DocGerd/mailferret",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:16:15Z"
+      "pushedAt": "2026-12-02T04:28:16Z"
     },
     {
       "repo": "Martin8O/claude-code-session-bar",
@@ -71608,7 +70595,7 @@
     {
       "repo": "deepsweep-ai/mcp-security",
       "branch": "main",
-      "pushedAt": "2026-11-30T20:01:29Z"
+      "pushedAt": "2026-12-01T23:04:22Z"
     },
     {
       "repo": "NI3IRU/work-bar",
@@ -71763,7 +70750,7 @@
     {
       "repo": "Oscar45397/claude-model-router",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:55:20Z"
+      "pushedAt": "2026-12-01T23:30:55Z"
     },
     {
       "repo": "LeeDoty/turn-progress",
@@ -71778,7 +70765,7 @@
     {
       "repo": "z-k-i/remote-mode",
       "branch": "main",
-      "pushedAt": "2026-12-01T02:04:21Z"
+      "pushedAt": "2026-12-02T02:46:03Z"
     },
     {
       "repo": "Gilmore-Concepts/blast-radius-windows",
@@ -71788,7 +70775,7 @@
     {
       "repo": "MrAnyKey/hexa-claude-mod",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:02:22Z"
+      "pushedAt": "2026-12-02T04:29:36Z"
     },
     {
       "repo": "MoneyFishDev/claude-code-mods",
@@ -71938,7 +70925,7 @@
     {
       "repo": "SameerSunkada/explain-codebase",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:45:35Z"
+      "pushedAt": "2026-12-02T00:45:39Z"
     },
     {
       "repo": "webtoolsrealm/claude-code-seo",
@@ -72068,7 +71055,7 @@
     {
       "repo": "amit1992KO/squad-os",
       "branch": "main",
-      "pushedAt": "2026-12-01T13:20:25Z"
+      "pushedAt": "2026-12-01T21:29:23Z"
     },
     {
       "repo": "easyweek/agent-skills",
@@ -72098,12 +71085,12 @@
     {
       "repo": "fcakyon/claude-codex-settings",
       "branch": "main",
-      "pushedAt": "2026-12-01T11:10:03Z"
+      "pushedAt": "2026-12-02T00:17:27Z"
     },
     {
       "repo": "jikig-ai/soleur",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:11:48Z"
+      "pushedAt": "2026-12-02T04:26:35Z"
     },
     {
       "repo": "toying78/supremeworkflow-orchestrator",
@@ -72113,7 +71100,7 @@
     {
       "repo": "jmedia65/ai-visibility-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:03:31Z"
+      "pushedAt": "2026-12-01T22:59:35Z"
     },
     {
       "repo": "AyS-0908/clidesk",
@@ -72163,7 +71150,7 @@
     {
       "repo": "Alextradus/izanagi",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:48:00Z"
+      "pushedAt": "2026-12-02T01:32:54Z"
     },
     {
       "repo": "vmauelelejunior/narwhalishus-synergy-squads",
@@ -72188,12 +71175,12 @@
     {
       "repo": "promenade-labs/promenade-mcp",
       "branch": "main",
-      "pushedAt": "2026-11-30T22:56:14Z"
+      "pushedAt": "2026-12-02T00:45:34Z"
     },
     {
       "repo": "IngvarConsulting/unica",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:06:58Z"
+      "pushedAt": "2026-12-02T00:36:47Z"
     },
     {
       "repo": "fiorastudio/buddy",
@@ -72208,7 +71195,7 @@
     {
       "repo": "wireflowINC/skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T00:05:12Z"
+      "pushedAt": "2026-12-02T00:05:12Z"
     },
     {
       "repo": "joaoferrari12/metodo-agentic",
@@ -72218,12 +71205,12 @@
     {
       "repo": "tresbientech/skinsuit",
       "branch": "main",
-      "pushedAt": "2026-12-01T10:40:24Z"
+      "pushedAt": "2026-12-02T01:19:53Z"
     },
     {
       "repo": "Citedrelevance/breachspider-mcp",
       "branch": "main",
-      "pushedAt": "2026-12-01T01:25:02Z"
+      "pushedAt": "2026-12-01T21:17:37Z"
     },
     {
       "repo": "Felixxxxs/quality-loop",
@@ -72273,7 +71260,7 @@
     {
       "repo": "Jhonatan0911/personal-os-plugin",
       "branch": "main",
-      "pushedAt": "2026-11-30T23:58:04Z"
+      "pushedAt": "2026-12-02T03:38:30Z"
     },
     {
       "repo": "dhruvanoopkatare31/terminal-wits",
@@ -72313,7 +71300,7 @@
     {
       "repo": "papamills86-moon/agent-review",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:52:11Z"
+      "pushedAt": "2026-12-01T20:14:09Z"
     },
     {
       "repo": "pdkane/akinly-builders",
@@ -72333,7 +71320,7 @@
     {
       "repo": "microsoft/power-platform-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:49:05Z"
+      "pushedAt": "2026-12-02T04:08:55Z"
     },
     {
       "repo": "matteotitta/claude-marketing-context",
@@ -72358,7 +71345,7 @@
     {
       "repo": "purr/weltsuche",
       "branch": "main",
-      "pushedAt": "2026-12-01T03:35:41Z"
+      "pushedAt": "2026-12-01T21:42:48Z"
     },
     {
       "repo": "seuthootDev/auto-worklog",
@@ -72433,7 +71420,7 @@
     {
       "repo": "harshapm27-source/claude-context-vault",
       "branch": "main",
-      "pushedAt": "2026-12-01T04:27:39Z"
+      "pushedAt": "2026-12-01T23:30:02Z"
     },
     {
       "repo": "miraifi/mirai",
@@ -72453,22 +71440,22 @@
     {
       "repo": "Vitorlindo201/Themata-Claude-Scribe",
       "branch": "main",
-      "pushedAt": "2026-12-01T05:24:40Z"
+      "pushedAt": "2026-12-02T00:57:35Z"
     },
     {
       "repo": "1iry/multi-agent-architecture-advisor",
       "branch": "main",
-      "pushedAt": "2026-12-01T05:24:41Z"
+      "pushedAt": "2026-12-02T00:57:36Z"
     },
     {
       "repo": "JhoseWolf/sageox-hivemind-engine",
       "branch": "main",
-      "pushedAt": "2026-12-01T05:24:35Z"
+      "pushedAt": "2026-12-02T00:57:58Z"
     },
     {
       "repo": "Albert634png/note-taker-for-spotify",
       "branch": "main",
-      "pushedAt": "2026-12-01T05:25:28Z"
+      "pushedAt": "2026-12-02T01:00:18Z"
     },
     {
       "repo": "orchestor-inc/orchestor-plugin",
@@ -72483,7 +71470,7 @@
     {
       "repo": "mcdavidobioha/kera",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:02:40Z"
+      "pushedAt": "2026-12-01T20:39:48Z"
     },
     {
       "repo": "zznabil/paotui",
@@ -72503,12 +71490,12 @@
     {
       "repo": "skd4747/context-hoarder",
       "branch": "main",
-      "pushedAt": "2026-12-01T05:27:35Z"
+      "pushedAt": "2026-12-02T01:03:40Z"
     },
     {
       "repo": "IbrahimYaseen/audible-focus-lens",
       "branch": "main",
-      "pushedAt": "2026-12-01T05:42:38Z"
+      "pushedAt": "2026-12-02T01:37:19Z"
     },
     {
       "repo": "C00LPIXER/voice-replies",
@@ -72533,7 +71520,7 @@
     {
       "repo": "eduair94/cambio-uruguay",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:06:42Z"
+      "pushedAt": "2026-12-02T03:43:43Z"
     },
     {
       "repo": "5umm3r/orca-dev-ops",
@@ -72568,12 +71555,12 @@
     {
       "repo": "scream4ik/claude-hone",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:14:01Z"
+      "pushedAt": "2026-12-01T20:32:50Z"
     },
     {
       "repo": "Metamorfiles/plugin",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:09:36Z"
+      "pushedAt": "2026-12-01T21:12:11Z"
     },
     {
       "repo": "HYPHNLabs/Atria",
@@ -72678,7 +71665,7 @@
     {
       "repo": "jiwonkim16/herdr-agent-office",
       "branch": "main",
-      "pushedAt": "2026-12-01T08:01:22Z"
+      "pushedAt": "2026-12-02T00:54:35Z"
     },
     {
       "repo": "Sarathskalleppey/chain-progress-band",
@@ -72738,7 +71725,7 @@
     {
       "repo": "hon2be/webmcp-gate",
       "branch": "main",
-      "pushedAt": "2026-12-01T07:41:29Z"
+      "pushedAt": "2026-12-02T00:38:34Z"
     },
     {
       "repo": "kasadara-labs/AbsoluteUI-Claude",
@@ -72793,7 +71780,7 @@
     {
       "repo": "mesutfd/cooking-done-plugin",
       "branch": "main",
-      "pushedAt": "2026-12-01T09:05:52Z"
+      "pushedAt": "2026-12-01T21:32:57Z"
     },
     {
       "repo": "Jonhvmp/slaiky-mcp",
@@ -72803,7 +71790,7 @@
     {
       "repo": "spro1/sandbox-eval",
       "branch": "main",
-      "pushedAt": "2026-12-01T08:58:25Z"
+      "pushedAt": "2026-12-02T03:57:51Z"
     },
     {
       "repo": "Kugan-33/claude-skills-fr",
@@ -72823,7 +71810,7 @@
     {
       "repo": "boraeresici/security-audit-kit",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:08:58Z"
+      "pushedAt": "2026-12-01T21:13:38Z"
     },
     {
       "repo": "AAAA-Coalition/honest-agent-hooks",
@@ -72833,7 +71820,7 @@
     {
       "repo": "AMZ-jpcslr/Skill-Omakase",
       "branch": "main",
-      "pushedAt": "2026-12-01T09:38:09Z"
+      "pushedAt": "2026-12-02T00:11:49Z"
     },
     {
       "repo": "cristiangirlea/ada-pane",
@@ -72878,7 +71865,7 @@
     {
       "repo": "diegomarcello/claude-rental-team",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:27:12Z"
+      "pushedAt": "2026-12-01T21:40:38Z"
     },
     {
       "repo": "rishabhsisodiya/distinctive-ui",
@@ -72993,7 +71980,7 @@
     {
       "repo": "jhadejhade/mod-kit",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:00:58Z"
+      "pushedAt": "2026-12-02T03:55:03Z"
     },
     {
       "repo": "tar-tus/claude-mod-auftraege",
@@ -73023,7 +72010,7 @@
     {
       "repo": "GerardoFC8/agy-claude",
       "branch": "main",
-      "pushedAt": "2026-12-01T16:52:09Z"
+      "pushedAt": "2026-12-01T19:42:51Z"
     },
     {
       "repo": "PRODR350/GD-MCP",
@@ -73103,17 +72090,17 @@
     {
       "repo": "MoebiuS451/claude-desktop-matrix-rain",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:40:47Z"
+      "pushedAt": "2026-12-01T19:22:27Z"
     },
     {
       "repo": "MoebiuS451/claude-desktop-fourfiveone",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:40:21Z"
+      "pushedAt": "2026-12-01T19:49:27Z"
     },
     {
       "repo": "MoebiuS451/claude-desktop-blue-marble",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:40:40Z"
+      "pushedAt": "2026-12-01T19:22:23Z"
     },
     {
       "repo": "furkankly/ligament",
@@ -73123,7 +72110,7 @@
     {
       "repo": "Reva1v/bg-progress",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:10:24Z"
+      "pushedAt": "2026-12-01T19:27:30Z"
     },
     {
       "repo": "mzabala1/turn-pulse",
@@ -73138,7 +72125,7 @@
     {
       "repo": "yangjyyhs/herdr-config",
       "branch": "main",
-      "pushedAt": "2026-12-01T14:17:19Z"
+      "pushedAt": "2026-12-02T04:29:43Z"
     },
     {
       "repo": "Miaoutch/freeShop",
@@ -73183,7 +72170,7 @@
     {
       "repo": "berkguneey/claude-context-kickstart",
       "branch": "main",
-      "pushedAt": "2026-12-01T11:37:59Z"
+      "pushedAt": "2026-12-01T22:05:23Z"
     },
     {
       "repo": "jsyzlbw/bbwatch",
@@ -73228,7 +72215,7 @@
     {
       "repo": "taberfin/memoryvault-lite",
       "branch": "main",
-      "pushedAt": "2026-12-01T12:36:58Z"
+      "pushedAt": "2026-12-02T00:29:15Z"
     },
     {
       "repo": "Dhruv-Sharma29/NoDoze",
@@ -73248,7 +72235,7 @@
     {
       "repo": "hemiipatu/ClaudePlugins",
       "branch": "master",
-      "pushedAt": "2026-12-01T13:49:54Z"
+      "pushedAt": "2026-12-02T00:59:27Z"
     },
     {
       "repo": "srecko79179/codebase-copilot",
@@ -73263,7 +72250,7 @@
     {
       "repo": "robsonvleite/vibe-project",
       "branch": "main",
-      "pushedAt": "2026-12-01T13:50:55Z"
+      "pushedAt": "2026-12-01T23:49:02Z"
     },
     {
       "repo": "4mierS/relay",
@@ -73308,12 +72295,12 @@
     {
       "repo": "davimaciel1/appdeploy",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:07:40Z"
+      "pushedAt": "2026-12-01T22:59:07Z"
     },
     {
       "repo": "takurot/poteto-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:03:03Z"
+      "pushedAt": "2026-12-02T00:42:18Z"
     },
     {
       "repo": "okstays/okstays-skill",
@@ -73333,7 +72320,7 @@
     {
       "repo": "alo-exp/optimax",
       "branch": "main",
-      "pushedAt": "2026-12-01T15:32:24Z"
+      "pushedAt": "2026-12-01T20:03:38Z"
     },
     {
       "repo": "smaragden/sdlight",
@@ -73418,7 +72405,7 @@
     {
       "repo": "taoq-ai/wuwei",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:52:53Z"
+      "pushedAt": "2026-12-01T20:55:00Z"
     },
     {
       "repo": "furkankly/claude-plugins",
@@ -73433,7 +72420,7 @@
     {
       "repo": "AminHA1248/pairharbor-mcp",
       "branch": "main",
-      "pushedAt": "2026-12-01T17:59:08Z"
+      "pushedAt": "2026-12-02T01:58:03Z"
     },
     {
       "repo": "nowork-studio/notfair-plugin",
@@ -73448,7 +72435,7 @@
     {
       "repo": "MoebiuS451/claude-desktop-event-horizon",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:40:57Z"
+      "pushedAt": "2026-12-01T19:22:30Z"
     },
     {
       "repo": "slash3b/tmux-nudge",
@@ -73463,7 +72450,7 @@
     {
       "repo": "Piheros/product-skills",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:27:01Z"
+      "pushedAt": "2026-12-01T21:56:45Z"
     },
     {
       "repo": "lostsh/rawroom",
@@ -73498,12 +72485,12 @@
     {
       "repo": "mtvrkan/senior-dev-kit",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:53:23Z"
+      "pushedAt": "2026-12-01T20:10:40Z"
     },
     {
       "repo": "koscak-labs/instinct",
       "branch": "main",
-      "pushedAt": "2026-12-01T18:55:06Z"
+      "pushedAt": "2026-12-01T22:15:00Z"
     },
     {
       "repo": "danielrispler/skill-truce",
@@ -73513,7 +72500,7 @@
     {
       "repo": "roundpilot/claude-code-gemini-reviewer",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:14:02Z"
+      "pushedAt": "2026-12-01T21:58:19Z"
     },
     {
       "repo": "richawo/post-yaps",
@@ -73528,7 +72515,7 @@
     {
       "repo": "lingxiao10/doubao-image-mcp",
       "branch": "main",
-      "pushedAt": "2026-12-01T19:14:41Z"
+      "pushedAt": "2026-12-02T03:23:48Z"
     },
     {
       "repo": "omnigami-ai/marketplace",
@@ -73544,83 +72531,710 @@
       "repo": "hangingflyindependenceday9611/TokenForge",
       "branch": "main",
       "pushedAt": "2026-12-01T18:47:24Z"
+    },
+    {
+      "repo": "briangtn/claude-touchbar-quota",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:09:36Z"
+    },
+    {
+      "repo": "jorsm/vertex-ai-models-chat-provider",
+      "branch": "develop",
+      "pushedAt": "2026-12-01T21:25:43Z"
+    },
+    {
+      "repo": "hassanxs/Claude-Desktop-Mod",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:56:29Z"
+    },
+    {
+      "repo": "noone234/claude-mod-tuxedo-cat",
+      "branch": "main",
+      "pushedAt": "2026-12-01T20:32:09Z"
+    },
+    {
+      "repo": "gastercat/claude-mods",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:35:22Z"
+    },
+    {
+      "repo": "midgetalien/PlantableToadStool",
+      "branch": "main",
+      "pushedAt": "2026-12-01T20:01:48Z"
+    },
+    {
+      "repo": "wpdesigndev/limites",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:11:01Z"
+    },
+    {
+      "repo": "Stak-Technologies/cleanup-dashboard",
+      "branch": "main",
+      "pushedAt": "2026-12-01T19:26:46Z"
+    },
+    {
+      "repo": "marquesbelem/camis-game-dev-learn-models-ia",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:27:55Z"
+    },
+    {
+      "repo": "skystates-learning/multi-model-ai-training",
+      "branch": "main",
+      "pushedAt": "2026-12-01T20:29:37Z"
+    },
+    {
+      "repo": "itsquangtruong/custom-theme-studio",
+      "branch": "main",
+      "pushedAt": "2026-12-01T19:18:40Z"
+    },
+    {
+      "repo": "StafLoker/claude-code-usage-bar",
+      "branch": "main",
+      "pushedAt": "2026-12-01T23:49:13Z"
+    },
+    {
+      "repo": "NingyuSUN/claude-aurora-mod",
+      "branch": "main",
+      "pushedAt": "2026-12-02T01:31:00Z"
+    },
+    {
+      "repo": "JairoRLJ/ClaudeUsageBar",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:17:21Z"
+    },
+    {
+      "repo": "Dicus-Senio/claude-mods",
+      "branch": "main",
+      "pushedAt": "2026-12-02T01:23:27Z"
+    },
+    {
+      "repo": "Fanaperana/claude-mods",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:35:17Z"
+    },
+    {
+      "repo": "quepas/lcpc19-execution-model",
+      "branch": "master",
+      "pushedAt": "2026-12-02T00:18:17Z"
+    },
+    {
+      "repo": "tianqing108/dsh-claude-mode",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:25:50Z"
+    },
+    {
+      "repo": "aiemployeecli/claude-module-notion-tasks",
+      "branch": "main",
+      "pushedAt": "2026-12-02T04:25:23Z"
+    },
+    {
+      "repo": "aiemployeecli/claude-module-image-generation",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:29:11Z"
+    },
+    {
+      "repo": "farhanakhtar0x66/neuromesh-mod",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:56:31Z"
+    },
+    {
+      "repo": "BaCheetah/claude-rail",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:46:52Z"
+    },
+    {
+      "repo": "hoangduc01/goal-meter",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:29:11Z"
+    },
+    {
+      "repo": "IM4Creative/model-test-flight-agent",
+      "branch": "main",
+      "pushedAt": "2026-12-02T00:51:26Z"
+    },
+    {
+      "repo": "Dofeyna/ai-usage-monitor",
+      "branch": "main",
+      "pushedAt": "2026-12-02T04:28:29Z"
+    },
+    {
+      "repo": "nguyenhuyvnjp1993-source/usage-band",
+      "branch": "main",
+      "pushedAt": "2026-12-02T00:05:29Z"
+    },
+    {
+      "repo": "jatskie/task-room",
+      "branch": "main",
+      "pushedAt": "2026-12-02T00:49:45Z"
+    },
+    {
+      "repo": "sunDar0/mods-agenda-inbox",
+      "branch": "main",
+      "pushedAt": "2026-12-02T04:25:16Z"
+    },
+    {
+      "repo": "corazzon/swiss-modern-blue-deck",
+      "branch": "main",
+      "pushedAt": "2026-12-02T00:21:30Z"
+    },
+    {
+      "repo": "mcorona/sec-mode",
+      "branch": "main",
+      "pushedAt": "2026-12-01T23:50:46Z"
+    },
+    {
+      "repo": "Naylonee/auto-modele",
+      "branch": "main",
+      "pushedAt": "2026-12-02T01:22:35Z"
+    },
+    {
+      "repo": "Fullchee/orca-you-should-know",
+      "branch": "main",
+      "pushedAt": "2026-12-01T23:41:15Z"
+    },
+    {
+      "repo": "RoudlerLOL/hpr-modding-skill",
+      "branch": "main",
+      "pushedAt": "2026-12-02T04:05:55Z"
+    },
+    {
+      "repo": "pablomadriaga/modern-dev-guidance",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:16:28Z"
+    },
+    {
+      "repo": "WPPlugins/modula-best-grid-gallery",
+      "branch": "main",
+      "pushedAt": "2026-12-02T00:38:51Z"
+    },
+    {
+      "repo": "WayneLee1025/multi-model-workbench",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:26:28Z"
+    },
+    {
+      "repo": "RayBhro/read-selection-aloud",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:49:41Z"
+    },
+    {
+      "repo": "lukksdel/models-usage-antigravity-plugin",
+      "branch": "main",
+      "pushedAt": "2026-12-02T00:29:58Z"
+    },
+    {
+      "repo": "twaitwai/TWAI-Rome2_Battle-AI",
+      "branch": "main",
+      "pushedAt": "2026-12-01T23:05:12Z"
+    },
+    {
+      "repo": "WYRE-AI/msp-claude-plugins",
+      "branch": "main",
+      "pushedAt": "2026-12-01T23:03:39Z"
+    },
+    {
+      "repo": "aviq777/quickstage-virtual-staging",
+      "branch": "main",
+      "pushedAt": "2026-12-01T19:24:15Z"
+    },
+    {
+      "repo": "Edmonds-Commerce-Limited/claude-code-hooks-daemon",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:41:54Z"
+    },
+    {
+      "repo": "mindtec-victorf/devboard",
+      "branch": "main",
+      "pushedAt": "2026-12-02T01:36:55Z"
+    },
+    {
+      "repo": "focks/playmod",
+      "branch": "main",
+      "pushedAt": "2026-12-01T19:42:01Z"
+    },
+    {
+      "repo": "chrishunt/claude-plugins",
+      "branch": "main",
+      "pushedAt": "2026-12-01T20:34:09Z"
+    },
+    {
+      "repo": "mjderoode/mitsol-labs",
+      "branch": "main",
+      "pushedAt": "2026-12-01T20:13:53Z"
+    },
+    {
+      "repo": "iliryaarikan77-cyber/locale-trap-hunter",
+      "branch": "main",
+      "pushedAt": "2026-12-01T20:29:46Z"
+    },
+    {
+      "repo": "rafacidral/claude-plugins",
+      "branch": "main",
+      "pushedAt": "2026-12-01T20:37:39Z"
+    },
+    {
+      "repo": "questionpunk/claude-plugin",
+      "branch": "main",
+      "pushedAt": "2026-12-01T20:47:05Z"
+    },
+    {
+      "repo": "daviddlh11/Product-API-Documentation-Analyzer",
+      "branch": "main",
+      "pushedAt": "2026-12-01T20:24:33Z"
+    },
+    {
+      "repo": "Traction-AI-Labs/skills",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:16:45Z"
+    },
+    {
+      "repo": "cth9191/content-team",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:10:59Z"
+    },
+    {
+      "repo": "gasperinifr/claude-multi-account",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:19:22Z"
+    },
+    {
+      "repo": "vvalentinych/vvalentinych-claude-plugins",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:01:37Z"
+    },
+    {
+      "repo": "AindriuB/rig-claude-plugin",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:20:31Z"
+    },
+    {
+      "repo": "allenwu-blip/hotload",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:22:56Z"
+    },
+    {
+      "repo": "samctur/nutraplanner-recipe-analyzer-mcp",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:19:06Z"
+    },
+    {
+      "repo": "SnowBankSDK/foundationdb-dotnet-client",
+      "branch": "master",
+      "pushedAt": "2026-12-01T21:29:28Z"
+    },
+    {
+      "repo": "scrape-badger/agent-skills",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:05:38Z"
+    },
+    {
+      "repo": "lineuxyz/context-relay",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:51:09Z"
+    },
+    {
+      "repo": "makanaliev/motion-styles",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:57:54Z"
+    },
+    {
+      "repo": "maumoya/skill-search",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:45:03Z"
+    },
+    {
+      "repo": "lineuxyz/token-diet",
+      "branch": "main",
+      "pushedAt": "2026-12-01T21:51:13Z"
+    },
+    {
+      "repo": "devcelio/resume-template",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:28:37Z"
+    },
+    {
+      "repo": "AutoResearch-Factory/AutoSR",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:15:25Z"
+    },
+    {
+      "repo": "marcobelini/tapproval-helper",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:43:31Z"
+    },
+    {
+      "repo": "Chris-Manuelpipo/uml-drawio",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:38:44Z"
+    },
+    {
+      "repo": "pdftrusted/pdftrusted-agent-plugin",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:33:55Z"
+    },
+    {
+      "repo": "dark-vector-cognition/mergelock-plugin",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:54:16Z"
+    },
+    {
+      "repo": "lineuxyz/subagent-conductor",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:24:33Z"
+    },
+    {
+      "repo": "lineuxyz/human-voice",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:08:53Z"
+    },
+    {
+      "repo": "carlitanonenzymatic493/OblivionRemasteredPerformanceFix",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:15:56Z"
+    },
+    {
+      "repo": "humayunk/claude-code-setup",
+      "branch": "main",
+      "pushedAt": "2026-12-01T23:22:55Z"
+    },
+    {
+      "repo": "lineuxyz/design-taste",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:21:21Z"
+    },
+    {
+      "repo": "OPVL/gitea-mcp",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:07:10Z"
+    },
+    {
+      "repo": "martinciu/gruppo",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:53:55Z"
+    },
+    {
+      "repo": "wilsonzabron/adr-skill",
+      "branch": "main",
+      "pushedAt": "2026-12-01T22:55:14Z"
+    },
+    {
+      "repo": "Thanatos9404/llmslim",
+      "branch": "main",
+      "pushedAt": "2026-12-02T04:20:19Z"
+    },
+    {
+      "repo": "punt-labs/quarry",
+      "branch": "main",
+      "pushedAt": "2026-12-01T23:46:08Z"
+    },
+    {
+      "repo": "VScheglov/agent-duet",
+      "branch": "main",
+      "pushedAt": "2026-12-02T00:09:26Z"
+    },
+    {
+      "repo": "alexnodeland/fabrication",
+      "branch": "main",
+      "pushedAt": "2026-12-02T00:39:56Z"
+    },
+    {
+      "repo": "sa1dasari/sysdesign",
+      "branch": "master",
+      "pushedAt": "2026-12-01T23:37:04Z"
+    },
+    {
+      "repo": "better-isms/ismscopilot-plugin",
+      "branch": "main",
+      "pushedAt": "2026-12-02T00:39:20Z"
+    },
+    {
+      "repo": "JorgeCostaMacia/code-harness",
+      "branch": "main",
+      "pushedAt": "2026-12-01T23:40:05Z"
+    },
+    {
+      "repo": "kgabriel-hashicorp/tf-newcomer-docs",
+      "branch": "main",
+      "pushedAt": "2026-12-01T23:28:12Z"
+    },
+    {
+      "repo": "yjjyz6s8dv-eng/prompt-upgrader",
+      "branch": "main",
+      "pushedAt": "2026-12-01T23:39:27Z"
+    },
+    {
+      "repo": "tidybytetools/claude-plugins",
+      "branch": "main",
+      "pushedAt": "2026-12-02T00:22:29Z"
+    },
+    {
+      "repo": "tidybytetools/claude-code-commands",
+      "branch": "main",
+      "pushedAt": "2026-12-02T00:21:29Z"
+    },
+    {
+      "repo": "luizlahr/MDTicket",
+      "branch": "main",
+      "pushedAt": "2026-12-01T23:25:40Z"
+    },
+    {
+      "repo": "badedokun/readback",
+      "branch": "main",
+      "pushedAt": "2026-12-01T23:26:54Z"
+    },
+    {
+      "repo": "SamerELKhazen/watch-reel",
+      "branch": "main",
+      "pushedAt": "2026-12-02T00:38:28Z"
+    },
+    {
+      "repo": "CribbNicolas/deltadictum",
+      "branch": "main",
+      "pushedAt": "2026-12-01T23:40:45Z"
+    },
+    {
+      "repo": "aaddrick/unofficial-brand-book",
+      "branch": "main",
+      "pushedAt": "2026-12-02T01:38:04Z"
+    },
+    {
+      "repo": "dyphn1/Harness-everything",
+      "branch": "main",
+      "pushedAt": "2026-12-02T01:47:35Z"
+    },
+    {
+      "repo": "sa1dasari/togetherness",
+      "branch": "main",
+      "pushedAt": "2026-12-02T01:12:00Z"
+    },
+    {
+      "repo": "sanjuan-digital/Task-Hound",
+      "branch": "main",
+      "pushedAt": "2026-12-02T01:08:55Z"
+    },
+    {
+      "repo": "moonbox3/seo-kingdom",
+      "branch": "main",
+      "pushedAt": "2026-12-02T01:40:06Z"
+    },
+    {
+      "repo": "lucaspulla/sum8-video",
+      "branch": "main",
+      "pushedAt": "2026-12-02T01:10:15Z"
+    },
+    {
+      "repo": "afterimaginary/claude-plugin-context-inspector",
+      "branch": "main",
+      "pushedAt": "2026-12-02T01:43:26Z"
+    },
+    {
+      "repo": "Pierry/harness",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:05:59Z"
+    },
+    {
+      "repo": "aj604/toolshed",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:09:18Z"
+    },
+    {
+      "repo": "estevanhernandez-stack-ed/Vibe-Doc",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:50:07Z"
+    },
+    {
+      "repo": "a1024053774/claude-session-tree",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:04:42Z"
+    },
+    {
+      "repo": "liujiaxingallen/feishu-weekly-reports",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:32:03Z"
+    },
+    {
+      "repo": "aaldrich29/gridfinity-workshop",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:56:38Z"
+    },
+    {
+      "repo": "Cumplida/skills-fiscales-mx",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:47:38Z"
+    },
+    {
+      "repo": "luxatolls/maldives-resorts-mcp",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:19:06Z"
+    },
+    {
+      "repo": "wuxie888/easyinfini",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:03:32Z"
+    },
+    {
+      "repo": "cruxbitlabs/agent-bridge",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:10:07Z"
+    },
+    {
+      "repo": "saegim-works/claude-team-method",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:18:11Z"
+    },
+    {
+      "repo": "YHQT-code/hanziva-checks-mcp",
+      "branch": "main",
+      "pushedAt": "2026-12-02T02:12:41Z"
+    },
+    {
+      "repo": "cazoni007/claude-best-practices-and-workflow",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:00:12Z"
+    },
+    {
+      "repo": "smnandre/symfony-ux-skills",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:34:06Z"
+    },
+    {
+      "repo": "wednesday-solutions/alfred",
+      "branch": "main",
+      "pushedAt": "2026-12-02T04:21:15Z"
+    },
+    {
+      "repo": "stone16/harness-engineering-skills",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:58:27Z"
+    },
+    {
+      "repo": "ScientistCrew/scientistcrew",
+      "branch": "main",
+      "pushedAt": "2026-12-02T04:06:01Z"
+    },
+    {
+      "repo": "fulfillbot/sourcing-fulfillment-mcp",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:17:57Z"
+    },
+    {
+      "repo": "nu0ma/explain",
+      "branch": "main",
+      "pushedAt": "2026-12-02T04:12:31Z"
+    },
+    {
+      "repo": "hvp004/agent-retro",
+      "branch": "main",
+      "pushedAt": "2026-12-02T04:21:44Z"
+    },
+    {
+      "repo": "RAKSTU/claude-code-hook-redteam",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:45:47Z"
+    },
+    {
+      "repo": "prattle-dev/prattle-plugin",
+      "branch": "main",
+      "pushedAt": "2026-12-02T04:23:34Z"
+    },
+    {
+      "repo": "tidybytetools/n8n-lint",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:44:33Z"
+    },
+    {
+      "repo": "Szmelc-INC/WrAPI",
+      "branch": "main",
+      "pushedAt": "2026-12-02T04:28:29Z"
+    },
+    {
+      "repo": "ScientistCrew/paperanchor",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:55:16Z"
+    },
+    {
+      "repo": "miqueiasmartinsdev/cut-by-example",
+      "branch": "main",
+      "pushedAt": "2026-12-02T04:18:46Z"
+    },
+    {
+      "repo": "Facta-Dev/beautiful-qt",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:58:06Z"
+    },
+    {
+      "repo": "tidybytetools/agent-safety-lite",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:44:35Z"
+    },
+    {
+      "repo": "Mdx2025/horizonx-agent-plugin",
+      "branch": "main",
+      "pushedAt": "2026-12-02T03:41:22Z"
     }
   ],
   "pending": [
-    "31mahadi/claude-watcher",
-    "AbdAlrahmanAlQaroot/claude-code-mods",
-    "abharrison1995-droid/opencode-go-mod",
-    "asfbr/claude-code-vibe-mods",
-    "benjaminb10/encore-mods",
-    "betoescobar46/narrator-replay",
-    "boykioyb/claude-code-logtime-mod",
-    "boykioyb/claude-code-markdown-mod",
-    "boykioyb/claude-code-slack-threads-mod",
-    "bStyler/claude-mods",
-    "ByeongbumSeo/claude-change-monitor",
-    "CesarAlcMedina/claude-mods",
-    "coachlou/claude-status-mod",
-    "coolthor/muninn-party",
-    "couriard/claude-mods",
-    "CristianRojas-SoftwareEngineer/Agent-Voice-InterConnector",
-    "daanmeersseman/claude-burndown",
-    "danilosong/knight-pane-claude",
-    "demetre19/claude-mods",
-    "derrickwheals/claude-mods",
-    "DylanMerigaud/trimwrit",
-    "EddieNagel/claude-tighten",
-    "eddywong888/claude-context-bar",
-    "elaleprieto/claude-mods",
-    "endario/2mw2lt",
-    "erte-del/my-claude-setup",
-    "FasterSt/context-viewer-claude-plugin",
-    "ferenozcelik/claude-usage-limits-mod",
-    "gabrielantonyxaviour/claude-vocab",
-    "GomelHawk/VeroInserto",
-    "Hadi5yed/claude-usage-counter",
-    "hcaw/claude-status-panel",
-    "hmaddocks/claude-mods",
-    "huiihao/ClaudeTex",
-    "HyeonseongShin/claude-usage-bar",
-    "HyeonseongShin/claude-usage-bar-for-subscription",
-    "imhalawa/on-my-watch",
-    "inkatze/planwright",
-    "jagnyesh/field-guide",
-    "Jaleel-VS/qp-mod",
-    "joboyx/my-pr-links",
-    "liuchengwucn/cc-resumable-update",
-    "luchasarie/claude-clarify",
-    "MarkDannemiller/claude-inline-images",
-    "MatsuriMW/outline-sidebar",
-    "Moka-78/quota-meter",
-    "netgfx/past-sessions-mod",
-    "paolodalprato/mod-claude-code",
-    "philipprhk/krabbe-mods",
-    "Pinutss/claude-etapes-suivantes",
-    "playsin333/claude-code-player",
-    "sam3012/Claude-Model-Router",
-    "SheldonChangL/claude-mods",
-    "SrPirson/cabina",
-    "StevenLi-phoenix/claude-code-self-compact-plugin",
-    "takosasi-dev/claude-code-dev-rpg",
-    "thedotmack/claude-mem",
-    "thken3/UsageBar",
-    "timini/claude-continua",
-    "TranBaDat2607/claude-code-kaggle-grandmaster",
-    "TusharKanjariya/claude-code-account-badge",
-    "TusharKanjariya/claude-code-wait-clock",
-    "v-amorim/moonlight-claude-mods",
-    "vannt-dev/token-efficient-work",
-    "varla-am/cc-plugin-cozybubbles",
-    "WardBenjamin/gpt-subagents-for-claude-code",
-    "whoseunassailable/queue-tie",
-    "younes-io/devnull",
-    "ysys143/context-fold",
-    "ZhenHuangLab/claude-cache-warm"
+    "Abylakhan/claude-limit-band",
+    "aerodiduch/claude-image-links",
+    "AlexWayfer/claude-limit-pace",
+    "aweussom/brain-pane",
+    "CharlesMod/progress-bar",
+    "El1teX/claude-agent-tracker",
+    "Elboaness/claude-voce",
+    "Elesiann/cc-orq",
+    "EranTzarum/claude-rtl-fix",
+    "ericalexander/dragons-door",
+    "FORM-BR/voz-piper",
+    "GiuseppeBellamacina/prompt-queue",
+    "grozdanov/claude-usage-mod",
+    "hasanzaman22/jev-effort-router",
+    "hmSchuller/cc-cache-mods",
+    "i3acksp4ce/cc-mods",
+    "jahirxtrap/claude-toolkit",
+    "jesusventura2005/ask-form-mod-for-claude",
+    "Julianspk/agenten-monitor",
+    "Julianspk/kontext-band",
+    "Julianspk/model-router",
+    "Julianspk/session-chat",
+    "jurczykpawel/claude-code-mods",
+    "keyolk/cc-mods",
+    "KharimMchatta/ai-model-autoroute",
+    "krish-745/claude-usage-band",
+    "linfengwei/claude-code-trace-waterfall",
+    "LRNZ09/claude-pomodoro-mod",
+    "luiz-oliveira1337/claude-mods",
+    "MaximusPokeZ/bang-prefill",
+    "moefingers/claude-code-self-tools",
+    "mozglo/claude-agent-hud",
+    "OzanKurt/claude-cost-status",
+    "pablosalasd2004/context-mod",
+    "Parsec1498/claude-code-voice-mod",
+    "paulpwo/image-drop-clipboard",
+    "PederHP/one-board-two-hosts",
+    "plexxed/claude-desktop-account-switcher",
+    "poucotm/claude-mods-usage-band",
+    "rossoctl/context-guru",
+    "rustamix/skill-census",
+    "Rvey/pixel-library",
+    "sagwl96/meta-loadout",
+    "sebastiandrazsky/onbudget",
+    "Stevesibilia/waypoint",
+    "taran-7/claude-usage-limits",
+    "thalixinc/claude-mods-public",
+    "TheBestIT/claude-orchestrator",
+    "TheLightbulbCompany/lightbulb-plugin",
+    "timmetim/cli-mod",
+    "tipyaf/claude-prompt-memo",
+    "tonnoz/slapmod",
+    "tylerhagy/claude-desk",
+    "UtkarshDubeyGIT/claude-model-router-mod",
+    "vvojciech/claude-mods",
+    "weidu-tpvision/claude-mods",
+    "YektaLeblebici/claude-mods"
   ],
   "coverage": {
-    "codeSearch": "incomplete",
+    "codeSearch": "skipped",
     "recentComplete": true,
-    "deferred": 14708
+    "deferred": 14633
   }
 }

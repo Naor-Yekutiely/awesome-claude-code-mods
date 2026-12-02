@@ -1094,7 +1094,6 @@
 <url><loc>https://mods.aidojo.si/mods/Ryan-LT--claude-mods--quick-replies/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/RyanWeera--crab-progress--crab-progress/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/SSS135--claude-code-codex-plugin--codex/</loc></url>
-<url><loc>https://mods.aidojo.si/mods/SaM-runtime--claude-console--console-status/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/SaharCarmel--linear-mod--linear/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/SavaSoftworks--BitFrost--bitfrost/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/Sen-CaPoo--engram--engram/</loc></url>
@@ -1600,9 +1599,6 @@
 <url><loc>https://mods.aidojo.si/mods/bixxter--adlib-lyrics--adlib-lyrics/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/bn-l--claude-autoresearch-mod--autoresearch/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/bobosun0713--claude-mods--skill-cost/</loc></url>
-<url><loc>https://mods.aidojo.si/mods/bobtat--claude-plugins--adversary/</loc></url>
-<url><loc>https://mods.aidojo.si/mods/bobtat--claude-plugins--cost-ledger/</loc></url>
-<url><loc>https://mods.aidojo.si/mods/bobtat--claude-plugins--subagent-tree/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/borabiricik--claude-mods--typing-speed/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/bostonaholic--claude-mods--bostonaholic/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/bradtraversy--traversy-claude-mods--next-steps/</loc></url>
@@ -1899,6 +1895,7 @@
 <url><loc>https://mods.aidojo.si/mods/hamzafer--claude-code-mods--usage-meter/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/hamzafer--claude-code-mods--where-am-i/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/harshadmadaye--OPM--opm/</loc></url>
+<url><loc>https://mods.aidojo.si/mods/hasanzaman22--jev-effort-router--jev-effort-router/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/hashd1ve--agent-charts--charts/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/hawkymisc--claude-plugins--clawd-mods/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/hawkymisc--claude-plugins--downloads-guard/</loc></url>
@@ -1986,6 +1983,7 @@
 <url><loc>https://mods.aidojo.si/mods/jeffarese--shellcast--shellcast/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/jeffbruchado--tokeneater-mod--tokeneater/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/jeremehancock--cinemetric--cinemetric/</loc></url>
+<url><loc>https://mods.aidojo.si/mods/jesusventura2005--ask-form-mod-for-claude--ask-form/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/jh3ady--claude-time-check--time-check/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/jheroorehj--prompt-polish--prompt-polish/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/jiang1997--Echo--language-coach/</loc></url>
@@ -2224,7 +2222,6 @@
 <url><loc>https://mods.aidojo.si/mods/melodic-software--claude-code-plugins--plugin-profiles/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/melodic-software--claude-code-plugins--rate-limits/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/melodic-software--claude-code-plugins--session-flow/</loc></url>
-<url><loc>https://mods.aidojo.si/mods/melodic-software--claude-code-plugins--session-telemetry/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/melodic-software--claude-code-plugins--themes/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/mertkayacs--ultramod--ultramod/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/metraton--gaia--gaia/</loc></url>
@@ -2569,6 +2566,7 @@
 <url><loc>https://mods.aidojo.si/mods/playsin333--claude-code-player--now-playing/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/pleaseai--honmoon--honmoon-redact/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/pleaseai--shunt--shunt/</loc></url>
+<url><loc>https://mods.aidojo.si/mods/plexxed--claude-desktop-account-switcher--account-switcher/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/ponomr--palych--palych-toggle/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/ponomr--spasi-sohrani--spasi-sohrani/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/popmechanic--ultrapowers--ultrapowers/</loc></url>
@@ -2610,6 +2608,7 @@
 <url><loc>https://mods.aidojo.si/mods/ravnhq--ravn-core--promptify/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/ravnhq--ravn-core--secret-entry/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/ravnhq--ravn-core--skill-nudge/</loc></url>
+<url><loc>https://mods.aidojo.si/mods/ravnhq--ravn-core--x-reader/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/ray-amjad--claude-code-mods--cache-clock/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/ray-amjad--claude-code-mods--chief-of-staff-board/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/ray-amjad--claude-code-mods--decision-tree/</loc></url>
@@ -2667,6 +2666,7 @@
 <url><loc>https://mods.aidojo.si/mods/ronanworks--claude-code-mods--html-shelf/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/ronanworks--claude-code-mods--usage-hud/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/roshbhatia--sysinit--sysinit-output/</loc></url>
+<url><loc>https://mods.aidojo.si/mods/rossoctl--context-guru--context-guru/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/rsmdt--the-startup--start/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/rtk-ai--rtk-gain-mod--rtk-gain/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/rube-de--cc-skills--mods-toolbox/</loc></url>
@@ -3118,6 +3118,7 @@
 <url><loc>https://mods.aidojo.si/mods/yugabyte--meko--kode/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/yuntaengtaeng--snitch--snitch/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/yuyongyan29-dev--claude-pet--clawd-pet/</loc></url>
+<url><loc>https://mods.aidojo.si/mods/zPeppOz--prompt-rewrite--prompt-rewrite/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/zaahiral--claude-latex--latex/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/zach-source--claude-factory--factory/</loc></url>
 <url><loc>https://mods.aidojo.si/mods/zdanovichnick--dotnet-pilot--dotnet-pilot/</loc></url>
